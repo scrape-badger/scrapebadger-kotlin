@@ -26,7 +26,7 @@ import com.squareup.moshi.JsonClass
  * @param requestId 
  * @param batchId 
  * @param status The call's own HTTP status.
- * @param headers The call's kept response headers, lower-case (content-type, x-credits-used, x-request-duration-ms, x-api-tier).
+ * @param headers The call's kept response headers, lower-case (content-type, x-credits-used, x-request-duration-ms).
  * @param resultUrl 
  * @param resultExpiresAt Unix time.
  * @param bodySize 
@@ -52,7 +52,7 @@ data class WebhookEvent (
     @Json(name = "status")
     val status: kotlin.Int,
 
-    /* The call's kept response headers, lower-case (content-type, x-credits-used, x-request-duration-ms, x-api-tier). */
+    /* The call's kept response headers, lower-case (content-type, x-credits-used, x-request-duration-ms). */
     @Json(name = "headers")
     val headers: kotlin.collections.Map<kotlin.String, kotlin.String>,
 

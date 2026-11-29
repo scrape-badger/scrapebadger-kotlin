@@ -22,13 +22,13 @@ import com.squareup.moshi.Json
 import com.squareup.moshi.JsonClass
 
 /**
- * Account information response.
+ * Account information response: credit balances and max concurrency.
  *
  * @param creditsBalance 
  * @param subscriptionCreditsBalance 
  * @param totalCreditsBalance 
- * @param tier 
- * @param rateLimitPerMinute 
+ * @param maxConcurrency 
+ * @param concurrentRequests 
  * @param subscription 
  * @param agentTrial 
  */
@@ -45,11 +45,11 @@ data class AccountInfo (
     @Json(name = "total_credits_balance")
     val totalCreditsBalance: kotlin.Int,
 
-    @Json(name = "tier")
-    val tier: kotlin.String?,
+    @Json(name = "max_concurrency")
+    val maxConcurrency: kotlin.Int,
 
-    @Json(name = "rate_limit_per_minute")
-    val rateLimitPerMinute: kotlin.Int?,
+    @Json(name = "concurrent_requests")
+    val concurrentRequests: kotlin.Int,
 
     @Json(name = "subscription")
     val subscription: SubscriptionInfo? = null,

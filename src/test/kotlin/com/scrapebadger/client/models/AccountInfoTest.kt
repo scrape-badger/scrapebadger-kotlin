@@ -45,16 +45,16 @@ class AccountInfoTest : ShouldSpec() {
             //modelInstance.totalCreditsBalance shouldBe ("TODO")
         }
 
-        // to test the property `tier`
-        should("test tier") {
+        // to test the property `maxConcurrency`
+        should("test maxConcurrency") {
             // uncomment below to test the property
-            //modelInstance.tier shouldBe ("TODO")
+            //modelInstance.maxConcurrency shouldBe ("TODO")
         }
 
-        // to test the property `rateLimitPerMinute`
-        should("test rateLimitPerMinute") {
+        // to test the property `concurrentRequests`
+        should("test concurrentRequests") {
             // uncomment below to test the property
-            //modelInstance.rateLimitPerMinute shouldBe ("TODO")
+            //modelInstance.concurrentRequests shouldBe ("TODO")
         }
 
         // to test the property `subscription`

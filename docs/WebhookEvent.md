@@ -8,7 +8,7 @@
 | **requestId** | **kotlin.String** |  |  |
 | **batchId** | **kotlin.String** |  |  |
 | **status** | **kotlin.Int** | The call&#39;s own HTTP status. |  |
-| **headers** | **kotlin.collections.Map&lt;kotlin.String, kotlin.String&gt;** | The call&#39;s kept response headers, lower-case (content-type, x-credits-used, x-request-duration-ms, x-api-tier). |  |
+| **headers** | **kotlin.collections.Map&lt;kotlin.String, kotlin.String&gt;** | The call&#39;s kept response headers, lower-case (content-type, x-credits-used, x-request-duration-ms). |  |
 | **resultUrl** | **kotlin.String** |  |  |
 | **resultExpiresAt** | **kotlin.Int** | Unix time. |  |
 | **bodySize** | **kotlin.Int** |  |  |

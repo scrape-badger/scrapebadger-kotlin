@@ -49,7 +49,7 @@ class WebhookEventTest : ShouldSpec() {
             //modelInstance.status shouldBe ("TODO")
         }
 
-        // to test the property `headers` - The call's kept response headers, lower-case (content-type, x-credits-used, x-request-duration-ms, x-api-tier).
+        // to test the property `headers` - The call's kept response headers, lower-case (content-type, x-credits-used, x-request-duration-ms).
         should("test headers") {
             // uncomment below to test the property
             //modelInstance.headers shouldBe ("TODO")

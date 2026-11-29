@@ -50,7 +50,7 @@ class AccountApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
 
     /**
      * Get account info
-     * Get account details for the authenticated API key.  Returns credit balances, tier, rate limit, and subscription details. No credits are deducted for this call.
+     * Get account details for the authenticated API key.  Returns credit balances, max concurrency, requests in flight, and subscription details. No credits are deducted for this call.
      * @return AccountInfo
      * @throws IllegalStateException If the request is not correctly configured
      * @throws IOException Rethrows the OkHttp execute method exception
@@ -80,7 +80,7 @@ class AccountApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
 
     /**
      * Get account info
-     * Get account details for the authenticated API key.  Returns credit balances, tier, rate limit, and subscription details. No credits are deducted for this call.
+     * Get account details for the authenticated API key.  Returns credit balances, max concurrency, requests in flight, and subscription details. No credits are deducted for this call.
      * @return ApiResponse<AccountInfo?>
      * @throws IllegalStateException If the request is not correctly configured
      * @throws IOException Rethrows the OkHttp execute method exception
