@@ -405,7 +405,7 @@ Configure ApiKeyAuth:
 
 Search properties
 
-Search Booking.com properties by destination, with dates, occupancy, sorting and filters. Returns prices, review scores, coordinates, room configuration and photos. Paginate with &#x60;offset&#x60;.
+Search Booking.com properties by destination, with dates, occupancy, sorting and filters. Returns prices, review scores, coordinates, room configuration and photos. Paginate with &#x60;offset&#x60;, up to 1000: split a search with more results into narrower ones (property type, star class, a smaller destination) and merge on &#x60;property_id&#x60;.
 
 ### Example
 ```kotlin
@@ -422,10 +422,10 @@ val checkout : kotlin.String = checkout_example // kotlin.String | Check-out dat
 val adults : kotlin.Int = 56 // kotlin.Int | 
 val children : kotlin.String = children_example // kotlin.String | Comma-separated children ages, e.g. '4,9'
 val rooms : kotlin.Int = 56 // kotlin.Int | 
-val offset : kotlin.Int = 56 // kotlin.Int | Result offset for pagination
+val offset : kotlin.Int = 56 // kotlin.Int | Result offset for pagination, 0 to 1000. Booking serves a search's first 1,000 results plus one page; a larger offset is a 400
 val limit : kotlin.Int = 56 // kotlin.Int | 
 val sort : kotlin.String = sort_example // kotlin.String | popularity | price | class_descending | class_ascending | distance_from_search | bayesian_review_score | review_score_and_price | upsort_bh
-val filters : kotlin.String = filters_example // kotlin.String | Semicolon-separated Booking filter ids, e.g. 'class=4'
+val filters : kotlin.String = filters_example // kotlin.String | Semicolon-separated Booking filter ids, e.g. 'class=4;mealplan=1'. A filter Booking does not apply is a 400, never an unfiltered result. class takes 1 to 5: Booking has no unrated filter (unrated properties have a null star_rating)
 val currency : kotlin.String = currency_example // kotlin.String | ISO currency, e.g. EUR, USD, GBP
 val language : kotlin.String = language_example // kotlin.String | Locale, e.g. en-us, fr, de, es
 val prefer : kotlin.String = respond-async, wait=25 // kotlin.String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
@@ -456,10 +456,10 @@ try {
 | **adults** | **kotlin.Int**|  | [optional] [default to 2] |
 | **children** | **kotlin.String**| Comma-separated children ages, e.g. &#39;4,9&#39; | [optional] |
 | **rooms** | **kotlin.Int**|  | [optional] [default to 1] |
-| **offset** | **kotlin.Int**| Result offset for pagination | [optional] [default to 0] |
+| **offset** | **kotlin.Int**| Result offset for pagination, 0 to 1000. Booking serves a search&#39;s first 1,000 results plus one page; a larger offset is a 400 | [optional] [default to 0] |
 | **limit** | **kotlin.Int**|  | [optional] [default to 25] |
 | **sort** | **kotlin.String**| popularity | price | class_descending | class_ascending | distance_from_search | bayesian_review_score | review_score_and_price | upsort_bh | [optional] |
-| **filters** | **kotlin.String**| Semicolon-separated Booking filter ids, e.g. &#39;class&#x3D;4&#39; | [optional] |
+| **filters** | **kotlin.String**| Semicolon-separated Booking filter ids, e.g. &#39;class&#x3D;4;mealplan&#x3D;1&#39;. A filter Booking does not apply is a 400, never an unfiltered result. class takes 1 to 5: Booking has no unrated filter (unrated properties have a null star_rating) | [optional] |
 | **currency** | **kotlin.String**| ISO currency, e.g. EUR, USD, GBP | [optional] |
 | **language** | **kotlin.String**| Locale, e.g. en-us, fr, de, es | [optional] |
 | **prefer** | **kotlin.String**| &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. | [optional] |

@@ -133,10 +133,10 @@ class BookingApiTest : ShouldSpec() {
             //val adults : kotlin.Int = 56 // kotlin.Int | 
             //val children : kotlin.String = children_example // kotlin.String | Comma-separated children ages, e.g. '4,9'
             //val rooms : kotlin.Int = 56 // kotlin.Int | 
-            //val offset : kotlin.Int = 56 // kotlin.Int | Result offset for pagination
+            //val offset : kotlin.Int = 56 // kotlin.Int | Result offset for pagination, 0 to 1000. Booking serves a search's first 1,000 results plus one page; a larger offset is a 400
             //val limit : kotlin.Int = 56 // kotlin.Int | 
             //val sort : kotlin.String = sort_example // kotlin.String | popularity | price | class_descending | class_ascending | distance_from_search | bayesian_review_score | review_score_and_price | upsort_bh
-            //val filters : kotlin.String = filters_example // kotlin.String | Semicolon-separated Booking filter ids, e.g. 'class=4'
+            //val filters : kotlin.String = filters_example // kotlin.String | Semicolon-separated Booking filter ids, e.g. 'class=4;mealplan=1'. A filter Booking does not apply is a 400, never an unfiltered result. class takes 1 to 5: Booking has no unrated filter (unrated properties have a null star_rating)
             //val currency : kotlin.String = currency_example // kotlin.String | ISO currency, e.g. EUR, USD, GBP
             //val language : kotlin.String = language_example // kotlin.String | Locale, e.g. en-us, fr, de, es
             //val prefer : kotlin.String = respond-async, wait=25 // kotlin.String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
