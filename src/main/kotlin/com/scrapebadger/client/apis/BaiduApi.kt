@@ -416,7 +416,7 @@ class BaiduApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
 
     /**
      * Baidu web search
-     * Baidu web SERP — organic results with real target URLs, related searches, total count.
+     * Baidu web SERP — organic results with real target URLs, Baidu&#39;s own cards (Baike, its AI answer, images, goods ...) in &#x60;cards&#x60;, related searches, total count.
      * @param query Search keywords, e.g. &#39;咖啡机&#39; or &#39;coffee machine&#39;
      * @param page Result page (10 results per page) (optional, default to 1)
      * @param num Results per page (rn) (optional, default to 10)
@@ -456,7 +456,7 @@ class BaiduApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
 
     /**
      * Baidu web search
-     * Baidu web SERP — organic results with real target URLs, related searches, total count.
+     * Baidu web SERP — organic results with real target URLs, Baidu&#39;s own cards (Baike, its AI answer, images, goods ...) in &#x60;cards&#x60;, related searches, total count.
      * @param query Search keywords, e.g. &#39;咖啡机&#39; or &#39;coffee machine&#39;
      * @param page Result page (10 results per page) (optional, default to 1)
      * @param num Results per page (rn) (optional, default to 10)

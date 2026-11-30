@@ -240,7 +240,7 @@ Configure ApiKeyAuth:
 
 Baidu web search
 
-Baidu web SERP — organic results with real target URLs, related searches, total count.
+Baidu web SERP — organic results with real target URLs, Baidu&#39;s own cards (Baike, its AI answer, images, goods ...) in &#x60;cards&#x60;, related searches, total count.
 
 ### Example
 ```kotlin
