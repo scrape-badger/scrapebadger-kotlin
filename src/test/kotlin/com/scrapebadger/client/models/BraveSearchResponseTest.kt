@@ -63,13 +63,13 @@ class BraveSearchResponseTest : ShouldSpec() {
             //modelInstance.results shouldBe ("TODO")
         }
 
-        // to test the property `queryInfo`
+        // to test the property `queryInfo` - How Brave read the query (original and altered query, spellcheck, related queries, operators, safesearch) and the `applied_preferences`.
         should("test queryInfo") {
             // uncomment below to test the property
             //modelInstance.queryInfo shouldBe ("TODO")
         }
 
-        // to test the property `sourceUrl`
+        // to test the property `sourceUrl` - The Brave Search results page for the same request.
         should("test sourceUrl") {
             // uncomment below to test the property
             //modelInstance.sourceUrl shouldBe ("TODO")

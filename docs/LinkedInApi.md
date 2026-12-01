@@ -9,7 +9,7 @@ All URIs are relative to *https://scrapebadger.com*
 | [**linkedinGetAPublicArticle**](LinkedInApi.md#linkedinGetAPublicArticle) | **GET** /v1/linkedin/articles/{article_slug} | Get a public article |
 | [**linkedinGetAPublicPost**](LinkedInApi.md#linkedinGetAPublicPost) | **GET** /v1/linkedin/posts/{post_slug} | Get a public post |
 | [**linkedinGetCompany**](LinkedInApi.md#linkedinGetCompany) | **GET** /v1/linkedin/companies/{universal_name} | Get company |
-| [**linkedinGetFullProfileThroughTheAuthenticatedProjection**](LinkedInApi.md#linkedinGetFullProfileThroughTheAuthenticatedProjection) | **GET** /v1/linkedin/profiles/{public_id}/full | Get full profile through the authenticated projection |
+| [**linkedinGetFullProfileThroughTheAuthenticatedProjection**](LinkedInApi.md#linkedinGetFullProfileThroughTheAuthenticatedProjection) | **GET** /v1/linkedin/profiles/{public_id}/full | Get full profile |
 | [**linkedinGetJobDetail**](LinkedInApi.md#linkedinGetJobDetail) | **GET** /v1/linkedin/jobs/{job_id} | Get job detail |
 | [**linkedinGetPublicProfile**](LinkedInApi.md#linkedinGetPublicProfile) | **GET** /v1/linkedin/profiles/{public_id} | Get public profile |
 | [**linkedinGetSchool**](LinkedInApi.md#linkedinGetSchool) | **GET** /v1/linkedin/schools/{universal_name} | Get school |
@@ -35,8 +35,8 @@ Public job postings for a company (numeric company id from the company endpoint)
 
 val apiInstance = LinkedInApi()
 val companyId : kotlin.String = companyId_example // kotlin.String | 
-val start : kotlin.Int = 56 // kotlin.Int | Pagination offset (0, 25, 50, ...)
-val country : kotlin.String = country_example // kotlin.String | Residential proxy country
+val start : kotlin.Int = 56 // kotlin.Int | Result offset: LinkedIn returns pages of 10; the next page is `start` + `result_count` while `has_more` is true
+val country : kotlin.String = country_example // kotlin.String | Country to view LinkedIn from (ISO alpha-2), e.g. 'us', 'gb'
 val prefer : kotlin.String = respond-async, wait=25 // kotlin.String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
 val xCallbackURL : java.net.URI = xCallbackURL_example // java.net.URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.
 val idempotencyKey : kotlin.String = idempotencyKey_example // kotlin.String | 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call's current state (`Idempotent-Replayed: true`) without running or billing it again; on a different call it is `409 idempotency_key_reused`. Applies to async calls only; on a synchronous call it is ignored. Wins over `idempotency_key`.
@@ -58,8 +58,8 @@ try {
 
 ### Parameters
 | **companyId** | **kotlin.String**|  | |
-| **start** | **kotlin.Int**| Pagination offset (0, 25, 50, ...) | [optional] [default to 0] |
-| **country** | **kotlin.String**| Residential proxy country | [optional] [default to &quot;us&quot;] |
+| **start** | **kotlin.Int**| Result offset: LinkedIn returns pages of 10; the next page is &#x60;start&#x60; + &#x60;result_count&#x60; while &#x60;has_more&#x60; is true | [optional] [default to 0] |
+| **country** | **kotlin.String**| Country to view LinkedIn from (ISO alpha-2), e.g. &#39;us&#39;, &#39;gb&#39; | [optional] [default to &quot;us&quot;] |
 | **prefer** | **kotlin.String**| &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. | [optional] |
 | **xCallbackURL** | **java.net.URI**| An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. | [optional] |
 | **idempotencyKey** | **kotlin.String**| 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. | [optional] |
@@ -102,7 +102,7 @@ A public LinkedIn Learning course — provider, workload, instructors, rating.
 
 val apiInstance = LinkedInApi()
 val courseSlug : kotlin.String = courseSlug_example // kotlin.String | 
-val country : kotlin.String = country_example // kotlin.String | Residential proxy country
+val country : kotlin.String = country_example // kotlin.String | Country to view LinkedIn from (ISO alpha-2), e.g. 'us', 'gb'
 val prefer : kotlin.String = respond-async, wait=25 // kotlin.String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
 val xCallbackURL : java.net.URI = xCallbackURL_example // java.net.URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.
 val idempotencyKey : kotlin.String = idempotencyKey_example // kotlin.String | 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call's current state (`Idempotent-Replayed: true`) without running or billing it again; on a different call it is `409 idempotency_key_reused`. Applies to async calls only; on a synchronous call it is ignored. Wins over `idempotency_key`.
@@ -124,7 +124,7 @@ try {
 
 ### Parameters
 | **courseSlug** | **kotlin.String**|  | |
-| **country** | **kotlin.String**| Residential proxy country | [optional] [default to &quot;us&quot;] |
+| **country** | **kotlin.String**| Country to view LinkedIn from (ISO alpha-2), e.g. &#39;us&#39;, &#39;gb&#39; | [optional] [default to &quot;us&quot;] |
 | **prefer** | **kotlin.String**| &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. | [optional] |
 | **xCallbackURL** | **java.net.URI**| An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. | [optional] |
 | **idempotencyKey** | **kotlin.String**| 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. | [optional] |
@@ -157,7 +157,7 @@ Configure ApiKeyAuth:
 
 Get a public article
 
-A public Pulse article — title, body, author, reactions (JSON-LD).
+A public Pulse article — title, body, author, reactions. &#x60;comments&#x60; holds the comments shown publicly, not all &#x60;comment_count&#x60; of them.
 
 ### Example
 ```kotlin
@@ -167,7 +167,7 @@ A public Pulse article — title, body, author, reactions (JSON-LD).
 
 val apiInstance = LinkedInApi()
 val articleSlug : kotlin.String = articleSlug_example // kotlin.String | 
-val country : kotlin.String = country_example // kotlin.String | Residential proxy country
+val country : kotlin.String = country_example // kotlin.String | Country to view LinkedIn from (ISO alpha-2), e.g. 'us', 'gb'
 val prefer : kotlin.String = respond-async, wait=25 // kotlin.String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
 val xCallbackURL : java.net.URI = xCallbackURL_example // java.net.URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.
 val idempotencyKey : kotlin.String = idempotencyKey_example // kotlin.String | 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call's current state (`Idempotent-Replayed: true`) without running or billing it again; on a different call it is `409 idempotency_key_reused`. Applies to async calls only; on a synchronous call it is ignored. Wins over `idempotency_key`.
@@ -189,7 +189,7 @@ try {
 
 ### Parameters
 | **articleSlug** | **kotlin.String**|  | |
-| **country** | **kotlin.String**| Residential proxy country | [optional] [default to &quot;us&quot;] |
+| **country** | **kotlin.String**| Country to view LinkedIn from (ISO alpha-2), e.g. &#39;us&#39;, &#39;gb&#39; | [optional] [default to &quot;us&quot;] |
 | **prefer** | **kotlin.String**| &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. | [optional] |
 | **xCallbackURL** | **java.net.URI**| An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. | [optional] |
 | **idempotencyKey** | **kotlin.String**| 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. | [optional] |
@@ -222,7 +222,7 @@ Configure ApiKeyAuth:
 
 Get a public post
 
-A public activity share — text, author, reactions, comments (JSON-LD).
+A public activity share — text, author, reactions, comments.
 
 ### Example
 ```kotlin
@@ -232,7 +232,7 @@ A public activity share — text, author, reactions, comments (JSON-LD).
 
 val apiInstance = LinkedInApi()
 val postSlug : kotlin.String = postSlug_example // kotlin.String | 
-val country : kotlin.String = country_example // kotlin.String | Residential proxy country
+val country : kotlin.String = country_example // kotlin.String | Country to view LinkedIn from (ISO alpha-2), e.g. 'us', 'gb'
 val prefer : kotlin.String = respond-async, wait=25 // kotlin.String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
 val xCallbackURL : java.net.URI = xCallbackURL_example // java.net.URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.
 val idempotencyKey : kotlin.String = idempotencyKey_example // kotlin.String | 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call's current state (`Idempotent-Replayed: true`) without running or billing it again; on a different call it is `409 idempotency_key_reused`. Applies to async calls only; on a synchronous call it is ignored. Wins over `idempotency_key`.
@@ -254,7 +254,7 @@ try {
 
 ### Parameters
 | **postSlug** | **kotlin.String**|  | |
-| **country** | **kotlin.String**| Residential proxy country | [optional] [default to &quot;us&quot;] |
+| **country** | **kotlin.String**| Country to view LinkedIn from (ISO alpha-2), e.g. &#39;us&#39;, &#39;gb&#39; | [optional] [default to &quot;us&quot;] |
 | **prefer** | **kotlin.String**| &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. | [optional] |
 | **xCallbackURL** | **java.net.URI**| An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. | [optional] |
 | **idempotencyKey** | **kotlin.String**| 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. | [optional] |
@@ -287,7 +287,7 @@ Configure ApiKeyAuth:
 
 Get company
 
-Public company page — industry, size, HQ, followers, specialties (JSON-LD + SSR).
+Public company page — industry, size, HQ, followers, specialties.
 
 ### Example
 ```kotlin
@@ -297,7 +297,7 @@ Public company page — industry, size, HQ, followers, specialties (JSON-LD + SS
 
 val apiInstance = LinkedInApi()
 val universalName : kotlin.String = universalName_example // kotlin.String | 
-val country : kotlin.String = country_example // kotlin.String | Residential proxy country
+val country : kotlin.String = country_example // kotlin.String | Country to view LinkedIn from (ISO alpha-2), e.g. 'us', 'gb'
 val prefer : kotlin.String = respond-async, wait=25 // kotlin.String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
 val xCallbackURL : java.net.URI = xCallbackURL_example // java.net.URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.
 val idempotencyKey : kotlin.String = idempotencyKey_example // kotlin.String | 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call's current state (`Idempotent-Replayed: true`) without running or billing it again; on a different call it is `409 idempotency_key_reused`. Applies to async calls only; on a synchronous call it is ignored. Wins over `idempotency_key`.
@@ -319,7 +319,7 @@ try {
 
 ### Parameters
 | **universalName** | **kotlin.String**|  | |
-| **country** | **kotlin.String**| Residential proxy country | [optional] [default to &quot;us&quot;] |
+| **country** | **kotlin.String**| Country to view LinkedIn from (ISO alpha-2), e.g. &#39;us&#39;, &#39;gb&#39; | [optional] [default to &quot;us&quot;] |
 | **prefer** | **kotlin.String**| &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. | [optional] |
 | **xCallbackURL** | **java.net.URI**| An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. | [optional] |
 | **idempotencyKey** | **kotlin.String**| 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. | [optional] |
@@ -350,9 +350,9 @@ Configure ApiKeyAuth:
 # **linkedinGetFullProfileThroughTheAuthenticatedProjection**
 > kotlin.Any linkedinGetFullProfileThroughTheAuthenticatedProjection(publicId, country, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2)
 
-Get full profile through the authenticated projection
+Get full profile
 
-Full profile using the server-owned authenticated LinkedIn session.
+Full member profile: paginated positions and the richer sections a public profile does not show. A separate, higher tier than the public profile, never a fallback for it.
 
 ### Example
 ```kotlin
@@ -362,7 +362,7 @@ Full profile using the server-owned authenticated LinkedIn session.
 
 val apiInstance = LinkedInApi()
 val publicId : kotlin.String = publicId_example // kotlin.String | 
-val country : kotlin.String = country_example // kotlin.String | Residential proxy country
+val country : kotlin.String = country_example // kotlin.String | Country to view LinkedIn from (ISO alpha-2), e.g. 'us', 'gb'
 val prefer : kotlin.String = respond-async, wait=25 // kotlin.String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
 val xCallbackURL : java.net.URI = xCallbackURL_example // java.net.URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.
 val idempotencyKey : kotlin.String = idempotencyKey_example // kotlin.String | 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call's current state (`Idempotent-Replayed: true`) without running or billing it again; on a different call it is `409 idempotency_key_reused`. Applies to async calls only; on a synchronous call it is ignored. Wins over `idempotency_key`.
@@ -384,7 +384,7 @@ try {
 
 ### Parameters
 | **publicId** | **kotlin.String**|  | |
-| **country** | **kotlin.String**| Residential proxy country | [optional] [default to &quot;us&quot;] |
+| **country** | **kotlin.String**| Country to view LinkedIn from (ISO alpha-2), e.g. &#39;us&#39;, &#39;gb&#39; | [optional] [default to &quot;us&quot;] |
 | **prefer** | **kotlin.String**| &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. | [optional] |
 | **xCallbackURL** | **java.net.URI**| An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. | [optional] |
 | **idempotencyKey** | **kotlin.String**| 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. | [optional] |
@@ -417,7 +417,7 @@ Configure ApiKeyAuth:
 
 Get job detail
 
-Full detail for one job posting (guest API, no login).
+Full detail for one public job posting. &#x60;apply_url&#x60; is null when the posting&#39;s external apply link is not public.
 
 ### Example
 ```kotlin
@@ -427,7 +427,7 @@ Full detail for one job posting (guest API, no login).
 
 val apiInstance = LinkedInApi()
 val jobId : kotlin.String = jobId_example // kotlin.String | 
-val country : kotlin.String = country_example // kotlin.String | Residential proxy country
+val country : kotlin.String = country_example // kotlin.String | Country to view LinkedIn from (ISO alpha-2), e.g. 'us', 'gb'
 val prefer : kotlin.String = respond-async, wait=25 // kotlin.String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
 val xCallbackURL : java.net.URI = xCallbackURL_example // java.net.URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.
 val idempotencyKey : kotlin.String = idempotencyKey_example // kotlin.String | 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call's current state (`Idempotent-Replayed: true`) without running or billing it again; on a different call it is `409 idempotency_key_reused`. Applies to async calls only; on a synchronous call it is ignored. Wins over `idempotency_key`.
@@ -449,7 +449,7 @@ try {
 
 ### Parameters
 | **jobId** | **kotlin.String**|  | |
-| **country** | **kotlin.String**| Residential proxy country | [optional] [default to &quot;us&quot;] |
+| **country** | **kotlin.String**| Country to view LinkedIn from (ISO alpha-2), e.g. &#39;us&#39;, &#39;gb&#39; | [optional] [default to &quot;us&quot;] |
 | **prefer** | **kotlin.String**| &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. | [optional] |
 | **xCallbackURL** | **java.net.URI**| An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. | [optional] |
 | **idempotencyKey** | **kotlin.String**| 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. | [optional] |
@@ -482,7 +482,7 @@ Configure ApiKeyAuth:
 
 Get public profile
 
-Public profile by vanity id (the &#x60;&#x60;/in/{public_id}&#x60;&#x60; slug) — name, headline, location, about, experience, education (public JSON-LD + SSR subset).
+Public profile by vanity id (the &#x60;&#x60;/in/{public_id}&#x60;&#x60; slug) — name, headline, location, about, experience, education (what the public profile shows).
 
 ### Example
 ```kotlin
@@ -492,7 +492,7 @@ Public profile by vanity id (the &#x60;&#x60;/in/{public_id}&#x60;&#x60; slug) �
 
 val apiInstance = LinkedInApi()
 val publicId : kotlin.String = publicId_example // kotlin.String | 
-val country : kotlin.String = country_example // kotlin.String | Residential proxy country
+val country : kotlin.String = country_example // kotlin.String | Country to view LinkedIn from (ISO alpha-2), e.g. 'us', 'gb'
 val prefer : kotlin.String = respond-async, wait=25 // kotlin.String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
 val xCallbackURL : java.net.URI = xCallbackURL_example // java.net.URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.
 val idempotencyKey : kotlin.String = idempotencyKey_example // kotlin.String | 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call's current state (`Idempotent-Replayed: true`) without running or billing it again; on a different call it is `409 idempotency_key_reused`. Applies to async calls only; on a synchronous call it is ignored. Wins over `idempotency_key`.
@@ -514,7 +514,7 @@ try {
 
 ### Parameters
 | **publicId** | **kotlin.String**|  | |
-| **country** | **kotlin.String**| Residential proxy country | [optional] [default to &quot;us&quot;] |
+| **country** | **kotlin.String**| Country to view LinkedIn from (ISO alpha-2), e.g. &#39;us&#39;, &#39;gb&#39; | [optional] [default to &quot;us&quot;] |
 | **prefer** | **kotlin.String**| &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. | [optional] |
 | **xCallbackURL** | **java.net.URI**| An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. | [optional] |
 | **idempotencyKey** | **kotlin.String**| 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. | [optional] |
@@ -557,7 +557,7 @@ Public school page — name, description, website, follower/alumni counts.
 
 val apiInstance = LinkedInApi()
 val universalName : kotlin.String = universalName_example // kotlin.String | 
-val country : kotlin.String = country_example // kotlin.String | Residential proxy country
+val country : kotlin.String = country_example // kotlin.String | Country to view LinkedIn from (ISO alpha-2), e.g. 'us', 'gb'
 val prefer : kotlin.String = respond-async, wait=25 // kotlin.String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
 val xCallbackURL : java.net.URI = xCallbackURL_example // java.net.URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.
 val idempotencyKey : kotlin.String = idempotencyKey_example // kotlin.String | 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call's current state (`Idempotent-Replayed: true`) without running or billing it again; on a different call it is `409 idempotency_key_reused`. Applies to async calls only; on a synchronous call it is ignored. Wins over `idempotency_key`.
@@ -579,7 +579,7 @@ try {
 
 ### Parameters
 | **universalName** | **kotlin.String**|  | |
-| **country** | **kotlin.String**| Residential proxy country | [optional] [default to &quot;us&quot;] |
+| **country** | **kotlin.String**| Country to view LinkedIn from (ISO alpha-2), e.g. &#39;us&#39;, &#39;gb&#39; | [optional] [default to &quot;us&quot;] |
 | **prefer** | **kotlin.String**| &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. | [optional] |
 | **xCallbackURL** | **java.net.URI**| An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. | [optional] |
 | **idempotencyKey** | **kotlin.String**| 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. | [optional] |
@@ -704,7 +704,7 @@ Configure ApiKeyAuth:
 
 Search LinkedIn jobs
 
-Search public LinkedIn job postings (guest API, no login).
+Search public LinkedIn job postings.
 
 ### Example
 ```kotlin
@@ -722,8 +722,8 @@ val experience : kotlin.String = experience_example // kotlin.String | internshi
 val jobType : kotlin.String = jobType_example // kotlin.String | full_time|part_time|contract|temporary|internship|volunteer|other
 val workplace : kotlin.String = workplace_example // kotlin.String | onsite|remote|hybrid (comma-separated)
 val sort : kotlin.String = sort_example // kotlin.String | relevant | recent
-val start : kotlin.Int = 56 // kotlin.Int | Pagination offset (0, 25, 50, ...)
-val country : kotlin.String = country_example // kotlin.String | Residential proxy country
+val start : kotlin.Int = 56 // kotlin.Int | Result offset: LinkedIn returns pages of 10; the next page is `start` + `result_count` while `has_more` is true
+val country : kotlin.String = country_example // kotlin.String | Country to view LinkedIn from (ISO alpha-2), e.g. 'us', 'gb'
 val prefer : kotlin.String = respond-async, wait=25 // kotlin.String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
 val xCallbackURL : java.net.URI = xCallbackURL_example // java.net.URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.
 val idempotencyKey : kotlin.String = idempotencyKey_example // kotlin.String | 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call's current state (`Idempotent-Replayed: true`) without running or billing it again; on a different call it is `409 idempotency_key_reused`. Applies to async calls only; on a synchronous call it is ignored. Wins over `idempotency_key`.
@@ -753,8 +753,8 @@ try {
 | **jobType** | **kotlin.String**| full_time|part_time|contract|temporary|internship|volunteer|other | [optional] |
 | **workplace** | **kotlin.String**| onsite|remote|hybrid (comma-separated) | [optional] |
 | **sort** | **kotlin.String**| relevant | recent | [optional] |
-| **start** | **kotlin.Int**| Pagination offset (0, 25, 50, ...) | [optional] [default to 0] |
-| **country** | **kotlin.String**| Residential proxy country | [optional] [default to &quot;us&quot;] |
+| **start** | **kotlin.Int**| Result offset: LinkedIn returns pages of 10; the next page is &#x60;start&#x60; + &#x60;result_count&#x60; while &#x60;has_more&#x60; is true | [optional] [default to 0] |
+| **country** | **kotlin.String**| Country to view LinkedIn from (ISO alpha-2), e.g. &#39;us&#39;, &#39;gb&#39; | [optional] [default to &quot;us&quot;] |
 | **prefer** | **kotlin.String**| &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. | [optional] |
 | **xCallbackURL** | **java.net.URI**| An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. | [optional] |
 | **idempotencyKey** | **kotlin.String**| 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. | [optional] |

@@ -61,7 +61,7 @@ Configure ApiKeyAuth:
 
 Get listing
 
-Full public vehicle specifications, equipment, photos, price and seller data.  Exactly one of url or listing_id is required. Supported markets match /markets. Successful detail costs 10 credits; removed or missing listings return an unbilled 404. Invalid inputs return 422 and source failures 503.
+Full public vehicle specifications, equipment, photos, price and seller data.  Exactly one of url or listing_id is required. Supported markets match /markets. Successful detail costs 10 credits; removed, sold or missing listings return an unbilled 404. Invalid inputs return 422 and source failures 503.
 
 ### Example
 ```kotlin
@@ -70,7 +70,7 @@ Full public vehicle specifications, equipment, photos, price and seller data.  E
 //import com.scrapebadger.client.models.*
 
 val apiInstance = AutoScout24Api()
-val url : kotlin.String = url_example // kotlin.String | Full HTTPS listing URL from search results. Supply url or listing_id, not both.
+val url : kotlin.String = url_example // kotlin.String | Full HTTPS listing URL from search results, including online-purchase `/smyle/details/<uuid>/` URLs. Supply url or listing_id, not both.
 val listingId : kotlin.String = listingId_example // kotlin.String | Listing UUID from search results; requires no SEO slug.
 val market : kotlin.String = market_example // kotlin.String | Inferred from URL, otherwise de. Explicit market must match the URL host.
 val prefer : kotlin.String = respond-async, wait=25 // kotlin.String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
@@ -93,7 +93,7 @@ try {
 ```
 
 ### Parameters
-| **url** | **kotlin.String**| Full HTTPS listing URL from search results. Supply url or listing_id, not both. | [optional] |
+| **url** | **kotlin.String**| Full HTTPS listing URL from search results, including online-purchase &#x60;/smyle/details/&lt;uuid&gt;/&#x60; URLs. Supply url or listing_id, not both. | [optional] |
 | **listingId** | **kotlin.String**| Listing UUID from search results; requires no SEO slug. | [optional] |
 | **market** | **kotlin.String**| Inferred from URL, otherwise de. Explicit market must match the URL host. | [optional] [enum: de, at, be, es, fr, it, lu, nl] |
 | **prefer** | **kotlin.String**| &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. | [optional] |

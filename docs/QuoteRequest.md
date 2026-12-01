@@ -14,7 +14,7 @@
 ## Enum: method
 | Name | Value |
 | ---- | ----- |
-| method | GET, POST |
+| method | GET, POST, PUT, PATCH, DELETE |
 
 
 

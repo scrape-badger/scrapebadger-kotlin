@@ -48,12 +48,15 @@ data class QuoteRequest (
     /**
      * 
      *
-     * Values: GET,POST
+     * Values: GET,POST,PUT,PATCH,DELETE
      */
     @JsonClass(generateAdapter = false)
     enum class Method(val value: kotlin.String) {
         @Json(name = "GET") GET("GET"),
-        @Json(name = "POST") POST("POST");
+        @Json(name = "POST") POST("POST"),
+        @Json(name = "PUT") PUT("PUT"),
+        @Json(name = "PATCH") PATCH("PATCH"),
+        @Json(name = "DELETE") DELETE("DELETE");
     }
 
 }

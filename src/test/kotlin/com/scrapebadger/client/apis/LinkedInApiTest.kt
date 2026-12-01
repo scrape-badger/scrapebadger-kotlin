@@ -31,8 +31,8 @@ class LinkedInApiTest : ShouldSpec() {
         should("test linkedinGetACompanySJobPostings") {
             // uncomment below to test linkedinGetACompanySJobPostings
             //val companyId : kotlin.String = companyId_example // kotlin.String | 
-            //val start : kotlin.Int = 56 // kotlin.Int | Pagination offset (0, 25, 50, ...)
-            //val country : kotlin.String = country_example // kotlin.String | Residential proxy country
+            //val start : kotlin.Int = 56 // kotlin.Int | Result offset: LinkedIn returns pages of 10; the next page is `start` + `result_count` while `has_more` is true
+            //val country : kotlin.String = country_example // kotlin.String | Country to view LinkedIn from (ISO alpha-2), e.g. 'us', 'gb'
             //val prefer : kotlin.String = respond-async, wait=25 // kotlin.String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
             //val xCallbackURL : java.net.URI = xCallbackURL_example // java.net.URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.
             //val idempotencyKey : kotlin.String = idempotencyKey_example // kotlin.String | 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call's current state (`Idempotent-Replayed: true`) without running or billing it again; on a different call it is `409 idempotency_key_reused`. Applies to async calls only; on a synchronous call it is ignored. Wins over `idempotency_key`.
@@ -48,7 +48,7 @@ class LinkedInApiTest : ShouldSpec() {
         should("test linkedinGetACourse") {
             // uncomment below to test linkedinGetACourse
             //val courseSlug : kotlin.String = courseSlug_example // kotlin.String | 
-            //val country : kotlin.String = country_example // kotlin.String | Residential proxy country
+            //val country : kotlin.String = country_example // kotlin.String | Country to view LinkedIn from (ISO alpha-2), e.g. 'us', 'gb'
             //val prefer : kotlin.String = respond-async, wait=25 // kotlin.String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
             //val xCallbackURL : java.net.URI = xCallbackURL_example // java.net.URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.
             //val idempotencyKey : kotlin.String = idempotencyKey_example // kotlin.String | 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call's current state (`Idempotent-Replayed: true`) without running or billing it again; on a different call it is `409 idempotency_key_reused`. Applies to async calls only; on a synchronous call it is ignored. Wins over `idempotency_key`.
@@ -64,7 +64,7 @@ class LinkedInApiTest : ShouldSpec() {
         should("test linkedinGetAPublicArticle") {
             // uncomment below to test linkedinGetAPublicArticle
             //val articleSlug : kotlin.String = articleSlug_example // kotlin.String | 
-            //val country : kotlin.String = country_example // kotlin.String | Residential proxy country
+            //val country : kotlin.String = country_example // kotlin.String | Country to view LinkedIn from (ISO alpha-2), e.g. 'us', 'gb'
             //val prefer : kotlin.String = respond-async, wait=25 // kotlin.String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
             //val xCallbackURL : java.net.URI = xCallbackURL_example // java.net.URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.
             //val idempotencyKey : kotlin.String = idempotencyKey_example // kotlin.String | 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call's current state (`Idempotent-Replayed: true`) without running or billing it again; on a different call it is `409 idempotency_key_reused`. Applies to async calls only; on a synchronous call it is ignored. Wins over `idempotency_key`.
@@ -80,7 +80,7 @@ class LinkedInApiTest : ShouldSpec() {
         should("test linkedinGetAPublicPost") {
             // uncomment below to test linkedinGetAPublicPost
             //val postSlug : kotlin.String = postSlug_example // kotlin.String | 
-            //val country : kotlin.String = country_example // kotlin.String | Residential proxy country
+            //val country : kotlin.String = country_example // kotlin.String | Country to view LinkedIn from (ISO alpha-2), e.g. 'us', 'gb'
             //val prefer : kotlin.String = respond-async, wait=25 // kotlin.String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
             //val xCallbackURL : java.net.URI = xCallbackURL_example // java.net.URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.
             //val idempotencyKey : kotlin.String = idempotencyKey_example // kotlin.String | 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call's current state (`Idempotent-Replayed: true`) without running or billing it again; on a different call it is `409 idempotency_key_reused`. Applies to async calls only; on a synchronous call it is ignored. Wins over `idempotency_key`.
@@ -96,7 +96,7 @@ class LinkedInApiTest : ShouldSpec() {
         should("test linkedinGetCompany") {
             // uncomment below to test linkedinGetCompany
             //val universalName : kotlin.String = universalName_example // kotlin.String | 
-            //val country : kotlin.String = country_example // kotlin.String | Residential proxy country
+            //val country : kotlin.String = country_example // kotlin.String | Country to view LinkedIn from (ISO alpha-2), e.g. 'us', 'gb'
             //val prefer : kotlin.String = respond-async, wait=25 // kotlin.String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
             //val xCallbackURL : java.net.URI = xCallbackURL_example // java.net.URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.
             //val idempotencyKey : kotlin.String = idempotencyKey_example // kotlin.String | 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call's current state (`Idempotent-Replayed: true`) without running or billing it again; on a different call it is `409 idempotency_key_reused`. Applies to async calls only; on a synchronous call it is ignored. Wins over `idempotency_key`.
@@ -112,7 +112,7 @@ class LinkedInApiTest : ShouldSpec() {
         should("test linkedinGetFullProfileThroughTheAuthenticatedProjection") {
             // uncomment below to test linkedinGetFullProfileThroughTheAuthenticatedProjection
             //val publicId : kotlin.String = publicId_example // kotlin.String | 
-            //val country : kotlin.String = country_example // kotlin.String | Residential proxy country
+            //val country : kotlin.String = country_example // kotlin.String | Country to view LinkedIn from (ISO alpha-2), e.g. 'us', 'gb'
             //val prefer : kotlin.String = respond-async, wait=25 // kotlin.String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
             //val xCallbackURL : java.net.URI = xCallbackURL_example // java.net.URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.
             //val idempotencyKey : kotlin.String = idempotencyKey_example // kotlin.String | 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call's current state (`Idempotent-Replayed: true`) without running or billing it again; on a different call it is `409 idempotency_key_reused`. Applies to async calls only; on a synchronous call it is ignored. Wins over `idempotency_key`.
@@ -128,7 +128,7 @@ class LinkedInApiTest : ShouldSpec() {
         should("test linkedinGetJobDetail") {
             // uncomment below to test linkedinGetJobDetail
             //val jobId : kotlin.String = jobId_example // kotlin.String | 
-            //val country : kotlin.String = country_example // kotlin.String | Residential proxy country
+            //val country : kotlin.String = country_example // kotlin.String | Country to view LinkedIn from (ISO alpha-2), e.g. 'us', 'gb'
             //val prefer : kotlin.String = respond-async, wait=25 // kotlin.String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
             //val xCallbackURL : java.net.URI = xCallbackURL_example // java.net.URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.
             //val idempotencyKey : kotlin.String = idempotencyKey_example // kotlin.String | 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call's current state (`Idempotent-Replayed: true`) without running or billing it again; on a different call it is `409 idempotency_key_reused`. Applies to async calls only; on a synchronous call it is ignored. Wins over `idempotency_key`.
@@ -144,7 +144,7 @@ class LinkedInApiTest : ShouldSpec() {
         should("test linkedinGetPublicProfile") {
             // uncomment below to test linkedinGetPublicProfile
             //val publicId : kotlin.String = publicId_example // kotlin.String | 
-            //val country : kotlin.String = country_example // kotlin.String | Residential proxy country
+            //val country : kotlin.String = country_example // kotlin.String | Country to view LinkedIn from (ISO alpha-2), e.g. 'us', 'gb'
             //val prefer : kotlin.String = respond-async, wait=25 // kotlin.String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
             //val xCallbackURL : java.net.URI = xCallbackURL_example // java.net.URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.
             //val idempotencyKey : kotlin.String = idempotencyKey_example // kotlin.String | 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call's current state (`Idempotent-Replayed: true`) without running or billing it again; on a different call it is `409 idempotency_key_reused`. Applies to async calls only; on a synchronous call it is ignored. Wins over `idempotency_key`.
@@ -160,7 +160,7 @@ class LinkedInApiTest : ShouldSpec() {
         should("test linkedinGetSchool") {
             // uncomment below to test linkedinGetSchool
             //val universalName : kotlin.String = universalName_example // kotlin.String | 
-            //val country : kotlin.String = country_example // kotlin.String | Residential proxy country
+            //val country : kotlin.String = country_example // kotlin.String | Country to view LinkedIn from (ISO alpha-2), e.g. 'us', 'gb'
             //val prefer : kotlin.String = respond-async, wait=25 // kotlin.String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
             //val xCallbackURL : java.net.URI = xCallbackURL_example // java.net.URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.
             //val idempotencyKey : kotlin.String = idempotencyKey_example // kotlin.String | 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call's current state (`Idempotent-Replayed: true`) without running or billing it again; on a different call it is `409 idempotency_key_reused`. Applies to async calls only; on a synchronous call it is ignored. Wins over `idempotency_key`.
@@ -198,8 +198,8 @@ class LinkedInApiTest : ShouldSpec() {
             //val jobType : kotlin.String = jobType_example // kotlin.String | full_time|part_time|contract|temporary|internship|volunteer|other
             //val workplace : kotlin.String = workplace_example // kotlin.String | onsite|remote|hybrid (comma-separated)
             //val sort : kotlin.String = sort_example // kotlin.String | relevant | recent
-            //val start : kotlin.Int = 56 // kotlin.Int | Pagination offset (0, 25, 50, ...)
-            //val country : kotlin.String = country_example // kotlin.String | Residential proxy country
+            //val start : kotlin.Int = 56 // kotlin.Int | Result offset: LinkedIn returns pages of 10; the next page is `start` + `result_count` while `has_more` is true
+            //val country : kotlin.String = country_example // kotlin.String | Country to view LinkedIn from (ISO alpha-2), e.g. 'us', 'gb'
             //val prefer : kotlin.String = respond-async, wait=25 // kotlin.String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
             //val xCallbackURL : java.net.URI = xCallbackURL_example // java.net.URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.
             //val idempotencyKey : kotlin.String = idempotencyKey_example // kotlin.String | 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call's current state (`Idempotent-Replayed: true`) without running or billing it again; on a different call it is `409 idempotency_key_reused`. Applies to async calls only; on a synchronous call it is ignored. Wins over `idempotency_key`.

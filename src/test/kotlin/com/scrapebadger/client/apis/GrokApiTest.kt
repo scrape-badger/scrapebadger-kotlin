@@ -31,8 +31,8 @@ class GrokApiTest : ShouldSpec() {
         should("test grokAskGrokAQuestion") {
             // uncomment below to test grokAskGrokAQuestion
             //val prompt : kotlin.String = prompt_example // kotlin.String | Prompt to send to Grok (max 4000 characters).
-            //val conversationId : kotlin.String = conversationId_example // kotlin.String | Existing Grok conversation to continue.
-            //val mode : kotlin.String = mode_example // kotlin.String | Assistant mode: auto, fast, or expert.
+            //val conversationId : kotlin.String = conversationId_example // kotlin.String | The `conversation_id` of an earlier answer, to continue that conversation.
+            //val mode : kotlin.String = mode_example // kotlin.String | Assistant mode: auto (answers in fast mode), fast, or expert. expert can answer 503 (not billed) asking you to retry with mode=fast.
             //val webSearch : kotlin.String = webSearch_example // kotlin.String | Web and X search: auto, force, or off.
             //val prefer : kotlin.String = respond-async, wait=25 // kotlin.String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
             //val xCallbackURL : java.net.URI = xCallbackURL_example // java.net.URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.
@@ -109,7 +109,7 @@ class GrokApiTest : ShouldSpec() {
             //val brand : kotlin.String = brand_example // kotlin.String | Brand name to measure.
             //val competitors : kotlin.collections.List<kotlin.String?> =  // kotlin.collections.List<kotlin.String?> | Competitor brand names.
             //val brandDomain : kotlin.String = brandDomain_example // kotlin.String | Brand domain for citation rank.
-            //val mode : kotlin.String = mode_example // kotlin.String | Assistant mode: auto, fast, or expert.
+            //val mode : kotlin.String = mode_example // kotlin.String | Assistant mode: auto (answers in fast mode), fast, or expert. expert can answer 503 (not billed) asking you to retry with mode=fast.
             //val webSearch : kotlin.String = webSearch_example // kotlin.String | Web and X search mode.
             //val prefer : kotlin.String = respond-async, wait=25 // kotlin.String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
             //val xCallbackURL : java.net.URI = xCallbackURL_example // java.net.URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.

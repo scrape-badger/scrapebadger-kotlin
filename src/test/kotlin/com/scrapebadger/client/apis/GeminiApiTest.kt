@@ -31,9 +31,9 @@ class GeminiApiTest : ShouldSpec() {
         should("test geminiAskGeminiAQuestion") {
             // uncomment below to test geminiAskGeminiAQuestion
             //val prompt : kotlin.String = prompt_example // kotlin.String | The prompt to send to Gemini (max 4096 characters).
-            //val country : kotlin.String = country_example // kotlin.String | ISO-3166 alpha-2 egress country, e.g. 'US', 'GB', 'DE'.
+            //val country : kotlin.String = country_example // kotlin.String | ISO-3166 alpha-2 country to ask from, e.g. 'US', 'GB', 'DE'.
             //val webSearch : kotlin.String = webSearch_example // kotlin.String | auto (let Gemini decide) | force (ask it to browse) | off (answer from memory). `web_search_triggered` in the response always reports what actually happened.
-            //val imageUrl : kotlin.String = imageUrl_example // kotlin.String | UNAVAILABLE. Signed-out Gemini refuses image questions — it accepts the upload and then answers PERMISSION_DENIED to its own generate RPC, so this returns 422 immediately rather than charging for a render that cannot succeed. Use /v1/chatgpt/ask for image input.
+            //val imageUrl : kotlin.String = imageUrl_example // kotlin.String | UNAVAILABLE: Gemini does not answer image questions through this API, so this returns 422 immediately (not billed). Use /v1/chatgpt/ask for image input.
             //val prefer : kotlin.String = respond-async, wait=25 // kotlin.String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
             //val xCallbackURL : java.net.URI = xCallbackURL_example // java.net.URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.
             //val idempotencyKey : kotlin.String = idempotencyKey_example // kotlin.String | 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call's current state (`Idempotent-Replayed: true`) without running or billing it again; on a different call it is `409 idempotency_key_reused`. Applies to async calls only; on a synchronous call it is ignored. Wins over `idempotency_key`.
@@ -81,7 +81,7 @@ class GeminiApiTest : ShouldSpec() {
             //val domain : kotlin.String = domain_example // kotlin.String | Brand domain, for citation matching.
             //val aliases : kotlin.String = aliases_example // kotlin.String | Comma-separated alternative names.
             //val competitors : kotlin.String = competitors_example // kotlin.String | Comma-separated competitor names.
-            //val country : kotlin.String = country_example // kotlin.String | ISO-3166 alpha-2 egress country.
+            //val country : kotlin.String = country_example // kotlin.String | ISO-3166 alpha-2 country to ask from.
             //val webSearch : kotlin.String = webSearch_example // kotlin.String | auto | force | off
             //val prefer : kotlin.String = respond-async, wait=25 // kotlin.String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
             //val xCallbackURL : java.net.URI = xCallbackURL_example // java.net.URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.

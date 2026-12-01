@@ -91,7 +91,7 @@ Configure ApiKeyAuth:
 
 Get app detail
 
-Full app detail: ratings histogram, installs, pricing, IAP, developer, screenshots, version metadata and what&#39;s-new.
+Full app detail: ratings histogram, installs, pricing, IAP, developer, screenshots, version metadata and what&#39;s-new.  &#x60;developer.developer_id&#x60; is the id from the app&#39;s developer link: numeric where Play has a custom developer page, otherwise the developer name (e.g. \&quot;Spotify AB\&quot;). Pass it as-is to &#x60;/developers/{developer}&#x60;. &#x60;version&#x60; and &#x60;android_version_text&#x60; can be \&quot;Varies with device\&quot;; &#x60;android_version&#x60; is then null.
 
 ### Example
 ```kotlin
@@ -223,7 +223,7 @@ Configure ApiKeyAuth:
 
 Get app reviews
 
-Paginated app reviews via the Play batchexecute RPC.
+Paginated app reviews: send &#x60;next_page_token&#x60; back as &#x60;page_token&#x60; for the next page.
 
 ### Example
 ```kotlin
@@ -305,7 +305,7 @@ A developer&#39;s published apps.
 //import com.scrapebadger.client.models.*
 
 val apiInstance = GooglePlayApi()
-val developer : kotlin.String = developer_example // kotlin.String | Developer name or numeric id
+val developer : kotlin.String = developer_example // kotlin.String | Developer name or numeric id: `developer.developer_id` from app detail
 val country : kotlin.String = country_example // kotlin.String | Play storefront country (gl), ISO 3166-1 alpha-2, e.g. 'US'
 val lang : kotlin.String = lang_example // kotlin.String | Play content language (hl), e.g. 'en' or 'pt-BR'
 val num : kotlin.Int = 56 // kotlin.Int | Max apps; follows rail continuations above the page's directly-rendered slice
@@ -329,7 +329,7 @@ try {
 ```
 
 ### Parameters
-| **developer** | **kotlin.String**| Developer name or numeric id | |
+| **developer** | **kotlin.String**| Developer name or numeric id: &#x60;developer.developer_id&#x60; from app detail | |
 | **country** | **kotlin.String**| Play storefront country (gl), ISO 3166-1 alpha-2, e.g. &#39;US&#39; | [optional] [default to &quot;US&quot;] |
 | **lang** | **kotlin.String**| Play content language (hl), e.g. &#39;en&#39; or &#39;pt-BR&#39; | [optional] [default to &quot;en&quot;] |
 | **num** | **kotlin.Int**| Max apps; follows rail continuations above the page&#39;s directly-rendered slice | [optional] [default to 100] |
@@ -554,7 +554,7 @@ Configure ApiKeyAuth:
 
 Search apps
 
-Search Google Play for apps and games (the ~30 server-rendered results; Play exposes no page parameter).
+Search Google Play for apps and games (Play&#39;s first ~30 results; Play has no further pages).
 
 ### Example
 ```kotlin

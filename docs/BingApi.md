@@ -443,7 +443,7 @@ Configure ApiKeyAuth:
 
 Web search
 
-Bing web SERP — organic results, ads, related searches and total count.
+Bing web SERP — organic results, ads, related searches and total count.  Each ad carries its &#x60;block&#x60; on the page (top, middle, bottom or right). &#x60;total_results&#x60; is null when Bing shows no result count.
 
 ### Example
 ```kotlin

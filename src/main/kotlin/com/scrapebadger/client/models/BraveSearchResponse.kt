@@ -30,8 +30,8 @@ import com.squareup.moshi.JsonClass
  * @param safeSearch 
  * @param resultCount 
  * @param results 
- * @param queryInfo 
- * @param sourceUrl 
+ * @param queryInfo How Brave read the query (original and altered query, spellcheck, related queries, operators, safesearch) and the `applied_preferences`.
+ * @param sourceUrl The Brave Search results page for the same request.
  * @param fetchedAt 
  * @param fetchedUtc 
  * @param page 
@@ -67,9 +67,11 @@ data class BraveSearchResponse (
     @Json(name = "results")
     val results: kotlin.collections.List<BraveResult>,
 
+    /* How Brave read the query (original and altered query, spellcheck, related queries, operators, safesearch) and the `applied_preferences`. */
     @Json(name = "query_info")
     val queryInfo: kotlin.collections.Map<kotlin.String, kotlin.Any>,
 
+    /* The Brave Search results page for the same request. */
     @Json(name = "source_url")
     val sourceUrl: kotlin.String,
 

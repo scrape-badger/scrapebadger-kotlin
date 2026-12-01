@@ -41,7 +41,7 @@ class AutoScout24ApiTest : ShouldSpec() {
         // to test autoscout24GetListing
         should("test autoscout24GetListing") {
             // uncomment below to test autoscout24GetListing
-            //val url : kotlin.String = url_example // kotlin.String | Full HTTPS listing URL from search results. Supply url or listing_id, not both.
+            //val url : kotlin.String = url_example // kotlin.String | Full HTTPS listing URL from search results, including online-purchase `/smyle/details/<uuid>/` URLs. Supply url or listing_id, not both.
             //val listingId : kotlin.String = listingId_example // kotlin.String | Listing UUID from search results; requires no SEO slug.
             //val market : kotlin.String = market_example // kotlin.String | Inferred from URL, otherwise de. Explicit market must match the URL host.
             //val prefer : kotlin.String = respond-async, wait=25 // kotlin.String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.

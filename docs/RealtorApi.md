@@ -322,7 +322,7 @@ val bathsMin : kotlin.Int = 56 // kotlin.Int |
 val sqftMin : kotlin.Int = 56 // kotlin.Int | US only
 val sqftMax : kotlin.Int = 56 // kotlin.Int | US only
 val propertyType : kotlin.String = propertyType_example // kotlin.String | US only, CSV of property types
-val sort : kotlin.String = sort_example // kotlin.String | relevant | newest | price_low | price_high | photo_count
+val sort : kotlin.String = sort_example // kotlin.String | relevant | newest | price_low | price_high | photo_count | open_house. US sold searches default to (and `newest` means) most recently sold first.
 val page : kotlin.Int = 56 // kotlin.Int | 
 val limit : kotlin.Int = 56 // kotlin.Int | 
 val latMin : java.math.BigDecimal = 8.14 // java.math.BigDecimal | CA bbox south
@@ -359,7 +359,7 @@ try {
 | **sqftMin** | **kotlin.Int**| US only | [optional] |
 | **sqftMax** | **kotlin.Int**| US only | [optional] |
 | **propertyType** | **kotlin.String**| US only, CSV of property types | [optional] |
-| **sort** | **kotlin.String**| relevant | newest | price_low | price_high | photo_count | [optional] [default to &quot;relevant&quot;] |
+| **sort** | **kotlin.String**| relevant | newest | price_low | price_high | photo_count | open_house. US sold searches default to (and &#x60;newest&#x60; means) most recently sold first. | [optional] [default to &quot;relevant&quot;] |
 | **page** | **kotlin.Int**|  | [optional] [default to 1] |
 | **limit** | **kotlin.Int**|  | [optional] |
 | **latMin** | **java.math.BigDecimal**| CA bbox south | [optional] |

@@ -101,7 +101,7 @@ class RealtorApiTest : ShouldSpec() {
             //val sqftMin : kotlin.Int = 56 // kotlin.Int | US only
             //val sqftMax : kotlin.Int = 56 // kotlin.Int | US only
             //val propertyType : kotlin.String = propertyType_example // kotlin.String | US only, CSV of property types
-            //val sort : kotlin.String = sort_example // kotlin.String | relevant | newest | price_low | price_high | photo_count
+            //val sort : kotlin.String = sort_example // kotlin.String | relevant | newest | price_low | price_high | photo_count | open_house. US sold searches default to (and `newest` means) most recently sold first.
             //val page : kotlin.Int = 56 // kotlin.Int | 
             //val limit : kotlin.Int = 56 // kotlin.Int | 
             //val latMin : java.math.BigDecimal = 8.14 // java.math.BigDecimal | CA bbox south

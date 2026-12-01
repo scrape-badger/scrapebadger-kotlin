@@ -101,7 +101,7 @@ class GooglePlayApiTest : ShouldSpec() {
         // to test googlePlayGetDeveloperApps
         should("test googlePlayGetDeveloperApps") {
             // uncomment below to test googlePlayGetDeveloperApps
-            //val developer : kotlin.String = developer_example // kotlin.String | Developer name or numeric id
+            //val developer : kotlin.String = developer_example // kotlin.String | Developer name or numeric id: `developer.developer_id` from app detail
             //val country : kotlin.String = country_example // kotlin.String | Play storefront country (gl), ISO 3166-1 alpha-2, e.g. 'US'
             //val lang : kotlin.String = lang_example // kotlin.String | Play content language (hl), e.g. 'en' or 'pt-BR'
             //val num : kotlin.Int = 56 // kotlin.Int | Max apps; follows rail continuations above the page's directly-rendered slice

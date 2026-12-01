@@ -1804,7 +1804,7 @@ Configure ApiKeyAuth:
 
 Stream formats
 
-Stream/format metadata (best-effort; media URLs may be PO-token gated).
+Stream/format metadata (best-effort; YouTube may refuse direct downloads of some media URLs).
 
 ### Example
 ```kotlin

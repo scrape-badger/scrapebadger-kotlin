@@ -28,7 +28,7 @@ Search Yandex Images by text — thumbnail, full-res URL, dimensions, source pag
 
 val apiInstance = YandexApi()
 val query : kotlin.String = query_example // kotlin.String | Image search query, e.g. 'coffee machine'
-val domain : kotlin.String = domain_example // kotlin.String | Yandex market: 'tr' (yandex.com.tr, DEFAULT — the domain that reliably clears anti-bot), 'com', 'ru', 'by', 'kz', 'uz'. 'com'/'ru' have a lower success rate.
+val domain : kotlin.String = domain_example // kotlin.String | Yandex market: 'tr' (yandex.com.tr, the default and the most reliable), 'com', 'ru', 'by', 'kz', 'uz'. 'com'/'ru' have a lower success rate.
 val page : kotlin.Int = 56 // kotlin.Int | 
 val prefer : kotlin.String = respond-async, wait=25 // kotlin.String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
 val xCallbackURL : java.net.URI = xCallbackURL_example // java.net.URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.
@@ -51,7 +51,7 @@ try {
 
 ### Parameters
 | **query** | **kotlin.String**| Image search query, e.g. &#39;coffee machine&#39; | |
-| **domain** | **kotlin.String**| Yandex market: &#39;tr&#39; (yandex.com.tr, DEFAULT — the domain that reliably clears anti-bot), &#39;com&#39;, &#39;ru&#39;, &#39;by&#39;, &#39;kz&#39;, &#39;uz&#39;. &#39;com&#39;/&#39;ru&#39; have a lower success rate. | [optional] [default to &quot;tr&quot;] |
+| **domain** | **kotlin.String**| Yandex market: &#39;tr&#39; (yandex.com.tr, the default and the most reliable), &#39;com&#39;, &#39;ru&#39;, &#39;by&#39;, &#39;kz&#39;, &#39;uz&#39;. &#39;com&#39;/&#39;ru&#39; have a lower success rate. | [optional] [default to &quot;tr&quot;] |
 | **page** | **kotlin.Int**|  | [optional] [default to 1] |
 | **prefer** | **kotlin.String**| &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. | [optional] |
 | **xCallbackURL** | **java.net.URI**| An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. | [optional] |
@@ -146,7 +146,7 @@ Configure ApiKeyAuth:
 
 Reverse image search
 
-Reverse image search by URL — hosting pages, similar images, tags, other sizes.
+Reverse image search by URL — hosting pages, similar images, tags, other sizes.  An image Yandex cannot download answers an unbilled 422; check that the URL is public and points at an image.
 
 ### Example
 ```kotlin
@@ -156,7 +156,7 @@ Reverse image search by URL — hosting pages, similar images, tags, other sizes
 
 val apiInstance = YandexApi()
 val imageUrl : kotlin.String = imageUrl_example // kotlin.String | Public URL of the image to reverse-search
-val domain : kotlin.String = domain_example // kotlin.String | Yandex market: 'tr' (yandex.com.tr, DEFAULT — the domain that reliably clears anti-bot), 'com', 'ru', 'by', 'kz', 'uz'. 'com'/'ru' have a lower success rate.
+val domain : kotlin.String = domain_example // kotlin.String | Yandex market: 'tr' (yandex.com.tr, the default and the most reliable), 'com', 'ru', 'by', 'kz', 'uz'. 'com'/'ru' have a lower success rate.
 val prefer : kotlin.String = respond-async, wait=25 // kotlin.String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
 val xCallbackURL : java.net.URI = xCallbackURL_example // java.net.URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.
 val idempotencyKey : kotlin.String = idempotencyKey_example // kotlin.String | 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call's current state (`Idempotent-Replayed: true`) without running or billing it again; on a different call it is `409 idempotency_key_reused`. Applies to async calls only; on a synchronous call it is ignored. Wins over `idempotency_key`.
@@ -178,7 +178,7 @@ try {
 
 ### Parameters
 | **imageUrl** | **kotlin.String**| Public URL of the image to reverse-search | |
-| **domain** | **kotlin.String**| Yandex market: &#39;tr&#39; (yandex.com.tr, DEFAULT — the domain that reliably clears anti-bot), &#39;com&#39;, &#39;ru&#39;, &#39;by&#39;, &#39;kz&#39;, &#39;uz&#39;. &#39;com&#39;/&#39;ru&#39; have a lower success rate. | [optional] [default to &quot;tr&quot;] |
+| **domain** | **kotlin.String**| Yandex market: &#39;tr&#39; (yandex.com.tr, the default and the most reliable), &#39;com&#39;, &#39;ru&#39;, &#39;by&#39;, &#39;kz&#39;, &#39;uz&#39;. &#39;com&#39;/&#39;ru&#39; have a lower success rate. | [optional] [default to &quot;tr&quot;] |
 | **prefer** | **kotlin.String**| &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. | [optional] |
 | **xCallbackURL** | **java.net.URI**| An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. | [optional] |
 | **idempotencyKey** | **kotlin.String**| 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. | [optional] |
@@ -211,7 +211,7 @@ Configure ApiKeyAuth:
 
 Web search
 
-Search Yandex web results — organic results, ads, displayed URLs, snippets.
+Search Yandex web results — organic results with title, site name, displayed URL, snippet and favicon, plus ads.
 
 ### Example
 ```kotlin
@@ -221,10 +221,10 @@ Search Yandex web results — organic results, ads, displayed URLs, snippets.
 
 val apiInstance = YandexApi()
 val query : kotlin.String = query_example // kotlin.String | Search query, e.g. 'coffee machine'
-val domain : kotlin.String = domain_example // kotlin.String | Yandex market: 'tr' (yandex.com.tr, DEFAULT — the domain that reliably clears anti-bot), 'com', 'ru', 'by', 'kz', 'uz'. 'com'/'ru' have a lower success rate.
+val domain : kotlin.String = domain_example // kotlin.String | Yandex market: 'tr' (yandex.com.tr, the default), 'com', 'ru', 'by', 'kz', 'uz'. com, ru, by, kz and uz return that market's results from yandex.com.tr: the response `domain` says yandex.com.tr.
 val page : kotlin.Int = 56 // kotlin.Int | 
 val lr : kotlin.Int = 56 // kotlin.Int | Yandex region id, e.g. 213=Moscow, 84=USA
-val lang : kotlin.String = lang_example // kotlin.String | UI language: ru, en, tr, be, kk, uk
+val lang : kotlin.String = lang_example // kotlin.String | Only results in this language: ru, en, tr, be, kk, uk. Not a UI language; omit it (the default) for results in any language.
 val prefer : kotlin.String = respond-async, wait=25 // kotlin.String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
 val xCallbackURL : java.net.URI = xCallbackURL_example // java.net.URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.
 val idempotencyKey : kotlin.String = idempotencyKey_example // kotlin.String | 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call's current state (`Idempotent-Replayed: true`) without running or billing it again; on a different call it is `409 idempotency_key_reused`. Applies to async calls only; on a synchronous call it is ignored. Wins over `idempotency_key`.
@@ -246,10 +246,10 @@ try {
 
 ### Parameters
 | **query** | **kotlin.String**| Search query, e.g. &#39;coffee machine&#39; | |
-| **domain** | **kotlin.String**| Yandex market: &#39;tr&#39; (yandex.com.tr, DEFAULT — the domain that reliably clears anti-bot), &#39;com&#39;, &#39;ru&#39;, &#39;by&#39;, &#39;kz&#39;, &#39;uz&#39;. &#39;com&#39;/&#39;ru&#39; have a lower success rate. | [optional] [default to &quot;tr&quot;] |
+| **domain** | **kotlin.String**| Yandex market: &#39;tr&#39; (yandex.com.tr, the default), &#39;com&#39;, &#39;ru&#39;, &#39;by&#39;, &#39;kz&#39;, &#39;uz&#39;. com, ru, by, kz and uz return that market&#39;s results from yandex.com.tr: the response &#x60;domain&#x60; says yandex.com.tr. | [optional] [default to &quot;tr&quot;] |
 | **page** | **kotlin.Int**|  | [optional] [default to 1] |
 | **lr** | **kotlin.Int**| Yandex region id, e.g. 213&#x3D;Moscow, 84&#x3D;USA | [optional] |
-| **lang** | **kotlin.String**| UI language: ru, en, tr, be, kk, uk | [optional] |
+| **lang** | **kotlin.String**| Only results in this language: ru, en, tr, be, kk, uk. Not a UI language; omit it (the default) for results in any language. | [optional] |
 | **prefer** | **kotlin.String**| &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. | [optional] |
 | **xCallbackURL** | **java.net.URI**| An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. | [optional] |
 | **idempotencyKey** | **kotlin.String**| 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. | [optional] |

@@ -737,7 +737,7 @@ class RedfinApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
 
     /**
      * Search properties
-     * Search Redfin for for-sale / for-rent / recently-sold properties.
+     * Search Redfin homes for sale: active and coming-soon listings.  There is no status filter: rentals and sold homes are not returned.
      * @param location City/state, ZIP, address or neighborhood
      * @param page  (optional, default to 1)
      * @param sort relevant|newest|price_high_to_low|price_low_to_high|square_feet|lot_size|price_per_sqft|beds|baths (optional)
@@ -793,7 +793,7 @@ class RedfinApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
 
     /**
      * Search properties
-     * Search Redfin for for-sale / for-rent / recently-sold properties.
+     * Search Redfin homes for sale: active and coming-soon listings.  There is no status filter: rentals and sold homes are not returned.
      * @param location City/state, ZIP, address or neighborhood
      * @param page  (optional, default to 1)
      * @param sort relevant|newest|price_high_to_low|price_low_to_high|square_feet|lot_size|price_per_sqft|beds|baths (optional)

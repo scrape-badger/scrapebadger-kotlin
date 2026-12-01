@@ -412,7 +412,7 @@ All URIs are relative to *https://scrapebadger.com*
 | *LinkedInApi* | [**linkedinGetAPublicArticle**](docs/LinkedInApi.md#linkedingetapublicarticle) | **GET** /v1/linkedin/articles/{article_slug} | Get a public article |
 | *LinkedInApi* | [**linkedinGetAPublicPost**](docs/LinkedInApi.md#linkedingetapublicpost) | **GET** /v1/linkedin/posts/{post_slug} | Get a public post |
 | *LinkedInApi* | [**linkedinGetCompany**](docs/LinkedInApi.md#linkedingetcompany) | **GET** /v1/linkedin/companies/{universal_name} | Get company |
-| *LinkedInApi* | [**linkedinGetFullProfileThroughTheAuthenticatedProjection**](docs/LinkedInApi.md#linkedingetfullprofilethroughtheauthenticatedprojection) | **GET** /v1/linkedin/profiles/{public_id}/full | Get full profile through the authenticated projection |
+| *LinkedInApi* | [**linkedinGetFullProfileThroughTheAuthenticatedProjection**](docs/LinkedInApi.md#linkedingetfullprofilethroughtheauthenticatedprojection) | **GET** /v1/linkedin/profiles/{public_id}/full | Get full profile |
 | *LinkedInApi* | [**linkedinGetJobDetail**](docs/LinkedInApi.md#linkedingetjobdetail) | **GET** /v1/linkedin/jobs/{job_id} | Get job detail |
 | *LinkedInApi* | [**linkedinGetPublicProfile**](docs/LinkedInApi.md#linkedingetpublicprofile) | **GET** /v1/linkedin/profiles/{public_id} | Get public profile |
 | *LinkedInApi* | [**linkedinGetSchool**](docs/LinkedInApi.md#linkedingetschool) | **GET** /v1/linkedin/schools/{universal_name} | Get school |

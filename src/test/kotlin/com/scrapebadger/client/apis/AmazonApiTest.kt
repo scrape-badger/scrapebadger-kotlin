@@ -122,11 +122,11 @@ class AmazonApiTest : ShouldSpec() {
             //val star : kotlin.String = star_example // kotlin.String | 1-5 | one_star..five_star | positive | critical | all_stars
             //val verifiedOnly : kotlin.Boolean = true // kotlin.Boolean | 
             //val mediaOnly : kotlin.Boolean = true // kotlin.Boolean | 
-            //val mode : kotlin.String = mode_example // kotlin.String | public (anonymous featured block) | full (authenticated account pool)
+            //val mode : kotlin.String = mode_example // kotlin.String | public: the reviews shown on the product page (fast; a subset) | full: the deeper review history, collected across Amazon's review pages (slower)
             //val maxPages : kotlin.Int = 56 // kotlin.Int | full mode: pages to walk per star sweep
             //val perStar : kotlin.Boolean = true // kotlin.Boolean | full mode: sweep each star filter and merge + dedupe
             //val limit : kotlin.Int = 56 // kotlin.Int | full mode: stop at this many distinct reviews
-            //val wootOffer : kotlin.String = wootOffer_example // kotlin.String | full mode + .com: URL (or slug) of a CURRENT woot.com offer page carrying the ASIN — unlocks the anonymous woot reviews endpoint as a bonus transport after the account pool
+            //val wootOffer : kotlin.String = wootOffer_example // kotlin.String | full mode, amazon.com only: URL (or slug) of a current woot.com offer page for the same product. Its reviews are merged in, deduplicated by review id.
             //val prefer : kotlin.String = respond-async, wait=25 // kotlin.String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
             //val xCallbackURL : java.net.URI = xCallbackURL_example // java.net.URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.
             //val idempotencyKey : kotlin.String = idempotencyKey_example // kotlin.String | 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call's current state (`Idempotent-Replayed: true`) without running or billing it again; on a different call it is `409 idempotency_key_reused`. Applies to async calls only; on a synchronous call it is ignored. Wins over `idempotency_key`.
