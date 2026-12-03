@@ -304,7 +304,7 @@ class GoogleApiTest : ShouldSpec() {
             //val safe : kotlin.String = safe_example // kotlin.String | Safe search: off or active
             //val filter : kotlin.Int = 56 // kotlin.Int | 
             //val nfpr : kotlin.Int = 56 // kotlin.Int | Disable auto-correction
-            //val requireResolvedLinks : kotlin.Boolean = true // kotlin.Boolean | Require direct organic result URLs: Google redirect links are resolved before the response is sent. JSON only. Returns HTTP 503 (not billed) when the links cannot all be resolved in time; retry, or leave it off and resolve them later with `POST /v1/google/resolve`.
+            //val requireResolvedLinks : kotlin.Boolean = true // kotlin.Boolean | Accepted for compatibility with `GET /v1/google/search`. It changes nothing here: Light links are always the result's own URL.
             //val output : kotlin.String = output_example // kotlin.String | 
             //val oq : kotlin.String = oq_example // kotlin.String | Original query sent to Google. Defaults to q; an empty string omits it.
             //val sourceid : kotlin.String = sourceid_example // kotlin.String | Google source identifier. Defaults to chrome; an empty string omits it.
@@ -314,8 +314,8 @@ class GoogleApiTest : ShouldSpec() {
             //val lon : java.math.BigDecimal = 8.14 // java.math.BigDecimal | Longitude; supply together with lat.
             //val radius : java.math.BigDecimal = 8.14 // java.math.BigDecimal | Location accuracy in meters; requires lat/lon or a named city with a known center.
             //val colorScheme : kotlin.String = colorScheme_example // kotlin.String | Google color scheme.
-            //val tbm : kotlin.String = tbm_example // kotlin.String | Google search type. Use output=html for verticals; dedicated APIs provide parsed vertical results.
-            //val udm : kotlin.String = udm_example // kotlin.String | Google result filter: web or 14 for web, 18 for forums. Other verticals require output=html.
+            //val tbm : kotlin.String = tbm_example // kotlin.String | Not supported on Light: any value answers 422. Light returns web results only; use `GET /v1/google/search` or a dedicated API for other search types.
+            //val udm : kotlin.String = udm_example // kotlin.String | Only 14 or web (web results) is accepted; any other value answers 422.
             //val noCache : kotlin.Boolean = true // kotlin.Boolean | Ignored: responses are never cached.
             //val asDt : kotlin.String = asDt_example // kotlin.String | Site restriction mode: i includes, e excludes as_sitesearch.
             //val asEpq : kotlin.String = asEpq_example // kotlin.String | Exact phrase.
@@ -328,15 +328,15 @@ class GoogleApiTest : ShouldSpec() {
             //val asQdr : kotlin.String = asQdr_example // kotlin.String | Time range, such as d, w, m or y1.
             //val asRq : kotlin.String = asRq_example // kotlin.String | Related URL; availability depends on Google.
             //val asSitesearch : kotlin.String = asSitesearch_example // kotlin.String | Restrict results to a site.
-            //val device : kotlin.String = device_example // kotlin.String | Device target.
-            //val userAgent : kotlin.String = userAgent_example // kotlin.String | Custom User-Agent.
+            //val device : kotlin.String = device_example // kotlin.String | Accepted and echoed in `search_metadata.requested_device`. Does not change Light results.
+            //val userAgent : kotlin.String = userAgent_example // kotlin.String | Accepted; `search_metadata.custom_user_agent` says whether it was sent. Does not change Light results.
             //val cr : kotlin.String = cr_example // kotlin.String | Country restrict.
-            //val ludocid : kotlin.String = ludocid_example // kotlin.String | Place CID.
-            //val lsig : kotlin.String = lsig_example // kotlin.String | Map view ID.
-            //val kgmid : kotlin.String = kgmid_example // kotlin.String | Knowledge Graph entity ID.
+            //val ludocid : kotlin.String = ludocid_example // kotlin.String | Place CID. Not supported on Light: answers 422.
+            //val lsig : kotlin.String = lsig_example // kotlin.String | Map view ID. Not supported on Light: answers 422.
+            //val kgmid : kotlin.String = kgmid_example // kotlin.String | Knowledge Graph entity ID. Not supported on Light: answers 422.
             //val si : kotlin.String = si_example // kotlin.String | Cached Google parameters.
-            //val ibp : kotlin.String = ibp_example // kotlin.String | Layout control.
-            //val uds : kotlin.String = uds_example // kotlin.String | Google filter string.
+            //val ibp : kotlin.String = ibp_example // kotlin.String | Layout control. Not supported on Light: answers 422.
+            //val uds : kotlin.String = uds_example // kotlin.String | Google filter string. Not supported on Light: answers 422.
             //val prefer : kotlin.String = respond-async, wait=25 // kotlin.String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
             //val xCallbackURL : java.net.URI = xCallbackURL_example // java.net.URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.
             //val idempotencyKey : kotlin.String = idempotencyKey_example // kotlin.String | 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call's current state (`Idempotent-Replayed: true`) without running or billing it again; on a different call it is `409 idempotency_key_reused`. Applies to async calls only; on a synchronous call it is ignored. Wins over `idempotency_key`.
@@ -469,7 +469,7 @@ class GoogleApiTest : ShouldSpec() {
             //val checkIn : kotlin.String = checkIn_example // kotlin.String | YYYY-MM-DD
             //val checkOut : kotlin.String = checkOut_example // kotlin.String | YYYY-MM-DD
             //val adults : kotlin.Int = 56 // kotlin.Int | 
-            //val currency : kotlin.String = currency_example // kotlin.String | Accepted; rates are returned as Google shows them (no conversion)
+            //val currency : kotlin.String = currency_example // kotlin.String | ISO 4217 code the rates are given in, any currency Google Hotels offers (USD, EUR, GBP, JPY, ...); another code is a 422
             //val gl : kotlin.String = gl_example // kotlin.String | 
             //val hl : kotlin.String = hl_example // kotlin.String | Language code
             //val prefer : kotlin.String = respond-async, wait=25 // kotlin.String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
@@ -678,6 +678,7 @@ class GoogleApiTest : ShouldSpec() {
             //val gl : kotlin.String = gl_example // kotlin.String | 
             //val hl : kotlin.String = hl_example // kotlin.String | 
             //val start : kotlin.Int = 56 // kotlin.Int | 
+            //val page : kotlin.Int = 56 // kotlin.Int | 1-based page of 20 places (page 2 is start=20); wins over start. pagination.next is the next page's number, null on the last page.
             //val prefer : kotlin.String = respond-async, wait=25 // kotlin.String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
             //val xCallbackURL : java.net.URI = xCallbackURL_example // java.net.URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.
             //val idempotencyKey : kotlin.String = idempotencyKey_example // kotlin.String | 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call's current state (`Idempotent-Replayed: true`) without running or billing it again; on a different call it is `409 idempotency_key_reused`. Applies to async calls only; on a synchronous call it is ignored. Wins over `idempotency_key`.
@@ -685,7 +686,7 @@ class GoogleApiTest : ShouldSpec() {
             //val asyncWait : kotlin.Int = 56 // kotlin.Int | Seconds (0-120; values outside are clamped) to wait for the result before answering `202`. Implies async. Not sent to the scraper.
             //val callbackUrl : java.net.URI = callbackUrl_example // java.net.URI | Query form of `X-Callback-URL` (URL-encode it). Implies async; on its own the answer is an immediate `202` (wait 0). Not sent to the scraper.
             //val idempotencyKey2 : kotlin.String = idempotencyKey_example // kotlin.String | Query form of `Idempotency-Key`. Not sent to the scraper.
-            //val result : kotlin.Any = apiInstance.googleSearchGoogleMapsPlaces(q, ll, gl, hl, start, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2)
+            //val result : kotlin.Any = apiInstance.googleSearchGoogleMapsPlaces(q, ll, gl, hl, start, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2)
             //result shouldBe ("TODO")
         }
 
@@ -756,9 +757,13 @@ class GoogleApiTest : ShouldSpec() {
             //val checkOut : kotlin.String = checkOut_example // kotlin.String | YYYY-MM-DD
             //val adults : kotlin.Int = 56 // kotlin.Int | 
             //val children : kotlin.Int = 56 // kotlin.Int | 
-            //val currency : kotlin.String = currency_example // kotlin.String | 
+            //val currency : kotlin.String = currency_example // kotlin.String | ISO 4217 code the rates are given in, any currency Google Hotels offers (USD, EUR, GBP, JPY, ...); another code is a 422
             //val gl : kotlin.String = gl_example // kotlin.String | 
             //val hl : kotlin.String = hl_example // kotlin.String | Language code
+            //val sortBy : kotlin.String = sortBy_example // kotlin.String | Order of the results, as Google Hotels' Sort by menu: relevance (default), lowest price, highest rating, most reviewed
+            //val minPrice : kotlin.Int = 56 // kotlin.Int | Lowest nightly rate to keep, in whole units of `currency`
+            //val maxPrice : kotlin.Int = 56 // kotlin.Int | Highest nightly rate to keep, in whole units of `currency`; not below min_price
+            //val hotelClass : kotlin.String = hotelClass_example // kotlin.String | Star classes to keep, 2 to 5: one (`4`) or a comma-separated list (`4,5`)
             //val prefer : kotlin.String = respond-async, wait=25 // kotlin.String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
             //val xCallbackURL : java.net.URI = xCallbackURL_example // java.net.URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.
             //val idempotencyKey : kotlin.String = idempotencyKey_example // kotlin.String | 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call's current state (`Idempotent-Replayed: true`) without running or billing it again; on a different call it is `409 idempotency_key_reused`. Applies to async calls only; on a synchronous call it is ignored. Wins over `idempotency_key`.
@@ -766,7 +771,7 @@ class GoogleApiTest : ShouldSpec() {
             //val asyncWait : kotlin.Int = 56 // kotlin.Int | Seconds (0-120; values outside are clamped) to wait for the result before answering `202`. Implies async. Not sent to the scraper.
             //val callbackUrl : java.net.URI = callbackUrl_example // java.net.URI | Query form of `X-Callback-URL` (URL-encode it). Implies async; on its own the answer is an immediate `202` (wait 0). Not sent to the scraper.
             //val idempotencyKey2 : kotlin.String = idempotencyKey_example // kotlin.String | Query form of `Idempotency-Key`. Not sent to the scraper.
-            //val result : kotlin.Any = apiInstance.googleSearchHotels(q, checkIn, checkOut, adults, children, currency, gl, hl, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2)
+            //val result : kotlin.Any = apiInstance.googleSearchHotels(q, checkIn, checkOut, adults, children, currency, gl, hl, sortBy, minPrice, maxPrice, hotelClass, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2)
             //result shouldBe ("TODO")
         }
 

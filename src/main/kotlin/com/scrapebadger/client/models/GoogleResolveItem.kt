@@ -22,13 +22,13 @@ import com.squareup.moshi.JsonClass
 /**
  * One result to resolve: its `link_token`, plus any fields to get back with it.
  *
- * @param linkToken The `link_token` of an organic result, from a Google Search or Light Search response or from an earlier resolve response.
+ * @param linkToken The `link_token` of an organic result, from a Google Search response or from an earlier resolve response.
  */
 
 
 data class GoogleResolveItem (
 
-    /* The `link_token` of an organic result, from a Google Search or Light Search response or from an earlier resolve response. */
+    /* The `link_token` of an organic result, from a Google Search response or from an earlier resolve response. */
     @Json(name = "link_token")
     val linkToken: kotlin.String
 

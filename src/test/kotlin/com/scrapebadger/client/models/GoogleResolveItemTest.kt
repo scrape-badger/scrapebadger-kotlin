@@ -25,7 +25,7 @@ class GoogleResolveItemTest : ShouldSpec() {
         // uncomment below to create an instance of GoogleResolveItem
         //val modelInstance = GoogleResolveItem()
 
-        // to test the property `linkToken` - The `link_token` of an organic result, from a Google Search or Light Search response or from an earlier resolve response.
+        // to test the property `linkToken` - The `link_token` of an organic result, from a Google Search response or from an earlier resolve response.
         should("test linkToken") {
             // uncomment below to test the property
             //modelInstance.linkToken shouldBe ("TODO")

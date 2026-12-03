@@ -1614,7 +1614,7 @@ Search videos / channels / playlists with the full filter matrix.
 val apiInstance = YouTubeApi()
 val query : kotlin.String = query_example // kotlin.String | Search keywords
 val type : kotlin.String = type_example // kotlin.String | video|channel|playlist|movie|all
-val sortBy : kotlin.String = sortBy_example // kotlin.String | relevance|date|views|rating
+val sortBy : kotlin.String = sortBy_example // kotlin.String | relevance|views (YouTube's Popularity order). YouTube no longer sorts search by upload date or rating: date and rating return the relevance order; use upload_date for recent uploads
 val uploadDate : kotlin.String = uploadDate_example // kotlin.String | hour|today|week|month|year
 val duration : kotlin.String = duration_example // kotlin.String | short|medium|long
 val features : kotlin.String = features_example // kotlin.String | hd,4k,360,vr180,3d,hdr,cc,subtitles,live
@@ -1643,7 +1643,7 @@ try {
 ### Parameters
 | **query** | **kotlin.String**| Search keywords | |
 | **type** | **kotlin.String**| video|channel|playlist|movie|all | [optional] |
-| **sortBy** | **kotlin.String**| relevance|date|views|rating | [optional] |
+| **sortBy** | **kotlin.String**| relevance|views (YouTube&#39;s Popularity order). YouTube no longer sorts search by upload date or rating: date and rating return the relevance order; use upload_date for recent uploads | [optional] |
 | **uploadDate** | **kotlin.String**| hour|today|week|month|year | [optional] |
 | **duration** | **kotlin.String**| short|medium|long | [optional] |
 | **features** | **kotlin.String**| hd,4k,360,vr180,3d,hdr,cc,subtitles,live | [optional] |

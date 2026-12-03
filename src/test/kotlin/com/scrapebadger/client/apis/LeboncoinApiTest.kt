@@ -180,9 +180,9 @@ class LeboncoinApiTest : ShouldSpec() {
         should("test leboncoinSearchLeboncoinAds") {
             // uncomment below to test leboncoinSearchLeboncoinAds
             //val text : kotlin.String = text_example // kotlin.String | Free-text query
-            //val category : kotlin.String = category_example // kotlin.String | Category id (see /categories)
-            //val regionId : kotlin.String = regionId_example // kotlin.String | Region id (see /regions)
-            //val departmentId : kotlin.String = departmentId_example // kotlin.String | Department id, e.g. 75
+            //val category : kotlin.String = category_example // kotlin.String | Category id, key or label from /categories, e.g. 2 or voitures (cars). A value Leboncoin cannot filter by is a 422.
+            //val regionId : kotlin.String = regionId_example // kotlin.String | Region id, key or name from /regions, e.g. 12 or Ile-de-France
+            //val departmentId : kotlin.String = departmentId_example // kotlin.String | Department id or name from /departments, e.g. 75 or Paris. An overseas department searches its region; Leboncoin has no departments in Corsica (use region_id=9).
             //val city : kotlin.String = city_example // kotlin.String | 
             //val zipcode : kotlin.String = zipcode_example // kotlin.String | 
             //val priceMin : kotlin.Int = 56 // kotlin.Int | 
