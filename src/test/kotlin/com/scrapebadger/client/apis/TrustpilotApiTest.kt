@@ -36,7 +36,7 @@ class TrustpilotApiTest : ShouldSpec() {
         // to test trustpilotGetBusiness
         should("test trustpilotGetBusiness") {
             // uncomment below to test trustpilotGetBusiness
-            //val domain : kotlin.String = domain_example // kotlin.String | The business's website as Trustpilot lists it, as in trustpilot.com/review/<domain>: www.amazon.com, paypal.com/uk. A Trustpilot review page URL also works.
+            //val domain : kotlin.String = domain_example // kotlin.String | The business's website as Trustpilot lists it, as in trustpilot.com/review/<domain>: www.amazon.com, paypal.com/uk. A Trustpilot review page address also works, written without https://, such as www.trustpilot.com/review/www.amazon.com.
             //val prefer : kotlin.String = respond-async, wait=25 // kotlin.String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
             //val xCallbackURL : java.net.URI = xCallbackURL_example // java.net.URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.
             //val idempotencyKey : kotlin.String = idempotencyKey_example // kotlin.String | 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call's current state (`Idempotent-Replayed: true`) without running or billing it again; on a different call it is `409 idempotency_key_reused`. Applies to async calls only; on a synchronous call it is ignored. Wins over `idempotency_key`.
@@ -51,7 +51,7 @@ class TrustpilotApiTest : ShouldSpec() {
         // to test trustpilotGetBusinessReviews
         should("test trustpilotGetBusinessReviews") {
             // uncomment below to test trustpilotGetBusinessReviews
-            //val domain : kotlin.String = domain_example // kotlin.String | The business's website as Trustpilot lists it, as in trustpilot.com/review/<domain>: www.amazon.com, paypal.com/uk. A Trustpilot review page URL also works.
+            //val domain : kotlin.String = domain_example // kotlin.String | The business's website as Trustpilot lists it, as in trustpilot.com/review/<domain>: www.amazon.com, paypal.com/uk. A Trustpilot review page address also works, written without https://, such as www.trustpilot.com/review/www.amazon.com.
             //val page : kotlin.Int = 56 // kotlin.Int | 1-based page of 20 reviews. Trustpilot shows 10 pages of each list; narrow it with stars, languages or date to reach older reviews.
             //val stars : kotlin.String = stars_example // kotlin.String | Comma-separated star ratings to keep, e.g. 1,2.
             //val languages : kotlin.String = languages_example // kotlin.String | all, or a two-letter language code (see review_languages in the business).

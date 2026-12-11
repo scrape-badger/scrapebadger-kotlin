@@ -27,7 +27,7 @@ A business&#39;s Trustpilot profile: TrustScore, star distribution, categories, 
 //import com.scrapebadger.client.models.*
 
 val apiInstance = TrustpilotApi()
-val domain : kotlin.String = domain_example // kotlin.String | The business's website as Trustpilot lists it, as in trustpilot.com/review/<domain>: www.amazon.com, paypal.com/uk. A Trustpilot review page URL also works.
+val domain : kotlin.String = domain_example // kotlin.String | The business's website as Trustpilot lists it, as in trustpilot.com/review/<domain>: www.amazon.com, paypal.com/uk. A Trustpilot review page address also works, written without https://, such as www.trustpilot.com/review/www.amazon.com.
 val prefer : kotlin.String = respond-async, wait=25 // kotlin.String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
 val xCallbackURL : java.net.URI = xCallbackURL_example // java.net.URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.
 val idempotencyKey : kotlin.String = idempotencyKey_example // kotlin.String | 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call's current state (`Idempotent-Replayed: true`) without running or billing it again; on a different call it is `409 idempotency_key_reused`. Applies to async calls only; on a synchronous call it is ignored. Wins over `idempotency_key`.
@@ -48,7 +48,7 @@ try {
 ```
 
 ### Parameters
-| **domain** | **kotlin.String**| The business&#39;s website as Trustpilot lists it, as in trustpilot.com/review/&lt;domain&gt;: www.amazon.com, paypal.com/uk. A Trustpilot review page URL also works. | |
+| **domain** | **kotlin.String**| The business&#39;s website as Trustpilot lists it, as in trustpilot.com/review/&lt;domain&gt;: www.amazon.com, paypal.com/uk. A Trustpilot review page address also works, written without https://, such as www.trustpilot.com/review/www.amazon.com. | |
 | **prefer** | **kotlin.String**| &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. | [optional] |
 | **xCallbackURL** | **java.net.URI**| An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. | [optional] |
 | **idempotencyKey** | **kotlin.String**| 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. | [optional] |
@@ -90,7 +90,7 @@ A business&#39;s reviews, 20 per page, newest first, with the business&#39;s rep
 //import com.scrapebadger.client.models.*
 
 val apiInstance = TrustpilotApi()
-val domain : kotlin.String = domain_example // kotlin.String | The business's website as Trustpilot lists it, as in trustpilot.com/review/<domain>: www.amazon.com, paypal.com/uk. A Trustpilot review page URL also works.
+val domain : kotlin.String = domain_example // kotlin.String | The business's website as Trustpilot lists it, as in trustpilot.com/review/<domain>: www.amazon.com, paypal.com/uk. A Trustpilot review page address also works, written without https://, such as www.trustpilot.com/review/www.amazon.com.
 val page : kotlin.Int = 56 // kotlin.Int | 1-based page of 20 reviews. Trustpilot shows 10 pages of each list; narrow it with stars, languages or date to reach older reviews.
 val stars : kotlin.String = stars_example // kotlin.String | Comma-separated star ratings to keep, e.g. 1,2.
 val languages : kotlin.String = languages_example // kotlin.String | all, or a two-letter language code (see review_languages in the business).
@@ -120,7 +120,7 @@ try {
 ```
 
 ### Parameters
-| **domain** | **kotlin.String**| The business&#39;s website as Trustpilot lists it, as in trustpilot.com/review/&lt;domain&gt;: www.amazon.com, paypal.com/uk. A Trustpilot review page URL also works. | |
+| **domain** | **kotlin.String**| The business&#39;s website as Trustpilot lists it, as in trustpilot.com/review/&lt;domain&gt;: www.amazon.com, paypal.com/uk. A Trustpilot review page address also works, written without https://, such as www.trustpilot.com/review/www.amazon.com. | |
 | **page** | **kotlin.Int**| 1-based page of 20 reviews. Trustpilot shows 10 pages of each list; narrow it with stars, languages or date to reach older reviews. | [optional] [default to 1] |
 | **stars** | **kotlin.String**| Comma-separated star ratings to keep, e.g. 1,2. | [optional] |
 | **languages** | **kotlin.String**| all, or a two-letter language code (see review_languages in the business). | [optional] [default to &quot;all&quot;] |
