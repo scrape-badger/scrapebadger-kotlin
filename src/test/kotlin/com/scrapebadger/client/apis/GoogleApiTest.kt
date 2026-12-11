@@ -304,7 +304,7 @@ class GoogleApiTest : ShouldSpec() {
             //val safe : kotlin.String = safe_example // kotlin.String | Safe search: off or active
             //val filter : kotlin.Int = 56 // kotlin.Int | 
             //val nfpr : kotlin.Int = 56 // kotlin.Int | Disable auto-correction
-            //val requireResolvedLinks : kotlin.Boolean = true // kotlin.Boolean | Accepted for compatibility with `GET /v1/google/search`. It changes nothing here: Light links are always the result's own URL.
+            //val requireResolvedLinks : kotlin.Boolean = true // kotlin.Boolean | Accepted for compatibility with `GET /v1/google/search`. It does not apply to Light: a Light result whose link is still a Google redirect carries a `link_token` for `POST /v1/google/resolve`.
             //val output : kotlin.String = output_example // kotlin.String | 
             //val oq : kotlin.String = oq_example // kotlin.String | Original query sent to Google. Defaults to q; an empty string omits it.
             //val sourceid : kotlin.String = sourceid_example // kotlin.String | Google source identifier. Defaults to chrome; an empty string omits it.
