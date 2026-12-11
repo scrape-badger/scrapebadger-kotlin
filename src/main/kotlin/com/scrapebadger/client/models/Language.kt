@@ -22,12 +22,24 @@ import com.squareup.moshi.JsonClass
 /**
  * 
  *
+ * @param code 
+ * @param name 
+ * @param reviewCount 
  */
 
 
-class Language (
+data class Language (
 
-) {
+    @Json(name = "code")
+    val code: kotlin.String,
+
+    @Json(name = "name")
+    val name: kotlin.String,
+
+    @Json(name = "review_count")
+    val reviewCount: kotlin.Int
+
+) : kotlin.collections.HashMap<String, kotlin.Any>() {
 
 
 }

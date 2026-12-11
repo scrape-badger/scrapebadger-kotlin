@@ -27,8 +27,8 @@ import com.scrapebadger.client.models.DisplayUrl
 import com.scrapebadger.client.models.FamilyFriendly
 import com.scrapebadger.client.models.Faq
 import com.scrapebadger.client.models.IsLive
-import com.scrapebadger.client.models.Language
-import com.scrapebadger.client.models.Location
+import com.scrapebadger.client.models.Language1
+import com.scrapebadger.client.models.Location1
 import com.scrapebadger.client.models.MetaUrl
 import com.scrapebadger.client.models.Organization
 import com.scrapebadger.client.models.PageAge
@@ -44,7 +44,7 @@ import com.scrapebadger.client.models.PublishedUtc
 import com.scrapebadger.client.models.Qa
 import com.scrapebadger.client.models.Rating
 import com.scrapebadger.client.models.Recipe
-import com.scrapebadger.client.models.Review
+import com.scrapebadger.client.models.Review1
 import com.scrapebadger.client.models.SiteName
 import com.scrapebadger.client.models.Snippet
 import com.scrapebadger.client.models.Software
@@ -129,7 +129,7 @@ data class BraveResult (
     val siteName: SiteName? = null,
 
     @Json(name = "language")
-    val language: Language? = null,
+    val language: Language1? = null,
 
     @Json(name = "type")
     val type: Type? = null,
@@ -183,7 +183,7 @@ data class BraveResult (
     val organization: Organization? = null,
 
     @Json(name = "location")
-    val location: Location? = null,
+    val location: Location1? = null,
 
     @Json(name = "product")
     val product: Product1? = null,
@@ -198,7 +198,7 @@ data class BraveResult (
     val recipe: Recipe? = null,
 
     @Json(name = "review")
-    val review: Review? = null,
+    val review: Review1? = null,
 
     @Json(name = "software")
     val software: Software? = null,

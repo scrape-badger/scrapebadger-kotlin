@@ -25,5 +25,29 @@ class LocationTest : ShouldSpec() {
         // uncomment below to create an instance of Location
         //val modelInstance = Location()
 
+        // to test the property `address`
+        should("test address") {
+            // uncomment below to test the property
+            //modelInstance.address shouldBe ("TODO")
+        }
+
+        // to test the property `city`
+        should("test city") {
+            // uncomment below to test the property
+            //modelInstance.city shouldBe ("TODO")
+        }
+
+        // to test the property `zipCode`
+        should("test zipCode") {
+            // uncomment below to test the property
+            //modelInstance.zipCode shouldBe ("TODO")
+        }
+
+        // to test the property `country`
+        should("test country") {
+            // uncomment below to test the property
+            //modelInstance.country shouldBe ("TODO")
+        }
+
     }
 }

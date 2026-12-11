@@ -15,6 +15,8 @@
 
 package com.scrapebadger.client.models
 
+import com.scrapebadger.client.models.Consumer
+import com.scrapebadger.client.models.Reply
 
 import com.squareup.moshi.Json
 import com.squareup.moshi.JsonClass
@@ -22,12 +24,76 @@ import com.squareup.moshi.JsonClass
 /**
  * 
  *
+ * @param id 
+ * @param url 
+ * @param text 
+ * @param rating 
+ * @param likes 
+ * @param isVerified 
+ * @param consumer 
+ * @param title 
+ * @param language 
+ * @param publishedAt 
+ * @param experiencedAt 
+ * @param updatedAt 
+ * @param source 
+ * @param verificationLevel 
+ * @param verificationSource 
+ * @param reply 
  */
 
 
-class Review (
+data class Review (
 
-) {
+    @Json(name = "id")
+    val id: kotlin.String,
+
+    @Json(name = "url")
+    val url: kotlin.String,
+
+    @Json(name = "text")
+    val text: kotlin.String,
+
+    @Json(name = "rating")
+    val rating: kotlin.Int,
+
+    @Json(name = "likes")
+    val likes: kotlin.Int,
+
+    @Json(name = "is_verified")
+    val isVerified: kotlin.Boolean,
+
+    @Json(name = "consumer")
+    val consumer: Consumer,
+
+    @Json(name = "title")
+    val title: kotlin.String? = null,
+
+    @Json(name = "language")
+    val language: kotlin.String? = null,
+
+    @Json(name = "published_at")
+    val publishedAt: kotlin.String? = null,
+
+    @Json(name = "experienced_at")
+    val experiencedAt: kotlin.String? = null,
+
+    @Json(name = "updated_at")
+    val updatedAt: kotlin.String? = null,
+
+    @Json(name = "source")
+    val source: kotlin.String? = null,
+
+    @Json(name = "verification_level")
+    val verificationLevel: kotlin.String? = null,
+
+    @Json(name = "verification_source")
+    val verificationSource: kotlin.String? = null,
+
+    @Json(name = "reply")
+    val reply: Reply? = null
+
+) : kotlin.collections.HashMap<String, kotlin.Any>() {
 
 
 }

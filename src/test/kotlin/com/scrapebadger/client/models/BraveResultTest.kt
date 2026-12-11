@@ -31,8 +31,8 @@ import com.scrapebadger.client.models.DisplayUrl
 import com.scrapebadger.client.models.FamilyFriendly
 import com.scrapebadger.client.models.Faq
 import com.scrapebadger.client.models.IsLive
-import com.scrapebadger.client.models.Language
-import com.scrapebadger.client.models.Location
+import com.scrapebadger.client.models.Language1
+import com.scrapebadger.client.models.Location1
 import com.scrapebadger.client.models.MetaUrl
 import com.scrapebadger.client.models.Organization
 import com.scrapebadger.client.models.PageAge
@@ -48,7 +48,7 @@ import com.scrapebadger.client.models.PublishedUtc
 import com.scrapebadger.client.models.Qa
 import com.scrapebadger.client.models.Rating
 import com.scrapebadger.client.models.Recipe
-import com.scrapebadger.client.models.Review
+import com.scrapebadger.client.models.Review1
 import com.scrapebadger.client.models.SiteName
 import com.scrapebadger.client.models.Snippet
 import com.scrapebadger.client.models.Software

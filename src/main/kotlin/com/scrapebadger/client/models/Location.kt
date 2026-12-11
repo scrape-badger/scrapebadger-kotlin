@@ -22,12 +22,28 @@ import com.squareup.moshi.JsonClass
 /**
  * 
  *
+ * @param address 
+ * @param city 
+ * @param zipCode 
+ * @param country 
  */
 
 
-class Location (
+data class Location (
 
-) {
+    @Json(name = "address")
+    val address: kotlin.String? = null,
+
+    @Json(name = "city")
+    val city: kotlin.String? = null,
+
+    @Json(name = "zip_code")
+    val zipCode: kotlin.String? = null,
+
+    @Json(name = "country")
+    val country: kotlin.String? = null
+
+) : kotlin.collections.HashMap<String, kotlin.Any>() {
 
 
 }

@@ -590,6 +590,12 @@ All URIs are relative to *https://scrapebadger.com*
 | *TikTokApi* | [**tiktokTrendingHashtags**](docs/TikTokApi.md#tiktoktrendinghashtags) | **GET** /v1/tiktok/trending/hashtags | Trending hashtags |
 | *TikTokApi* | [**tiktokTrendingSongs**](docs/TikTokApi.md#tiktoktrendingsongs) | **GET** /v1/tiktok/trending/songs | Trending songs |
 | *TikTokApi* | [**tiktokTrendingVideos**](docs/TikTokApi.md#tiktoktrendingvideos) | **GET** /v1/tiktok/trending/videos | Trending videos |
+| *TrustpilotApi* | [**trustpilotGetBusiness**](docs/TrustpilotApi.md#trustpilotgetbusiness) | **GET** /v1/trustpilot/businesses/{domain} | Get business |
+| *TrustpilotApi* | [**trustpilotGetBusinessReviews**](docs/TrustpilotApi.md#trustpilotgetbusinessreviews) | **GET** /v1/trustpilot/businesses/{domain}/reviews | Get business reviews |
+| *TrustpilotApi* | [**trustpilotGetCategoryBusinesses**](docs/TrustpilotApi.md#trustpilotgetcategorybusinesses) | **GET** /v1/trustpilot/categories/{category_id} | Get category businesses |
+| *TrustpilotApi* | [**trustpilotGetReview**](docs/TrustpilotApi.md#trustpilotgetreview) | **GET** /v1/trustpilot/reviews/{review_id} | Get review |
+| *TrustpilotApi* | [**trustpilotListCategories**](docs/TrustpilotApi.md#trustpilotlistcategories) | **GET** /v1/trustpilot/categories | List categories |
+| *TrustpilotApi* | [**trustpilotSearchBusinesses**](docs/TrustpilotApi.md#trustpilotsearchbusinesses) | **GET** /v1/trustpilot/search | Search businesses |
 | *TwitterApi* | [**twitterAdvancedTweetSearch**](docs/TwitterApi.md#twitteradvancedtweetsearch) | **GET** /v1/twitter/tweets/advanced_search | Advanced tweet search |
 | *TwitterApi* | [**twitterBatchGetUsersByIds**](docs/TwitterApi.md#twitterbatchgetusersbyids) | **GET** /v1/twitter/users/batch_by_ids | Batch get users by IDs |
 | *TwitterApi* | [**twitterBatchGetUsersByUsernames**](docs/TwitterApi.md#twitterbatchgetusersbyusernames) | **GET** /v1/twitter/users/batch_by_usernames | Batch get users by usernames |
@@ -760,10 +766,13 @@ All URIs are relative to *https://scrapebadger.com*
 <a id="documentation-for-models"></a>
 ## Documentation for Models
 
+ - [com.scrapebadger.client.models.AISummary](docs/AISummary.md)
  - [com.scrapebadger.client.models.AccountInfo](docs/AccountInfo.md)
  - [com.scrapebadger.client.models.AccountWebhookDeliveries403Response](docs/AccountWebhookDeliveries403Response.md)
+ - [com.scrapebadger.client.models.Address](docs/Address.md)
  - [com.scrapebadger.client.models.Age](docs/Age.md)
  - [com.scrapebadger.client.models.AgentTrialInfo](docs/AgentTrialInfo.md)
+ - [com.scrapebadger.client.models.AppliedFilters](docs/AppliedFilters.md)
  - [com.scrapebadger.client.models.Article](docs/Article.md)
  - [com.scrapebadger.client.models.AsyncAccepted](docs/AsyncAccepted.md)
  - [com.scrapebadger.client.models.AsyncAcceptedNextAction](docs/AsyncAcceptedNextAction.md)
@@ -793,12 +802,24 @@ All URIs are relative to *https://scrapebadger.com*
  - [com.scrapebadger.client.models.BraveResult](docs/BraveResult.md)
  - [com.scrapebadger.client.models.BraveSearchResponse](docs/BraveSearchResponse.md)
  - [com.scrapebadger.client.models.BraveSuggestion](docs/BraveSuggestion.md)
+ - [com.scrapebadger.client.models.Business](docs/Business.md)
+ - [com.scrapebadger.client.models.BusinessRef](docs/BusinessRef.md)
+ - [com.scrapebadger.client.models.BusinessResponse](docs/BusinessResponse.md)
+ - [com.scrapebadger.client.models.CategoriesResponse](docs/CategoriesResponse.md)
+ - [com.scrapebadger.client.models.Category](docs/Category.md)
+ - [com.scrapebadger.client.models.CategoryBusiness](docs/CategoryBusiness.md)
+ - [com.scrapebadger.client.models.CategoryInfo](docs/CategoryInfo.md)
+ - [com.scrapebadger.client.models.CategoryLevel](docs/CategoryLevel.md)
+ - [com.scrapebadger.client.models.CategoryNode](docs/CategoryNode.md)
+ - [com.scrapebadger.client.models.CategoryResponse](docs/CategoryResponse.md)
  - [com.scrapebadger.client.models.Categoryname](docs/Categoryname.md)
  - [com.scrapebadger.client.models.Cluster](docs/Cluster.md)
  - [com.scrapebadger.client.models.ColorsResponse](docs/ColorsResponse.md)
  - [com.scrapebadger.client.models.Colour](docs/Colour.md)
  - [com.scrapebadger.client.models.Colourwayid](docs/Colourwayid.md)
  - [com.scrapebadger.client.models.Confidence](docs/Confidence.md)
+ - [com.scrapebadger.client.models.Consumer](docs/Consumer.md)
+ - [com.scrapebadger.client.models.Contact](docs/Contact.md)
  - [com.scrapebadger.client.models.Data](docs/Data.md)
  - [com.scrapebadger.client.models.DeepResults](docs/DeepResults.md)
  - [com.scrapebadger.client.models.Description](docs/Description.md)
@@ -863,7 +884,9 @@ All URIs are relative to *https://scrapebadger.com*
  - [com.scrapebadger.client.models.Issellingfast](docs/Issellingfast.md)
  - [com.scrapebadger.client.models.ItemDetailResponse](docs/ItemDetailResponse.md)
  - [com.scrapebadger.client.models.Language](docs/Language.md)
+ - [com.scrapebadger.client.models.Language1](docs/Language1.md)
  - [com.scrapebadger.client.models.Location](docs/Location.md)
+ - [com.scrapebadger.client.models.Location1](docs/Location1.md)
  - [com.scrapebadger.client.models.MarketsResponse](docs/MarketsResponse.md)
  - [com.scrapebadger.client.models.MetaUrl](docs/MetaUrl.md)
  - [com.scrapebadger.client.models.NextOffset](docs/NextOffset.md)
@@ -874,6 +897,7 @@ All URIs are relative to *https://scrapebadger.com*
  - [com.scrapebadger.client.models.PageFetchedAt](docs/PageFetchedAt.md)
  - [com.scrapebadger.client.models.PageFetchedUtc](docs/PageFetchedUtc.md)
  - [com.scrapebadger.client.models.PortalApiRoutersV1AsosSearchResponse](docs/PortalApiRoutersV1AsosSearchResponse.md)
+ - [com.scrapebadger.client.models.PortalApiRoutersV1TrustpilotSearchResponse](docs/PortalApiRoutersV1TrustpilotSearchResponse.md)
  - [com.scrapebadger.client.models.PortalApiRoutersV1TwitterFilterRulesFilterRulePricingResponse](docs/PortalApiRoutersV1TwitterFilterRulesFilterRulePricingResponse.md)
  - [com.scrapebadger.client.models.PortalApiRoutersVintedSchemasSearchResponse](docs/PortalApiRoutersVintedSchemasSearchResponse.md)
  - [com.scrapebadger.client.models.Price](docs/Price.md)
@@ -891,12 +915,21 @@ All URIs are relative to *https://scrapebadger.com*
  - [com.scrapebadger.client.models.Qa](docs/Qa.md)
  - [com.scrapebadger.client.models.QuoteRequest](docs/QuoteRequest.md)
  - [com.scrapebadger.client.models.Rating](docs/Rating.md)
+ - [com.scrapebadger.client.models.RatingDistribution](docs/RatingDistribution.md)
  - [com.scrapebadger.client.models.Ratings](docs/Ratings.md)
+ - [com.scrapebadger.client.models.RecentReview](docs/RecentReview.md)
  - [com.scrapebadger.client.models.Recipe](docs/Recipe.md)
+ - [com.scrapebadger.client.models.Reply](docs/Reply.md)
+ - [com.scrapebadger.client.models.ReplyBehavior](docs/ReplyBehavior.md)
  - [com.scrapebadger.client.models.Review](docs/Review.md)
+ - [com.scrapebadger.client.models.Review1](docs/Review1.md)
+ - [com.scrapebadger.client.models.ReviewResponse](docs/ReviewResponse.md)
+ - [com.scrapebadger.client.models.ReviewsResponse](docs/ReviewsResponse.md)
  - [com.scrapebadger.client.models.RufusAskRequest](docs/RufusAskRequest.md)
  - [com.scrapebadger.client.models.ScreenshotRequest](docs/ScreenshotRequest.md)
+ - [com.scrapebadger.client.models.SearchBusiness](docs/SearchBusiness.md)
  - [com.scrapebadger.client.models.Searchterm](docs/Searchterm.md)
+ - [com.scrapebadger.client.models.SimilarBusiness](docs/SimilarBusiness.md)
  - [com.scrapebadger.client.models.SiteName](docs/SiteName.md)
  - [com.scrapebadger.client.models.Snippet](docs/Snippet.md)
  - [com.scrapebadger.client.models.Software](docs/Software.md)
@@ -911,6 +944,7 @@ All URIs are relative to *https://scrapebadger.com*
  - [com.scrapebadger.client.models.SubscriptionInfo](docs/SubscriptionInfo.md)
  - [com.scrapebadger.client.models.Subtype](docs/Subtype.md)
  - [com.scrapebadger.client.models.Thumbnail](docs/Thumbnail.md)
+ - [com.scrapebadger.client.models.Topic](docs/Topic.md)
  - [com.scrapebadger.client.models.Type](docs/Type.md)
  - [com.scrapebadger.client.models.Url](docs/Url.md)
  - [com.scrapebadger.client.models.UserItemsResponse](docs/UserItemsResponse.md)
@@ -918,6 +952,7 @@ All URIs are relative to *https://scrapebadger.com*
  - [com.scrapebadger.client.models.ValidationError](docs/ValidationError.md)
  - [com.scrapebadger.client.models.ValidationErrorLocInner](docs/ValidationErrorLocInner.md)
  - [com.scrapebadger.client.models.Variant](docs/Variant.md)
+ - [com.scrapebadger.client.models.Verification](docs/Verification.md)
  - [com.scrapebadger.client.models.Video](docs/Video.md)
  - [com.scrapebadger.client.models.VintedBrand](docs/VintedBrand.md)
  - [com.scrapebadger.client.models.VintedColor](docs/VintedColor.md)

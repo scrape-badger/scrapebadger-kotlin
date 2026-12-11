@@ -19,11 +19,109 @@ import io.kotlintest.shouldBe
 import io.kotlintest.specs.ShouldSpec
 
 import com.scrapebadger.client.models.Review
+import com.scrapebadger.client.models.Consumer
+import com.scrapebadger.client.models.Reply
 
 class ReviewTest : ShouldSpec() {
     init {
         // uncomment below to create an instance of Review
         //val modelInstance = Review()
+
+        // to test the property `id`
+        should("test id") {
+            // uncomment below to test the property
+            //modelInstance.id shouldBe ("TODO")
+        }
+
+        // to test the property `url`
+        should("test url") {
+            // uncomment below to test the property
+            //modelInstance.url shouldBe ("TODO")
+        }
+
+        // to test the property `text`
+        should("test text") {
+            // uncomment below to test the property
+            //modelInstance.text shouldBe ("TODO")
+        }
+
+        // to test the property `rating`
+        should("test rating") {
+            // uncomment below to test the property
+            //modelInstance.rating shouldBe ("TODO")
+        }
+
+        // to test the property `likes`
+        should("test likes") {
+            // uncomment below to test the property
+            //modelInstance.likes shouldBe ("TODO")
+        }
+
+        // to test the property `isVerified`
+        should("test isVerified") {
+            // uncomment below to test the property
+            //modelInstance.isVerified shouldBe ("TODO")
+        }
+
+        // to test the property `consumer`
+        should("test consumer") {
+            // uncomment below to test the property
+            //modelInstance.consumer shouldBe ("TODO")
+        }
+
+        // to test the property `title`
+        should("test title") {
+            // uncomment below to test the property
+            //modelInstance.title shouldBe ("TODO")
+        }
+
+        // to test the property `language`
+        should("test language") {
+            // uncomment below to test the property
+            //modelInstance.language shouldBe ("TODO")
+        }
+
+        // to test the property `publishedAt`
+        should("test publishedAt") {
+            // uncomment below to test the property
+            //modelInstance.publishedAt shouldBe ("TODO")
+        }
+
+        // to test the property `experiencedAt`
+        should("test experiencedAt") {
+            // uncomment below to test the property
+            //modelInstance.experiencedAt shouldBe ("TODO")
+        }
+
+        // to test the property `updatedAt`
+        should("test updatedAt") {
+            // uncomment below to test the property
+            //modelInstance.updatedAt shouldBe ("TODO")
+        }
+
+        // to test the property `source`
+        should("test source") {
+            // uncomment below to test the property
+            //modelInstance.source shouldBe ("TODO")
+        }
+
+        // to test the property `verificationLevel`
+        should("test verificationLevel") {
+            // uncomment below to test the property
+            //modelInstance.verificationLevel shouldBe ("TODO")
+        }
+
+        // to test the property `verificationSource`
+        should("test verificationSource") {
+            // uncomment below to test the property
+            //modelInstance.verificationSource shouldBe ("TODO")
+        }
+
+        // to test the property `reply`
+        should("test reply") {
+            // uncomment below to test the property
+            //modelInstance.reply shouldBe ("TODO")
+        }
 
     }
 }

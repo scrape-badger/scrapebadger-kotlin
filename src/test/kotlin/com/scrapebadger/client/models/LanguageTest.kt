@@ -25,5 +25,23 @@ class LanguageTest : ShouldSpec() {
         // uncomment below to create an instance of Language
         //val modelInstance = Language()
 
+        // to test the property `code`
+        should("test code") {
+            // uncomment below to test the property
+            //modelInstance.code shouldBe ("TODO")
+        }
+
+        // to test the property `name`
+        should("test name") {
+            // uncomment below to test the property
+            //modelInstance.name shouldBe ("TODO")
+        }
+
+        // to test the property `reviewCount`
+        should("test reviewCount") {
+            // uncomment below to test the property
+            //modelInstance.reviewCount shouldBe ("TODO")
+        }
+
     }
 }
