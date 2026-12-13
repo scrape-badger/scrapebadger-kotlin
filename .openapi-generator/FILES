@@ -16,6 +16,7 @@ docs/AllegroBreadcrumb.md
 docs/AllegroCategoryNode.md
 docs/AllegroDetail.md
 docs/AllegroFeature.md
+docs/AllegroFeatureMention.md
 docs/AllegroGalleryImage.md
 docs/AllegroItem.md
 docs/AllegroOpinion.md
@@ -25,6 +26,7 @@ docs/AllegroRatedOffer.md
 docs/AllegroRating.md
 docs/AllegroRatingBucket.md
 docs/AllegroRatings.md
+docs/AllegroRepresentativeOffer.md
 docs/AllegroReview.md
 docs/AllegroReviews.md
 docs/AllegroSellerSummary.md
@@ -391,6 +393,7 @@ src/main/kotlin/com/scrapebadger/client/models/AllegroBreadcrumb.kt
 src/main/kotlin/com/scrapebadger/client/models/AllegroCategoryNode.kt
 src/main/kotlin/com/scrapebadger/client/models/AllegroDetail.kt
 src/main/kotlin/com/scrapebadger/client/models/AllegroFeature.kt
+src/main/kotlin/com/scrapebadger/client/models/AllegroFeatureMention.kt
 src/main/kotlin/com/scrapebadger/client/models/AllegroGalleryImage.kt
 src/main/kotlin/com/scrapebadger/client/models/AllegroItem.kt
 src/main/kotlin/com/scrapebadger/client/models/AllegroOpinion.kt
@@ -400,6 +403,7 @@ src/main/kotlin/com/scrapebadger/client/models/AllegroRatedOffer.kt
 src/main/kotlin/com/scrapebadger/client/models/AllegroRating.kt
 src/main/kotlin/com/scrapebadger/client/models/AllegroRatingBucket.kt
 src/main/kotlin/com/scrapebadger/client/models/AllegroRatings.kt
+src/main/kotlin/com/scrapebadger/client/models/AllegroRepresentativeOffer.kt
 src/main/kotlin/com/scrapebadger/client/models/AllegroReview.kt
 src/main/kotlin/com/scrapebadger/client/models/AllegroReviews.kt
 src/main/kotlin/com/scrapebadger/client/models/AllegroSellerSummary.kt
@@ -690,6 +694,7 @@ src/test/kotlin/com/scrapebadger/client/models/AgentTrialInfoTest.kt
 src/test/kotlin/com/scrapebadger/client/models/AllegroBreadcrumbTest.kt
 src/test/kotlin/com/scrapebadger/client/models/AllegroCategoryNodeTest.kt
 src/test/kotlin/com/scrapebadger/client/models/AllegroDetailTest.kt
+src/test/kotlin/com/scrapebadger/client/models/AllegroFeatureMentionTest.kt
 src/test/kotlin/com/scrapebadger/client/models/AllegroFeatureTest.kt
 src/test/kotlin/com/scrapebadger/client/models/AllegroGalleryImageTest.kt
 src/test/kotlin/com/scrapebadger/client/models/AllegroItemTest.kt
@@ -700,6 +705,7 @@ src/test/kotlin/com/scrapebadger/client/models/AllegroRatedOfferTest.kt
 src/test/kotlin/com/scrapebadger/client/models/AllegroRatingBucketTest.kt
 src/test/kotlin/com/scrapebadger/client/models/AllegroRatingTest.kt
 src/test/kotlin/com/scrapebadger/client/models/AllegroRatingsTest.kt
+src/test/kotlin/com/scrapebadger/client/models/AllegroRepresentativeOfferTest.kt
 src/test/kotlin/com/scrapebadger/client/models/AllegroReviewTest.kt
 src/test/kotlin/com/scrapebadger/client/models/AllegroReviewsTest.kt
 src/test/kotlin/com/scrapebadger/client/models/AllegroSellerSummaryTest.kt

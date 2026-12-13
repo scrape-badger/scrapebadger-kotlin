@@ -15,6 +15,7 @@
 
 package com.scrapebadger.client.models
 
+import com.scrapebadger.client.models.AllegroFeatureMention
 
 import com.squareup.moshi.Json
 import com.squareup.moshi.JsonClass
@@ -39,6 +40,7 @@ import com.squareup.moshi.JsonClass
  * @param seller 
  * @param helpful 
  * @param unhelpful 
+ * @param featureMentions 
  * @param helpfulPercent 
  * @param unhelpfulPercent 
  */
@@ -96,6 +98,9 @@ data class AllegroOpinion (
 
     @Json(name = "unhelpful")
     val unhelpful: kotlin.Int,
+
+    @Json(name = "feature_mentions")
+    val featureMentions: kotlin.collections.List<AllegroFeatureMention>? = null,
 
     @Json(name = "helpful_percent")
     val helpfulPercent: java.math.BigDecimal? = null,

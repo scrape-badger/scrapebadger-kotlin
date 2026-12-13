@@ -21,6 +21,7 @@
 | **seller** | **kotlin.String** |  |  |
 | **helpful** | **kotlin.Int** |  |  |
 | **unhelpful** | **kotlin.Int** |  |  |
+| **featureMentions** | [**kotlin.collections.List&lt;AllegroFeatureMention&gt;**](AllegroFeatureMention.md) |  |  [optional] |
 | **helpfulPercent** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  [optional] |
 | **unhelpfulPercent** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  [optional] |
 

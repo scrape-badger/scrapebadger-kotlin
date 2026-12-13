@@ -129,6 +129,7 @@ All URIs are relative to *https://scrapebadger.com*
 | *AllegroApi* | [**allegroGetOffer**](docs/AllegroApi.md#allegrogetoffer) | **GET** /v1/allegro/offers/{offer_id} | Get offer |
 | *AllegroApi* | [**allegroGetProductOffers**](docs/AllegroApi.md#allegrogetproductoffers) | **GET** /v1/allegro/products/{product}/offers | Get product offers |
 | *AllegroApi* | [**allegroGetProductReviews**](docs/AllegroApi.md#allegrogetproductreviews) | **GET** /v1/allegro/offers/{offer_id}/reviews | Get product reviews |
+| *AllegroApi* | [**allegroGetRepresentativeOffer**](docs/AllegroApi.md#allegrogetrepresentativeoffer) | **GET** /v1/allegro/products/{product_id}/representative-offer | Get representative offer |
 | *AllegroApi* | [**allegroGetSellerOffers**](docs/AllegroApi.md#allegrogetselleroffers) | **GET** /v1/allegro/sellers/{login}/offers | Get seller offers |
 | *AllegroApi* | [**allegroGetSellerShop**](docs/AllegroApi.md#allegrogetsellershop) | **GET** /v1/allegro/sellers/{login}/shop | Get seller shop |
 | *AllegroApi* | [**allegroGetSellerSummary**](docs/AllegroApi.md#allegrogetsellersummary) | **GET** /v1/allegro/sellers/{login}/summary | Get seller summary |
@@ -786,6 +787,7 @@ All URIs are relative to *https://scrapebadger.com*
  - [com.scrapebadger.client.models.AllegroCategoryNode](docs/AllegroCategoryNode.md)
  - [com.scrapebadger.client.models.AllegroDetail](docs/AllegroDetail.md)
  - [com.scrapebadger.client.models.AllegroFeature](docs/AllegroFeature.md)
+ - [com.scrapebadger.client.models.AllegroFeatureMention](docs/AllegroFeatureMention.md)
  - [com.scrapebadger.client.models.AllegroGalleryImage](docs/AllegroGalleryImage.md)
  - [com.scrapebadger.client.models.AllegroItem](docs/AllegroItem.md)
  - [com.scrapebadger.client.models.AllegroOpinion](docs/AllegroOpinion.md)
@@ -795,6 +797,7 @@ All URIs are relative to *https://scrapebadger.com*
  - [com.scrapebadger.client.models.AllegroRating](docs/AllegroRating.md)
  - [com.scrapebadger.client.models.AllegroRatingBucket](docs/AllegroRatingBucket.md)
  - [com.scrapebadger.client.models.AllegroRatings](docs/AllegroRatings.md)
+ - [com.scrapebadger.client.models.AllegroRepresentativeOffer](docs/AllegroRepresentativeOffer.md)
  - [com.scrapebadger.client.models.AllegroReview](docs/AllegroReview.md)
  - [com.scrapebadger.client.models.AllegroReviews](docs/AllegroReviews.md)
  - [com.scrapebadger.client.models.AllegroSellerSummary](docs/AllegroSellerSummary.md)

@@ -19,6 +19,7 @@ import io.kotlintest.shouldBe
 import io.kotlintest.specs.ShouldSpec
 
 import com.scrapebadger.client.models.AllegroOpinion
+import com.scrapebadger.client.models.AllegroFeatureMention
 
 class AllegroOpinionTest : ShouldSpec() {
     init {
@@ -125,6 +126,12 @@ class AllegroOpinionTest : ShouldSpec() {
         should("test unhelpful") {
             // uncomment below to test the property
             //modelInstance.unhelpful shouldBe ("TODO")
+        }
+
+        // to test the property `featureMentions`
+        should("test featureMentions") {
+            // uncomment below to test the property
+            //modelInstance.featureMentions shouldBe ("TODO")
         }
 
         // to test the property `helpfulPercent`
