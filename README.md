@@ -125,6 +125,17 @@ All URIs are relative to *https://scrapebadger.com*
 | *AliExpressApi* | [**aliexpressGetStoreProducts**](docs/AliExpressApi.md#aliexpressgetstoreproducts) | **GET** /v1/aliexpress/stores/{store_id}/products | Get store products |
 | *AliExpressApi* | [**aliexpressGetStoreProfile**](docs/AliExpressApi.md#aliexpressgetstoreprofile) | **GET** /v1/aliexpress/stores/{store_id} | Get store profile |
 | *AliExpressApi* | [**aliexpressSearchProducts**](docs/AliExpressApi.md#aliexpresssearchproducts) | **GET** /v1/aliexpress/search | Search products |
+| *AllegroApi* | [**allegroBrowseCategory**](docs/AllegroApi.md#allegrobrowsecategory) | **GET** /v1/allegro/categories/{category} | Browse category |
+| *AllegroApi* | [**allegroGetOffer**](docs/AllegroApi.md#allegrogetoffer) | **GET** /v1/allegro/offers/{offer_id} | Get offer |
+| *AllegroApi* | [**allegroGetProductOffers**](docs/AllegroApi.md#allegrogetproductoffers) | **GET** /v1/allegro/products/{product}/offers | Get product offers |
+| *AllegroApi* | [**allegroGetProductReviews**](docs/AllegroApi.md#allegrogetproductreviews) | **GET** /v1/allegro/offers/{offer_id}/reviews | Get product reviews |
+| *AllegroApi* | [**allegroGetSellerOffers**](docs/AllegroApi.md#allegrogetselleroffers) | **GET** /v1/allegro/sellers/{login}/offers | Get seller offers |
+| *AllegroApi* | [**allegroGetSellerShop**](docs/AllegroApi.md#allegrogetsellershop) | **GET** /v1/allegro/sellers/{login}/shop | Get seller shop |
+| *AllegroApi* | [**allegroGetSellerSummary**](docs/AllegroApi.md#allegrogetsellersummary) | **GET** /v1/allegro/sellers/{login}/summary | Get seller summary |
+| *AllegroApi* | [**allegroGetSuggestions**](docs/AllegroApi.md#allegrogetsuggestions) | **GET** /v1/allegro/suggestions | Get suggestions |
+| *AllegroApi* | [**allegroListProductReviews**](docs/AllegroApi.md#allegrolistproductreviews) | **GET** /v1/allegro/products/{product_id}/reviews | List product reviews |
+| *AllegroApi* | [**allegroListSellerRatings**](docs/AllegroApi.md#allegrolistsellerratings) | **GET** /v1/allegro/sellers/{seller_id}/ratings | List seller ratings |
+| *AllegroApi* | [**allegroSearchOffers**](docs/AllegroApi.md#allegrosearchoffers) | **GET** /v1/allegro/search | Search offers |
 | *AmazonApi* | [**amazonAmazonScraperHealthCheck**](docs/AmazonApi.md#amazonamazonscraperhealthcheck) | **GET** /v1/amazon/health | Amazon scraper health check |
 | *AmazonApi* | [**amazonAmazonScraperHealthCheckHead**](docs/AmazonApi.md#amazonamazonscraperhealthcheckhead) | **HEAD** /v1/amazon/health | Amazon scraper health check |
 | *AmazonApi* | [**amazonBestsellersByCategory**](docs/AmazonApi.md#amazonbestsellersbycategory) | **GET** /v1/amazon/bestsellers | Bestsellers by category |
@@ -771,6 +782,25 @@ All URIs are relative to *https://scrapebadger.com*
  - [com.scrapebadger.client.models.Address](docs/Address.md)
  - [com.scrapebadger.client.models.Age](docs/Age.md)
  - [com.scrapebadger.client.models.AgentTrialInfo](docs/AgentTrialInfo.md)
+ - [com.scrapebadger.client.models.AllegroBreadcrumb](docs/AllegroBreadcrumb.md)
+ - [com.scrapebadger.client.models.AllegroDetail](docs/AllegroDetail.md)
+ - [com.scrapebadger.client.models.AllegroFeature](docs/AllegroFeature.md)
+ - [com.scrapebadger.client.models.AllegroItem](docs/AllegroItem.md)
+ - [com.scrapebadger.client.models.AllegroOpinion](docs/AllegroOpinion.md)
+ - [com.scrapebadger.client.models.AllegroOpinions](docs/AllegroOpinions.md)
+ - [com.scrapebadger.client.models.AllegroPage](docs/AllegroPage.md)
+ - [com.scrapebadger.client.models.AllegroRatedOffer](docs/AllegroRatedOffer.md)
+ - [com.scrapebadger.client.models.AllegroRating](docs/AllegroRating.md)
+ - [com.scrapebadger.client.models.AllegroRatingBucket](docs/AllegroRatingBucket.md)
+ - [com.scrapebadger.client.models.AllegroRatings](docs/AllegroRatings.md)
+ - [com.scrapebadger.client.models.AllegroReview](docs/AllegroReview.md)
+ - [com.scrapebadger.client.models.AllegroReviews](docs/AllegroReviews.md)
+ - [com.scrapebadger.client.models.AllegroSellerSummary](docs/AllegroSellerSummary.md)
+ - [com.scrapebadger.client.models.AllegroShippingOption](docs/AllegroShippingOption.md)
+ - [com.scrapebadger.client.models.AllegroShop](docs/AllegroShop.md)
+ - [com.scrapebadger.client.models.AllegroShopTab](docs/AllegroShopTab.md)
+ - [com.scrapebadger.client.models.AllegroSuggestion](docs/AllegroSuggestion.md)
+ - [com.scrapebadger.client.models.AllegroSuggestions](docs/AllegroSuggestions.md)
  - [com.scrapebadger.client.models.AppliedFilters](docs/AppliedFilters.md)
  - [com.scrapebadger.client.models.Article](docs/Article.md)
  - [com.scrapebadger.client.models.AsyncAccepted](docs/AsyncAccepted.md)
