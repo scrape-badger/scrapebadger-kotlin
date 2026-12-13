@@ -800,6 +800,7 @@ All URIs are relative to *https://scrapebadger.com*
  - [com.scrapebadger.client.models.AllegroRepresentativeOffer](docs/AllegroRepresentativeOffer.md)
  - [com.scrapebadger.client.models.AllegroReview](docs/AllegroReview.md)
  - [com.scrapebadger.client.models.AllegroReviews](docs/AllegroReviews.md)
+ - [com.scrapebadger.client.models.AllegroSellerReply](docs/AllegroSellerReply.md)
  - [com.scrapebadger.client.models.AllegroSellerSummary](docs/AllegroSellerSummary.md)
  - [com.scrapebadger.client.models.AllegroShippingOption](docs/AllegroShippingOption.md)
  - [com.scrapebadger.client.models.AllegroShop](docs/AllegroShop.md)

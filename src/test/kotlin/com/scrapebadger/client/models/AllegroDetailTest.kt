@@ -289,6 +289,180 @@ class AllegroDetailTest : ShouldSpec() {
             //modelInstance.reviews shouldBe ("TODO")
         }
 
+        // to test the property `offerStatus`
+        should("test offerStatus") {
+            // uncomment below to test the property
+            //modelInstance.offerStatus shouldBe ("TODO")
+        }
+
+        // to test the property `originalTitle`
+        should("test originalTitle") {
+            // uncomment below to test the property
+            //modelInstance.originalTitle shouldBe ("TODO")
+        }
+
+        // to test the property `buyNow`
+        should("test buyNow") {
+            // uncomment below to test the property
+            //modelInstance.buyNow shouldBe ("TODO")
+        }
+
+        // to test the property `buyerCount`
+        should("test buyerCount") {
+            // uncomment below to test the property
+            //modelInstance.buyerCount shouldBe ("TODO")
+        }
+
+        // to test the property `offerCount`
+        should("test offerCount") {
+            // uncomment below to test the property
+            //modelInstance.offerCount shouldBe ("TODO")
+        }
+
+        // to test the property `productOffersUrl`
+        should("test productOffersUrl") {
+            // uncomment below to test the property
+            //modelInstance.productOffersUrl shouldBe ("TODO")
+        }
+
+        // to test the property `dispatchCountry`
+        should("test dispatchCountry") {
+            // uncomment below to test the property
+            //modelInstance.dispatchCountry shouldBe ("TODO")
+        }
+
+        // to test the property `dispatchCountryName`
+        should("test dispatchCountryName") {
+            // uncomment below to test the property
+            //modelInstance.dispatchCountryName shouldBe ("TODO")
+        }
+
+        // to test the property `foreignDispatch`
+        should("test foreignDispatch") {
+            // uncomment below to test the property
+            //modelInstance.foreignDispatch shouldBe ("TODO")
+        }
+
+        // to test the property `handlingTimeLabel`
+        should("test handlingTimeLabel") {
+            // uncomment below to test the property
+            //modelInstance.handlingTimeLabel shouldBe ("TODO")
+        }
+
+        // to test the property `cheapestDeliveryPrice`
+        should("test cheapestDeliveryPrice") {
+            // uncomment below to test the property
+            //modelInstance.cheapestDeliveryPrice shouldBe ("TODO")
+        }
+
+        // to test the property `priceWithDeliveryLabel`
+        should("test priceWithDeliveryLabel") {
+            // uncomment below to test the property
+            //modelInstance.priceWithDeliveryLabel shouldBe ("TODO")
+        }
+
+        // to test the property `warrantyPeriodLabel`
+        should("test warrantyPeriodLabel") {
+            // uncomment below to test the property
+            //modelInstance.warrantyPeriodLabel shouldBe ("TODO")
+        }
+
+        // to test the property `warrantyTypeLabel`
+        should("test warrantyTypeLabel") {
+            // uncomment below to test the property
+            //modelInstance.warrantyTypeLabel shouldBe ("TODO")
+        }
+
+        // to test the property `impliedWarrantyPeriodLabel`
+        should("test impliedWarrantyPeriodLabel") {
+            // uncomment below to test the property
+            //modelInstance.impliedWarrantyPeriodLabel shouldBe ("TODO")
+        }
+
+        // to test the property `businessImpliedWarrantyPeriodLabel`
+        should("test businessImpliedWarrantyPeriodLabel") {
+            // uncomment below to test the property
+            //modelInstance.businessImpliedWarrantyPeriodLabel shouldBe ("TODO")
+        }
+
+        // to test the property `withdrawalPeriodLabel`
+        should("test withdrawalPeriodLabel") {
+            // uncomment below to test the property
+            //modelInstance.withdrawalPeriodLabel shouldBe ("TODO")
+        }
+
+        // to test the property `returnCostLabel`
+        should("test returnCostLabel") {
+            // uncomment below to test the property
+            //modelInstance.returnCostLabel shouldBe ("TODO")
+        }
+
+        // to test the property `sellerCompanyVerified`
+        should("test sellerCompanyVerified") {
+            // uncomment below to test the property
+            //modelInstance.sellerCompanyVerified shouldBe ("TODO")
+        }
+
+        // to test the property `sellerPositiveCountLastYear`
+        should("test sellerPositiveCountLastYear") {
+            // uncomment below to test the property
+            //modelInstance.sellerPositiveCountLastYear shouldBe ("TODO")
+        }
+
+        // to test the property `sellerNegativeCountLastYear`
+        should("test sellerNegativeCountLastYear") {
+            // uncomment below to test the property
+            //modelInstance.sellerNegativeCountLastYear shouldBe ("TODO")
+        }
+
+        // to test the property `sellerPositivePercentLastYear`
+        should("test sellerPositivePercentLastYear") {
+            // uncomment below to test the property
+            //modelInstance.sellerPositivePercentLastYear shouldBe ("TODO")
+        }
+
+        // to test the property `sellerNegativePercentLastYear`
+        should("test sellerNegativePercentLastYear") {
+            // uncomment below to test the property
+            //modelInstance.sellerNegativePercentLastYear shouldBe ("TODO")
+        }
+
+        // to test the property `startedAt`
+        should("test startedAt") {
+            // uncomment below to test the property
+            //modelInstance.startedAt shouldBe ("TODO")
+        }
+
+        // to test the property `startedUtc`
+        should("test startedUtc") {
+            // uncomment below to test the property
+            //modelInstance.startedUtc shouldBe ("TODO")
+        }
+
+        // to test the property `endingAt`
+        should("test endingAt") {
+            // uncomment below to test the property
+            //modelInstance.endingAt shouldBe ("TODO")
+        }
+
+        // to test the property `endingUtc`
+        should("test endingUtc") {
+            // uncomment below to test the property
+            //modelInstance.endingUtc shouldBe ("TODO")
+        }
+
+        // to test the property `endedAt`
+        should("test endedAt") {
+            // uncomment below to test the property
+            //modelInstance.endedAt shouldBe ("TODO")
+        }
+
+        // to test the property `endedUtc`
+        should("test endedUtc") {
+            // uncomment below to test the property
+            //modelInstance.endedUtc shouldBe ("TODO")
+        }
+
         // to test the property `productName`
         should("test productName") {
             // uncomment below to test the property

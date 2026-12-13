@@ -16,6 +16,13 @@
 | **createdUtc** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  |
 | **updatedAt** | **kotlin.String** |  |  |
 | **updatedUtc** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  |
+| **translatedComment** | **kotlin.String** |  |  [optional] |
+| **translationLanguage** | **kotlin.String** |  |  [optional] |
+| **sellerReply** | [**AllegroSellerReply**](AllegroSellerReply.md) |  |  [optional] |
+| **editedAt** | **kotlin.String** |  |  [optional] |
+| **editedUtc** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  [optional] |
+| **exclusionCode** | **kotlin.String** |  |  [optional] |
+| **exclusionDescription** | **kotlin.String** |  |  [optional] |
 
 
 

@@ -47,6 +47,35 @@
 | **returnDays** | **kotlin.Int** |  |  |
 | **sellerRating** | **kotlin.String** |  |  |
 | **reviews** | [**kotlin.collections.List&lt;AllegroReview&gt;**](AllegroReview.md) |  |  |
+| **offerStatus** | **kotlin.String** |  |  [optional] |
+| **originalTitle** | **kotlin.String** |  |  [optional] |
+| **buyNow** | **kotlin.Boolean** |  |  [optional] |
+| **buyerCount** | **kotlin.Int** |  |  [optional] |
+| **offerCount** | **kotlin.Int** |  |  [optional] |
+| **productOffersUrl** | **kotlin.String** |  |  [optional] |
+| **dispatchCountry** | **kotlin.String** |  |  [optional] |
+| **dispatchCountryName** | **kotlin.String** |  |  [optional] |
+| **foreignDispatch** | **kotlin.Boolean** |  |  [optional] |
+| **handlingTimeLabel** | **kotlin.String** |  |  [optional] |
+| **cheapestDeliveryPrice** | **kotlin.String** |  |  [optional] |
+| **priceWithDeliveryLabel** | **kotlin.String** |  |  [optional] |
+| **warrantyPeriodLabel** | **kotlin.String** |  |  [optional] |
+| **warrantyTypeLabel** | **kotlin.String** |  |  [optional] |
+| **impliedWarrantyPeriodLabel** | **kotlin.String** |  |  [optional] |
+| **businessImpliedWarrantyPeriodLabel** | **kotlin.String** |  |  [optional] |
+| **withdrawalPeriodLabel** | **kotlin.String** |  |  [optional] |
+| **returnCostLabel** | **kotlin.String** |  |  [optional] |
+| **sellerCompanyVerified** | **kotlin.Boolean** |  |  [optional] |
+| **sellerPositiveCountLastYear** | **kotlin.Int** |  |  [optional] |
+| **sellerNegativeCountLastYear** | **kotlin.Int** |  |  [optional] |
+| **sellerPositivePercentLastYear** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  [optional] |
+| **sellerNegativePercentLastYear** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  [optional] |
+| **startedAt** | **kotlin.String** |  |  [optional] |
+| **startedUtc** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  [optional] |
+| **endingAt** | **kotlin.String** |  |  [optional] |
+| **endingUtc** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  [optional] |
+| **endedAt** | **kotlin.String** |  |  [optional] |
+| **endedUtc** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  [optional] |
 | **productName** | **kotlin.String** |  |  [optional] |
 | **sellerLogo** | **kotlin.String** |  |  [optional] |
 | **pharmacy** | **kotlin.Boolean** |  |  [optional] |

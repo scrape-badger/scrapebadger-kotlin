@@ -16,6 +16,7 @@
 package com.scrapebadger.client.models
 
 import com.scrapebadger.client.models.AllegroRatedOffer
+import com.scrapebadger.client.models.AllegroSellerReply
 
 import com.squareup.moshi.Json
 import com.squareup.moshi.JsonClass
@@ -35,6 +36,13 @@ import com.squareup.moshi.JsonClass
  * @param createdUtc 
  * @param updatedAt 
  * @param updatedUtc 
+ * @param translatedComment 
+ * @param translationLanguage 
+ * @param sellerReply 
+ * @param editedAt 
+ * @param editedUtc 
+ * @param exclusionCode 
+ * @param exclusionDescription 
  */
 
 
@@ -74,7 +82,28 @@ data class AllegroRating (
     val updatedAt: kotlin.String?,
 
     @Json(name = "updated_utc")
-    val updatedUtc: java.math.BigDecimal?
+    val updatedUtc: java.math.BigDecimal?,
+
+    @Json(name = "translated_comment")
+    val translatedComment: kotlin.String? = "",
+
+    @Json(name = "translation_language")
+    val translationLanguage: kotlin.String? = "",
+
+    @Json(name = "seller_reply")
+    val sellerReply: AllegroSellerReply? = null,
+
+    @Json(name = "edited_at")
+    val editedAt: kotlin.String? = null,
+
+    @Json(name = "edited_utc")
+    val editedUtc: java.math.BigDecimal? = null,
+
+    @Json(name = "exclusion_code")
+    val exclusionCode: kotlin.String? = "",
+
+    @Json(name = "exclusion_description")
+    val exclusionDescription: kotlin.String? = ""
 
 ) {
 

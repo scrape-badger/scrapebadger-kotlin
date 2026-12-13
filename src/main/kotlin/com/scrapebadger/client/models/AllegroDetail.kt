@@ -71,6 +71,35 @@ import com.squareup.moshi.JsonClass
  * @param returnDays 
  * @param sellerRating 
  * @param reviews 
+ * @param offerStatus 
+ * @param originalTitle 
+ * @param buyNow 
+ * @param buyerCount 
+ * @param offerCount 
+ * @param productOffersUrl 
+ * @param dispatchCountry 
+ * @param dispatchCountryName 
+ * @param foreignDispatch 
+ * @param handlingTimeLabel 
+ * @param cheapestDeliveryPrice 
+ * @param priceWithDeliveryLabel 
+ * @param warrantyPeriodLabel 
+ * @param warrantyTypeLabel 
+ * @param impliedWarrantyPeriodLabel 
+ * @param businessImpliedWarrantyPeriodLabel 
+ * @param withdrawalPeriodLabel 
+ * @param returnCostLabel 
+ * @param sellerCompanyVerified 
+ * @param sellerPositiveCountLastYear 
+ * @param sellerNegativeCountLastYear 
+ * @param sellerPositivePercentLastYear 
+ * @param sellerNegativePercentLastYear 
+ * @param startedAt 
+ * @param startedUtc 
+ * @param endingAt 
+ * @param endingUtc 
+ * @param endedAt 
+ * @param endedUtc 
  * @param productName 
  * @param sellerLogo 
  * @param pharmacy 
@@ -212,6 +241,93 @@ data class AllegroDetail (
 
     @Json(name = "reviews")
     val reviews: kotlin.collections.List<AllegroReview>,
+
+    @Json(name = "offer_status")
+    val offerStatus: kotlin.String? = "",
+
+    @Json(name = "original_title")
+    val originalTitle: kotlin.String? = "",
+
+    @Json(name = "buy_now")
+    val buyNow: kotlin.Boolean? = null,
+
+    @Json(name = "buyer_count")
+    val buyerCount: kotlin.Int? = null,
+
+    @Json(name = "offer_count")
+    val offerCount: kotlin.Int? = null,
+
+    @Json(name = "product_offers_url")
+    val productOffersUrl: kotlin.String? = "",
+
+    @Json(name = "dispatch_country")
+    val dispatchCountry: kotlin.String? = "",
+
+    @Json(name = "dispatch_country_name")
+    val dispatchCountryName: kotlin.String? = "",
+
+    @Json(name = "foreign_dispatch")
+    val foreignDispatch: kotlin.Boolean? = null,
+
+    @Json(name = "handling_time_label")
+    val handlingTimeLabel: kotlin.String? = "",
+
+    @Json(name = "cheapest_delivery_price")
+    val cheapestDeliveryPrice: kotlin.String? = null,
+
+    @Json(name = "price_with_delivery_label")
+    val priceWithDeliveryLabel: kotlin.String? = "",
+
+    @Json(name = "warranty_period_label")
+    val warrantyPeriodLabel: kotlin.String? = "",
+
+    @Json(name = "warranty_type_label")
+    val warrantyTypeLabel: kotlin.String? = "",
+
+    @Json(name = "implied_warranty_period_label")
+    val impliedWarrantyPeriodLabel: kotlin.String? = "",
+
+    @Json(name = "business_implied_warranty_period_label")
+    val businessImpliedWarrantyPeriodLabel: kotlin.String? = "",
+
+    @Json(name = "withdrawal_period_label")
+    val withdrawalPeriodLabel: kotlin.String? = "",
+
+    @Json(name = "return_cost_label")
+    val returnCostLabel: kotlin.String? = "",
+
+    @Json(name = "seller_company_verified")
+    val sellerCompanyVerified: kotlin.Boolean? = null,
+
+    @Json(name = "seller_positive_count_last_year")
+    val sellerPositiveCountLastYear: kotlin.Int? = null,
+
+    @Json(name = "seller_negative_count_last_year")
+    val sellerNegativeCountLastYear: kotlin.Int? = null,
+
+    @Json(name = "seller_positive_percent_last_year")
+    val sellerPositivePercentLastYear: java.math.BigDecimal? = null,
+
+    @Json(name = "seller_negative_percent_last_year")
+    val sellerNegativePercentLastYear: java.math.BigDecimal? = null,
+
+    @Json(name = "started_at")
+    val startedAt: kotlin.String? = null,
+
+    @Json(name = "started_utc")
+    val startedUtc: java.math.BigDecimal? = null,
+
+    @Json(name = "ending_at")
+    val endingAt: kotlin.String? = null,
+
+    @Json(name = "ending_utc")
+    val endingUtc: java.math.BigDecimal? = null,
+
+    @Json(name = "ended_at")
+    val endedAt: kotlin.String? = null,
+
+    @Json(name = "ended_utc")
+    val endedUtc: java.math.BigDecimal? = null,
 
     @Json(name = "product_name")
     val productName: kotlin.String? = "",

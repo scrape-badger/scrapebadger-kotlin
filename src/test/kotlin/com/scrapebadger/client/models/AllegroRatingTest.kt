@@ -20,6 +20,7 @@ import io.kotlintest.specs.ShouldSpec
 
 import com.scrapebadger.client.models.AllegroRating
 import com.scrapebadger.client.models.AllegroRatedOffer
+import com.scrapebadger.client.models.AllegroSellerReply
 
 class AllegroRatingTest : ShouldSpec() {
     init {
@@ -96,6 +97,48 @@ class AllegroRatingTest : ShouldSpec() {
         should("test updatedUtc") {
             // uncomment below to test the property
             //modelInstance.updatedUtc shouldBe ("TODO")
+        }
+
+        // to test the property `translatedComment`
+        should("test translatedComment") {
+            // uncomment below to test the property
+            //modelInstance.translatedComment shouldBe ("TODO")
+        }
+
+        // to test the property `translationLanguage`
+        should("test translationLanguage") {
+            // uncomment below to test the property
+            //modelInstance.translationLanguage shouldBe ("TODO")
+        }
+
+        // to test the property `sellerReply`
+        should("test sellerReply") {
+            // uncomment below to test the property
+            //modelInstance.sellerReply shouldBe ("TODO")
+        }
+
+        // to test the property `editedAt`
+        should("test editedAt") {
+            // uncomment below to test the property
+            //modelInstance.editedAt shouldBe ("TODO")
+        }
+
+        // to test the property `editedUtc`
+        should("test editedUtc") {
+            // uncomment below to test the property
+            //modelInstance.editedUtc shouldBe ("TODO")
+        }
+
+        // to test the property `exclusionCode`
+        should("test exclusionCode") {
+            // uncomment below to test the property
+            //modelInstance.exclusionCode shouldBe ("TODO")
+        }
+
+        // to test the property `exclusionDescription`
+        should("test exclusionDescription") {
+            // uncomment below to test the property
+            //modelInstance.exclusionDescription shouldBe ("TODO")
         }
 
     }
