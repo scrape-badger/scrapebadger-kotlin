@@ -283,5 +283,47 @@ class AllegroItemTest : ShouldSpec() {
             //modelInstance.promoted shouldBe ("TODO")
         }
 
+        // to test the property `largeImage`
+        should("test largeImage") {
+            // uncomment below to test the property
+            //modelInstance.largeImage shouldBe ("TODO")
+        }
+
+        // to test the property `bundleLabel`
+        should("test bundleLabel") {
+            // uncomment below to test the property
+            //modelInstance.bundleLabel shouldBe ("TODO")
+        }
+
+        // to test the property `variantsLabel`
+        should("test variantsLabel") {
+            // uncomment below to test the property
+            //modelInstance.variantsLabel shouldBe ("TODO")
+        }
+
+        // to test the property `dispatchLabels`
+        should("test dispatchLabels") {
+            // uncomment below to test the property
+            //modelInstance.dispatchLabels shouldBe ("TODO")
+        }
+
+        // to test the property `smartLabels`
+        should("test smartLabels") {
+            // uncomment below to test the property
+            //modelInstance.smartLabels shouldBe ("TODO")
+        }
+
+        // to test the property `energyLabelIcon`
+        should("test energyLabelIcon") {
+            // uncomment below to test the property
+            //modelInstance.energyLabelIcon shouldBe ("TODO")
+        }
+
+        // to test the property `promotionEmphasized`
+        should("test promotionEmphasized") {
+            // uncomment below to test the property
+            //modelInstance.promotionEmphasized shouldBe ("TODO")
+        }
+
     }
 }

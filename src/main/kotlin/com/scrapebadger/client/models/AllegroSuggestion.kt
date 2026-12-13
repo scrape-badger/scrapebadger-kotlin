@@ -29,6 +29,9 @@ import com.squareup.moshi.JsonClass
  * @param image 
  * @param type 
  * @param url 
+ * @param completionText 
+ * @param imageSize 
+ * @param imageAspect 
  */
 
 
@@ -53,7 +56,16 @@ data class AllegroSuggestion (
     val type: kotlin.String,
 
     @Json(name = "url")
-    val url: kotlin.String
+    val url: kotlin.String,
+
+    @Json(name = "completion_text")
+    val completionText: kotlin.String? = "",
+
+    @Json(name = "image_size")
+    val imageSize: kotlin.String? = "",
+
+    @Json(name = "image_aspect")
+    val imageAspect: java.math.BigDecimal? = null
 
 ) {
 

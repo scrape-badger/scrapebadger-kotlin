@@ -65,6 +65,13 @@ import com.squareup.moshi.JsonClass
  * @param offerCount 
  * @param sponsored 
  * @param promoted 
+ * @param largeImage 
+ * @param bundleLabel 
+ * @param variantsLabel 
+ * @param dispatchLabels 
+ * @param smartLabels 
+ * @param energyLabelIcon 
+ * @param promotionEmphasized 
  */
 
 
@@ -197,7 +204,28 @@ data class AllegroItem (
     val sponsored: kotlin.Boolean,
 
     @Json(name = "promoted")
-    val promoted: kotlin.Boolean
+    val promoted: kotlin.Boolean,
+
+    @Json(name = "large_image")
+    val largeImage: kotlin.String? = "",
+
+    @Json(name = "bundle_label")
+    val bundleLabel: kotlin.String? = "",
+
+    @Json(name = "variants_label")
+    val variantsLabel: kotlin.String? = "",
+
+    @Json(name = "dispatch_labels")
+    val dispatchLabels: kotlin.collections.List<kotlin.String>? = null,
+
+    @Json(name = "smart_labels")
+    val smartLabels: kotlin.collections.List<kotlin.String>? = null,
+
+    @Json(name = "energy_label_icon")
+    val energyLabelIcon: kotlin.String? = "",
+
+    @Json(name = "promotion_emphasized")
+    val promotionEmphasized: kotlin.Boolean? = null
 
 ) {
 

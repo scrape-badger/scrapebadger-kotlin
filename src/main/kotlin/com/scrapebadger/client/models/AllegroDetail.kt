@@ -17,6 +17,7 @@ package com.scrapebadger.client.models
 
 import com.scrapebadger.client.models.AllegroBreadcrumb
 import com.scrapebadger.client.models.AllegroFeature
+import com.scrapebadger.client.models.AllegroGalleryImage
 import com.scrapebadger.client.models.AllegroRatingBucket
 import com.scrapebadger.client.models.AllegroReview
 import com.scrapebadger.client.models.AllegroShippingOption
@@ -70,6 +71,14 @@ import com.squareup.moshi.JsonClass
  * @param returnDays 
  * @param sellerRating 
  * @param reviews 
+ * @param productName 
+ * @param sellerLogo 
+ * @param pharmacy 
+ * @param auction 
+ * @param categoryId 
+ * @param categoryName 
+ * @param shippingCountry 
+ * @param gallery 
  */
 
 
@@ -202,7 +211,31 @@ data class AllegroDetail (
     val sellerRating: kotlin.String,
 
     @Json(name = "reviews")
-    val reviews: kotlin.collections.List<AllegroReview>
+    val reviews: kotlin.collections.List<AllegroReview>,
+
+    @Json(name = "product_name")
+    val productName: kotlin.String? = "",
+
+    @Json(name = "seller_logo")
+    val sellerLogo: kotlin.String? = "",
+
+    @Json(name = "pharmacy")
+    val pharmacy: kotlin.Boolean? = null,
+
+    @Json(name = "auction")
+    val auction: kotlin.Boolean? = null,
+
+    @Json(name = "category_id")
+    val categoryId: kotlin.String? = "",
+
+    @Json(name = "category_name")
+    val categoryName: kotlin.String? = "",
+
+    @Json(name = "shipping_country")
+    val shippingCountry: kotlin.String? = "",
+
+    @Json(name = "gallery")
+    val gallery: kotlin.collections.List<AllegroGalleryImage>? = null
 
 ) {
 

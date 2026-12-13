@@ -39,6 +39,8 @@ import com.squareup.moshi.JsonClass
  * @param seller 
  * @param helpful 
  * @param unhelpful 
+ * @param helpfulPercent 
+ * @param unhelpfulPercent 
  */
 
 
@@ -93,7 +95,13 @@ data class AllegroOpinion (
     val helpful: kotlin.Int,
 
     @Json(name = "unhelpful")
-    val unhelpful: kotlin.Int
+    val unhelpful: kotlin.Int,
+
+    @Json(name = "helpful_percent")
+    val helpfulPercent: java.math.BigDecimal? = null,
+
+    @Json(name = "unhelpful_percent")
+    val unhelpfulPercent: java.math.BigDecimal? = null
 
 ) {
 

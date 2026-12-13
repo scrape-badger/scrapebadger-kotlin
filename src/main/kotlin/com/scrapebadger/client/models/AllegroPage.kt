@@ -15,6 +15,7 @@
 
 package com.scrapebadger.client.models
 
+import com.scrapebadger.client.models.AllegroCategoryNode
 import com.scrapebadger.client.models.AllegroItem
 
 import com.squareup.moshi.Json
@@ -36,6 +37,7 @@ import com.squareup.moshi.JsonClass
  * @param totalPages 
  * @param nextPage 
  * @param items 
+ * @param suggestedCategoryPath Localized suggested category hierarchy, from root to leaf.
  */
 
 
@@ -78,7 +80,11 @@ data class AllegroPage (
     val nextPage: kotlin.Int?,
 
     @Json(name = "items")
-    val items: kotlin.collections.List<AllegroItem>
+    val items: kotlin.collections.List<AllegroItem>,
+
+    /* Localized suggested category hierarchy, from root to leaf. */
+    @Json(name = "suggested_category_path")
+    val suggestedCategoryPath: kotlin.collections.List<AllegroCategoryNode>? = null
 
 ) {
 

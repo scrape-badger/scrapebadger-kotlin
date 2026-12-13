@@ -47,6 +47,14 @@
 | **returnDays** | **kotlin.Int** |  |  |
 | **sellerRating** | **kotlin.String** |  |  |
 | **reviews** | [**kotlin.collections.List&lt;AllegroReview&gt;**](AllegroReview.md) |  |  |
+| **productName** | **kotlin.String** |  |  [optional] |
+| **sellerLogo** | **kotlin.String** |  |  [optional] |
+| **pharmacy** | **kotlin.Boolean** |  |  [optional] |
+| **auction** | **kotlin.Boolean** |  |  [optional] |
+| **categoryId** | **kotlin.String** |  |  [optional] |
+| **categoryName** | **kotlin.String** |  |  [optional] |
+| **shippingCountry** | **kotlin.String** |  |  [optional] |
+| **gallery** | [**kotlin.collections.List&lt;AllegroGalleryImage&gt;**](AllegroGalleryImage.md) |  |  [optional] |
 
 
 

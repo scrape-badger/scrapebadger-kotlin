@@ -17,6 +17,7 @@
 | **totalPages** | **kotlin.Int** |  |  |
 | **nextPage** | **kotlin.Int** |  |  |
 | **items** | [**kotlin.collections.List&lt;AllegroItem&gt;**](AllegroItem.md) |  |  |
+| **suggestedCategoryPath** | [**kotlin.collections.List&lt;AllegroCategoryNode&gt;**](AllegroCategoryNode.md) | Localized suggested category hierarchy, from root to leaf. |  [optional] |
 
 
 

@@ -67,5 +67,23 @@ class AllegroSuggestionTest : ShouldSpec() {
             //modelInstance.url shouldBe ("TODO")
         }
 
+        // to test the property `completionText`
+        should("test completionText") {
+            // uncomment below to test the property
+            //modelInstance.completionText shouldBe ("TODO")
+        }
+
+        // to test the property `imageSize`
+        should("test imageSize") {
+            // uncomment below to test the property
+            //modelInstance.imageSize shouldBe ("TODO")
+        }
+
+        // to test the property `imageAspect`
+        should("test imageAspect") {
+            // uncomment below to test the property
+            //modelInstance.imageAspect shouldBe ("TODO")
+        }
+
     }
 }

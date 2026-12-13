@@ -47,6 +47,13 @@
 | **offerCount** | **kotlin.Int** |  |  |
 | **sponsored** | **kotlin.Boolean** |  |  |
 | **promoted** | **kotlin.Boolean** |  |  |
+| **largeImage** | **kotlin.String** |  |  [optional] |
+| **bundleLabel** | **kotlin.String** |  |  [optional] |
+| **variantsLabel** | **kotlin.String** |  |  [optional] |
+| **dispatchLabels** | **kotlin.collections.List&lt;kotlin.String&gt;** |  |  [optional] |
+| **smartLabels** | **kotlin.collections.List&lt;kotlin.String&gt;** |  |  [optional] |
+| **energyLabelIcon** | **kotlin.String** |  |  [optional] |
+| **promotionEmphasized** | **kotlin.Boolean** |  |  [optional] |
 
 
 

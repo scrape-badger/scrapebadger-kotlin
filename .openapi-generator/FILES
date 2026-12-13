@@ -13,8 +13,10 @@ docs/AirbnbApi.md
 docs/AliExpressApi.md
 docs/AllegroApi.md
 docs/AllegroBreadcrumb.md
+docs/AllegroCategoryNode.md
 docs/AllegroDetail.md
 docs/AllegroFeature.md
+docs/AllegroGalleryImage.md
 docs/AllegroItem.md
 docs/AllegroOpinion.md
 docs/AllegroOpinions.md
@@ -386,8 +388,10 @@ src/main/kotlin/com/scrapebadger/client/models/Address.kt
 src/main/kotlin/com/scrapebadger/client/models/Age.kt
 src/main/kotlin/com/scrapebadger/client/models/AgentTrialInfo.kt
 src/main/kotlin/com/scrapebadger/client/models/AllegroBreadcrumb.kt
+src/main/kotlin/com/scrapebadger/client/models/AllegroCategoryNode.kt
 src/main/kotlin/com/scrapebadger/client/models/AllegroDetail.kt
 src/main/kotlin/com/scrapebadger/client/models/AllegroFeature.kt
+src/main/kotlin/com/scrapebadger/client/models/AllegroGalleryImage.kt
 src/main/kotlin/com/scrapebadger/client/models/AllegroItem.kt
 src/main/kotlin/com/scrapebadger/client/models/AllegroOpinion.kt
 src/main/kotlin/com/scrapebadger/client/models/AllegroOpinions.kt
@@ -684,8 +688,10 @@ src/test/kotlin/com/scrapebadger/client/models/AddressTest.kt
 src/test/kotlin/com/scrapebadger/client/models/AgeTest.kt
 src/test/kotlin/com/scrapebadger/client/models/AgentTrialInfoTest.kt
 src/test/kotlin/com/scrapebadger/client/models/AllegroBreadcrumbTest.kt
+src/test/kotlin/com/scrapebadger/client/models/AllegroCategoryNodeTest.kt
 src/test/kotlin/com/scrapebadger/client/models/AllegroDetailTest.kt
 src/test/kotlin/com/scrapebadger/client/models/AllegroFeatureTest.kt
+src/test/kotlin/com/scrapebadger/client/models/AllegroGalleryImageTest.kt
 src/test/kotlin/com/scrapebadger/client/models/AllegroItemTest.kt
 src/test/kotlin/com/scrapebadger/client/models/AllegroOpinionTest.kt
 src/test/kotlin/com/scrapebadger/client/models/AllegroOpinionsTest.kt

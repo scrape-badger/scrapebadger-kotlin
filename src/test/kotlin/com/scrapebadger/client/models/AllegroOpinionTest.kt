@@ -127,5 +127,17 @@ class AllegroOpinionTest : ShouldSpec() {
             //modelInstance.unhelpful shouldBe ("TODO")
         }
 
+        // to test the property `helpfulPercent`
+        should("test helpfulPercent") {
+            // uncomment below to test the property
+            //modelInstance.helpfulPercent shouldBe ("TODO")
+        }
+
+        // to test the property `unhelpfulPercent`
+        should("test unhelpfulPercent") {
+            // uncomment below to test the property
+            //modelInstance.unhelpfulPercent shouldBe ("TODO")
+        }
+
     }
 }

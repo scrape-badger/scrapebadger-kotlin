@@ -21,6 +21,8 @@
 | **seller** | **kotlin.String** |  |  |
 | **helpful** | **kotlin.Int** |  |  |
 | **unhelpful** | **kotlin.Int** |  |  |
+| **helpfulPercent** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  [optional] |
+| **unhelpfulPercent** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  [optional] |
 
 
 

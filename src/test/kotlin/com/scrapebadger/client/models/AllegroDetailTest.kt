@@ -21,6 +21,7 @@ import io.kotlintest.specs.ShouldSpec
 import com.scrapebadger.client.models.AllegroDetail
 import com.scrapebadger.client.models.AllegroBreadcrumb
 import com.scrapebadger.client.models.AllegroFeature
+import com.scrapebadger.client.models.AllegroGalleryImage
 import com.scrapebadger.client.models.AllegroRatingBucket
 import com.scrapebadger.client.models.AllegroReview
 import com.scrapebadger.client.models.AllegroShippingOption
@@ -286,6 +287,54 @@ class AllegroDetailTest : ShouldSpec() {
         should("test reviews") {
             // uncomment below to test the property
             //modelInstance.reviews shouldBe ("TODO")
+        }
+
+        // to test the property `productName`
+        should("test productName") {
+            // uncomment below to test the property
+            //modelInstance.productName shouldBe ("TODO")
+        }
+
+        // to test the property `sellerLogo`
+        should("test sellerLogo") {
+            // uncomment below to test the property
+            //modelInstance.sellerLogo shouldBe ("TODO")
+        }
+
+        // to test the property `pharmacy`
+        should("test pharmacy") {
+            // uncomment below to test the property
+            //modelInstance.pharmacy shouldBe ("TODO")
+        }
+
+        // to test the property `auction`
+        should("test auction") {
+            // uncomment below to test the property
+            //modelInstance.auction shouldBe ("TODO")
+        }
+
+        // to test the property `categoryId`
+        should("test categoryId") {
+            // uncomment below to test the property
+            //modelInstance.categoryId shouldBe ("TODO")
+        }
+
+        // to test the property `categoryName`
+        should("test categoryName") {
+            // uncomment below to test the property
+            //modelInstance.categoryName shouldBe ("TODO")
+        }
+
+        // to test the property `shippingCountry`
+        should("test shippingCountry") {
+            // uncomment below to test the property
+            //modelInstance.shippingCountry shouldBe ("TODO")
+        }
+
+        // to test the property `gallery`
+        should("test gallery") {
+            // uncomment below to test the property
+            //modelInstance.gallery shouldBe ("TODO")
         }
 
     }

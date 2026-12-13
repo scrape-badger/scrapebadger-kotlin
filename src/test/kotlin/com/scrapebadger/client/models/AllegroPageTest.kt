@@ -19,6 +19,7 @@ import io.kotlintest.shouldBe
 import io.kotlintest.specs.ShouldSpec
 
 import com.scrapebadger.client.models.AllegroPage
+import com.scrapebadger.client.models.AllegroCategoryNode
 import com.scrapebadger.client.models.AllegroItem
 
 class AllegroPageTest : ShouldSpec() {
@@ -102,6 +103,12 @@ class AllegroPageTest : ShouldSpec() {
         should("test items") {
             // uncomment below to test the property
             //modelInstance.items shouldBe ("TODO")
+        }
+
+        // to test the property `suggestedCategoryPath` - Localized suggested category hierarchy, from root to leaf.
+        should("test suggestedCategoryPath") {
+            // uncomment below to test the property
+            //modelInstance.suggestedCategoryPath shouldBe ("TODO")
         }
 
     }
