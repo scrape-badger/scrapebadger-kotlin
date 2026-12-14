@@ -31,7 +31,7 @@ class WebhookDeliveryTest : ShouldSpec() {
             //modelInstance.requestId shouldBe ("TODO")
         }
 
-        // to test the property `endpoint` - Path of the call, e.g. `/v1/perplexity/ask` (never its query).
+        // to test the property `endpoint` - Path of the call, e.g. `/v1/chatgpt/ask` (never its query).
         should("test endpoint") {
             // uncomment below to test the property
             //modelInstance.endpoint shouldBe ("TODO")

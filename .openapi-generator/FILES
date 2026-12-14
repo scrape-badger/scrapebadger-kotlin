@@ -192,7 +192,6 @@ docs/PageAge.md
 docs/PageFetched.md
 docs/PageFetchedAt.md
 docs/PageFetchedUtc.md
-docs/PerplexityApi.md
 docs/PortalApiRoutersV1AsosSearchResponse.md
 docs/PortalApiRoutersV1TrustpilotSearchResponse.md
 docs/PortalApiRoutersV1TwitterFilterRulesFilterRulePricingResponse.md
@@ -346,7 +345,6 @@ src/main/kotlin/com/scrapebadger/client/apis/LinkedInApi.kt
 src/main/kotlin/com/scrapebadger/client/apis/LoopNetApi.kt
 src/main/kotlin/com/scrapebadger/client/apis/MetaAiApi.kt
 src/main/kotlin/com/scrapebadger/client/apis/NaverApi.kt
-src/main/kotlin/com/scrapebadger/client/apis/PerplexityApi.kt
 src/main/kotlin/com/scrapebadger/client/apis/QuoteApi.kt
 src/main/kotlin/com/scrapebadger/client/apis/RealtorApi.kt
 src/main/kotlin/com/scrapebadger/client/apis/RedditApi.kt
@@ -666,7 +664,6 @@ src/test/kotlin/com/scrapebadger/client/apis/LinkedInApiTest.kt
 src/test/kotlin/com/scrapebadger/client/apis/LoopNetApiTest.kt
 src/test/kotlin/com/scrapebadger/client/apis/MetaAiApiTest.kt
 src/test/kotlin/com/scrapebadger/client/apis/NaverApiTest.kt
-src/test/kotlin/com/scrapebadger/client/apis/PerplexityApiTest.kt
 src/test/kotlin/com/scrapebadger/client/apis/QuoteApiTest.kt
 src/test/kotlin/com/scrapebadger/client/apis/RealtorApiTest.kt
 src/test/kotlin/com/scrapebadger/client/apis/RedditApiTest.kt

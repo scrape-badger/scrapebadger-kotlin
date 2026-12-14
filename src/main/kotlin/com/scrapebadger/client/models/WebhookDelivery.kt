@@ -23,7 +23,7 @@ import com.squareup.moshi.JsonClass
  * 
  *
  * @param requestId 
- * @param endpoint Path of the call, e.g. `/v1/perplexity/ask` (never its query).
+ * @param endpoint Path of the call, e.g. `/v1/chatgpt/ask` (never its query).
  * @param state `pending`: the call is still running. `delivering`: an attempt is under way or the next retry is due at `next_attempt_at`. `delivered`: the endpoint answered 2xx. `failed`: every attempt failed, a final status (not 408/429/5xx) came back, or a gateway restart interrupted the delivery (`last_error` \"interrupted (gateway restart)\").
  * @param attempts 
  * @param createdAt Unix time the call was submitted.
@@ -39,7 +39,7 @@ data class WebhookDelivery (
     @Json(name = "request_id")
     val requestId: kotlin.String,
 
-    /* Path of the call, e.g. `/v1/perplexity/ask` (never its query). */
+    /* Path of the call, e.g. `/v1/chatgpt/ask` (never its query). */
     @Json(name = "endpoint")
     val endpoint: kotlin.String,
 
