@@ -227,8 +227,6 @@ docs/Review.md
 docs/Review1.md
 docs/ReviewResponse.md
 docs/ReviewsResponse.md
-docs/RufusApi.md
-docs/RufusAskRequest.md
 docs/ScreenshotRequest.md
 docs/SearchBusiness.md
 docs/Searchterm.md
@@ -351,7 +349,6 @@ src/main/kotlin/com/scrapebadger/client/apis/RedditApi.kt
 src/main/kotlin/com/scrapebadger/client/apis/RedfinApi.kt
 src/main/kotlin/com/scrapebadger/client/apis/RequestsApi.kt
 src/main/kotlin/com/scrapebadger/client/apis/ResultsApi.kt
-src/main/kotlin/com/scrapebadger/client/apis/RufusApi.kt
 src/main/kotlin/com/scrapebadger/client/apis/TargetApi.kt
 src/main/kotlin/com/scrapebadger/client/apis/TikTokApi.kt
 src/main/kotlin/com/scrapebadger/client/apis/TrustpilotApi.kt
@@ -565,7 +562,6 @@ src/main/kotlin/com/scrapebadger/client/models/Review.kt
 src/main/kotlin/com/scrapebadger/client/models/Review1.kt
 src/main/kotlin/com/scrapebadger/client/models/ReviewResponse.kt
 src/main/kotlin/com/scrapebadger/client/models/ReviewsResponse.kt
-src/main/kotlin/com/scrapebadger/client/models/RufusAskRequest.kt
 src/main/kotlin/com/scrapebadger/client/models/ScreenshotRequest.kt
 src/main/kotlin/com/scrapebadger/client/models/SearchBusiness.kt
 src/main/kotlin/com/scrapebadger/client/models/Searchterm.kt
@@ -670,7 +666,6 @@ src/test/kotlin/com/scrapebadger/client/apis/RedditApiTest.kt
 src/test/kotlin/com/scrapebadger/client/apis/RedfinApiTest.kt
 src/test/kotlin/com/scrapebadger/client/apis/RequestsApiTest.kt
 src/test/kotlin/com/scrapebadger/client/apis/ResultsApiTest.kt
-src/test/kotlin/com/scrapebadger/client/apis/RufusApiTest.kt
 src/test/kotlin/com/scrapebadger/client/apis/TargetApiTest.kt
 src/test/kotlin/com/scrapebadger/client/apis/TikTokApiTest.kt
 src/test/kotlin/com/scrapebadger/client/apis/TrustpilotApiTest.kt
@@ -867,7 +862,6 @@ src/test/kotlin/com/scrapebadger/client/models/Review1Test.kt
 src/test/kotlin/com/scrapebadger/client/models/ReviewResponseTest.kt
 src/test/kotlin/com/scrapebadger/client/models/ReviewTest.kt
 src/test/kotlin/com/scrapebadger/client/models/ReviewsResponseTest.kt
-src/test/kotlin/com/scrapebadger/client/models/RufusAskRequestTest.kt
 src/test/kotlin/com/scrapebadger/client/models/ScreenshotRequestTest.kt
 src/test/kotlin/com/scrapebadger/client/models/SearchBusinessTest.kt
 src/test/kotlin/com/scrapebadger/client/models/SearchtermTest.kt
