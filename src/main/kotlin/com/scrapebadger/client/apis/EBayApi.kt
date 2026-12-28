@@ -510,6 +510,7 @@ class EBayApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory = 
      * Get a single eBay listing&#39;s full detail.  &#x60;&#x60;price&#x60;&#x60; is the price the listing&#39;s buy box shows. On a closed listing, &#x60;&#x60;is_sold&#x60;&#x60; says it carries eBay&#39;s \&quot;Sold\&quot; label rather than \&quot;Ended\&quot;, and &#x60;&#x60;best_offer_accepted&#x60;&#x60; says it sold through an accepted Best Offer. eBay publishes the accepted amount on most such listings: then &#x60;&#x60;price&#x60;&#x60; is that amount, and &#x60;&#x60;original_price&#x60;&#x60; and &#x60;&#x60;buy_it_now_price&#x60;&#x60; are the listed price it was accepted against. Where eBay only strikes the listed price through, &#x60;&#x60;price&#x60;&#x60; stays the listed price and &#x60;&#x60;original_price&#x60;&#x60; is null, so &#x60;&#x60;best_offer_accepted&#x60;&#x60; with a null &#x60;&#x60;original_price&#x60;&#x60; means \&quot;sold below &#x60;&#x60;price&#x60;&#x60;, amount not published on this read\&quot;. On a listing from another eBay site the accepted amount is converted to the marketplace&#39;s currency at the rate eBay applied to the listed price on the same page; &#x60;&#x60;price.raw&#x60;&#x60; keeps it as eBay rendered it (\&quot;US $300.00\&quot;).
      * @param itemId 
      * @param domain  (optional, default to "com")
+     * @param postalCode Buyer&#39;s postal code, in the marketplace&#39;s own country, that delivery is priced for (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -526,8 +527,8 @@ class EBayApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory = 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun ebayGetItemDetail(itemId: kotlin.String, domain: kotlin.String? = "com", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
-        val localVarResponse = ebayGetItemDetailWithHttpInfo(itemId = itemId, domain = domain, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
+    fun ebayGetItemDetail(itemId: kotlin.String, domain: kotlin.String? = "com", postalCode: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+        val localVarResponse = ebayGetItemDetailWithHttpInfo(itemId = itemId, domain = domain, postalCode = postalCode, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
             ResponseType.Success -> (localVarResponse as Success<*>).data as kotlin.Any
@@ -549,6 +550,7 @@ class EBayApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory = 
      * Get a single eBay listing&#39;s full detail.  &#x60;&#x60;price&#x60;&#x60; is the price the listing&#39;s buy box shows. On a closed listing, &#x60;&#x60;is_sold&#x60;&#x60; says it carries eBay&#39;s \&quot;Sold\&quot; label rather than \&quot;Ended\&quot;, and &#x60;&#x60;best_offer_accepted&#x60;&#x60; says it sold through an accepted Best Offer. eBay publishes the accepted amount on most such listings: then &#x60;&#x60;price&#x60;&#x60; is that amount, and &#x60;&#x60;original_price&#x60;&#x60; and &#x60;&#x60;buy_it_now_price&#x60;&#x60; are the listed price it was accepted against. Where eBay only strikes the listed price through, &#x60;&#x60;price&#x60;&#x60; stays the listed price and &#x60;&#x60;original_price&#x60;&#x60; is null, so &#x60;&#x60;best_offer_accepted&#x60;&#x60; with a null &#x60;&#x60;original_price&#x60;&#x60; means \&quot;sold below &#x60;&#x60;price&#x60;&#x60;, amount not published on this read\&quot;. On a listing from another eBay site the accepted amount is converted to the marketplace&#39;s currency at the rate eBay applied to the listed price on the same page; &#x60;&#x60;price.raw&#x60;&#x60; keeps it as eBay rendered it (\&quot;US $300.00\&quot;).
      * @param itemId 
      * @param domain  (optional, default to "com")
+     * @param postalCode Buyer&#39;s postal code, in the marketplace&#39;s own country, that delivery is priced for (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -562,8 +564,8 @@ class EBayApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory = 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun ebayGetItemDetailWithHttpInfo(itemId: kotlin.String, domain: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
-        val localVariableConfig = ebayGetItemDetailRequestConfig(itemId = itemId, domain = domain, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
+    fun ebayGetItemDetailWithHttpInfo(itemId: kotlin.String, domain: kotlin.String?, postalCode: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+        val localVariableConfig = ebayGetItemDetailRequestConfig(itemId = itemId, domain = domain, postalCode = postalCode, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
             localVariableConfig
@@ -575,6 +577,7 @@ class EBayApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory = 
      *
      * @param itemId 
      * @param domain  (optional, default to "com")
+     * @param postalCode Buyer&#39;s postal code, in the marketplace&#39;s own country, that delivery is priced for (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -584,12 +587,15 @@ class EBayApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory = 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun ebayGetItemDetailRequestConfig(itemId: kotlin.String, domain: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun ebayGetItemDetailRequestConfig(itemId: kotlin.String, domain: kotlin.String?, postalCode: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
                 if (domain != null) {
                     put("domain", listOf(domain.toString()))
+                }
+                if (postalCode != null) {
+                    put("postal_code", listOf(postalCode.toString()))
                 }
                 if (async != null) {
                     put("async", listOf(async.toString()))
