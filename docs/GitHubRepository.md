@@ -4,19 +4,19 @@
 ## Properties
 | Name | Type | Description | Notes |
 | ------------ | ------------- | ------------- | ------------- |
-| **position** | **kotlin.Int** |  |  |
+| **position** | **kotlin.Long** |  |  |
 | **name** | **kotlin.String** |  |  |
 | **fullName** | **kotlin.String** |  |  |
 | **owner** | [**GitHubAccountPreview**](GitHubAccountPreview.md) |  |  |
 | **link** | **kotlin.String** |  |  |
-| **id** | **kotlin.Int** |  |  [optional] |
+| **id** | **kotlin.Long** |  |  [optional] |
 | **description** | **kotlin.String** |  |  [optional] |
 | **language** | **kotlin.String** |  |  [optional] |
 | **languageColor** | **kotlin.String** |  |  [optional] |
-| **stars** | **kotlin.Int** |  |  [optional] |
-| **forks** | **kotlin.Int** |  |  [optional] |
-| **issues** | **kotlin.Int** |  |  [optional] |
-| **pullRequests** | **kotlin.Int** |  |  [optional] |
+| **stars** | **kotlin.Long** |  |  [optional] |
+| **forks** | **kotlin.Long** |  |  [optional] |
+| **issues** | **kotlin.Long** |  |  [optional] |
+| **pullRequests** | **kotlin.Long** |  |  [optional] |
 | **starsApproximate** | **kotlin.Boolean** |  |  [optional] |
 | **forksApproximate** | **kotlin.Boolean** |  |  [optional] |
 | **issuesApproximate** | **kotlin.Boolean** |  |  [optional] |
@@ -25,9 +25,9 @@
 | **isFork** | **kotlin.Boolean** |  |  [optional] |
 | **license** | **kotlin.String** |  |  [optional] |
 | **topics** | **kotlin.collections.List&lt;kotlin.String&gt;** |  |  [optional] |
-| **participation** | **kotlin.collections.List&lt;kotlin.Int&gt;** |  |  [optional] |
-| **updatedAt** | **kotlin.String** |  |  [optional] |
-| **updatedUtc** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  [optional] |
+| **participation** | **kotlin.collections.List&lt;kotlin.Long&gt;** |  |  [optional] |
+| **updatedAt** | [**java.time.OffsetDateTime**](java.time.OffsetDateTime.md) |  |  [optional] |
+| **updatedUtc** | **kotlin.Double** |  |  [optional] |
 
 
 

@@ -43,8 +43,8 @@ import com.squareup.moshi.JsonClass
  * @param serviceFee 
  * @param totalItemPrice 
  * @param contentSource 
- * @param sellerCountryCode 
- * @param similarityScore 
+ * @param sellerCountryCode Physical country of the seller, ISO-2 upper-case. Populated only when a search requests seller-country enrichment via the seller_country filter.
+ * @param similarityScore Visual similarity to the query image, on Vinted's own scale, which has no fixed range and can change without notice. Use it only to rank items within the same response, never against a fixed threshold or across responses. Set only by search_by_image, and only when Vinted ranks the call; null otherwise, which says nothing about the item.
  * @param user 
  * @param photo 
  * @param photos 
@@ -66,15 +66,15 @@ import com.squareup.moshi.JsonClass
  * @param statusId 
  * @param brandId 
  * @param category 
- * @param uploadDate 
- * @param uploadedAt 
+ * @param uploadDate Vinted's own 'listed' wording, localised and relative ('9 uur geleden', 'Il y a 2 heures'). Some markets render it with no number at all ('godziny'), so it cannot be parsed into a date -- use uploaded_at.
+ * @param uploadedAt Approximate absolute upload time, ISO 8601 UTC (e.g. '2026-09-23T11:28:44Z'), derived from the earliest photo Vinted timestamps, since the listing itself carries no creation time. It is approximate in both directions: replacing a photo after listing moves it later, and a photo uploaded before publishing can predate the listing by about 30 minutes. Null when Vinted stamps no photo. Item detail only -- search and image search responses carry no photo timestamps.
  */
 
 
 data class VintedItemDetail (
 
     @Json(name = "id")
-    val id: kotlin.Int,
+    val id: kotlin.Long,
 
     @Json(name = "title")
     val title: kotlin.String,
@@ -110,10 +110,10 @@ data class VintedItemDetail (
     val promoted: kotlin.Boolean? = false,
 
     @Json(name = "favourite_count")
-    val favouriteCount: kotlin.Int? = 0,
+    val favouriteCount: kotlin.Long? = 0L,
 
     @Json(name = "view_count")
-    val viewCount: kotlin.Int? = 0,
+    val viewCount: kotlin.Long? = 0L,
 
     @Json(name = "service_fee")
     val serviceFee: kotlin.String? = null,
@@ -124,11 +124,13 @@ data class VintedItemDetail (
     @Json(name = "content_source")
     val contentSource: kotlin.String? = null,
 
+    /* Physical country of the seller, ISO-2 upper-case. Populated only when a search requests seller-country enrichment via the seller_country filter. */
     @Json(name = "seller_country_code")
     val sellerCountryCode: kotlin.String? = null,
 
+    /* Visual similarity to the query image, on Vinted's own scale, which has no fixed range and can change without notice. Use it only to rank items within the same response, never against a fixed threshold or across responses. Set only by search_by_image, and only when Vinted ranks the call; null otherwise, which says nothing about the item. */
     @Json(name = "similarity_score")
-    val similarityScore: java.math.BigDecimal? = null,
+    val similarityScore: kotlin.Double? = null,
 
     @Json(name = "user")
     val user: VintedUserSummary? = null,
@@ -143,7 +145,7 @@ data class VintedItemDetail (
     val description: kotlin.String? = null,
 
     @Json(name = "catalog_id")
-    val catalogId: kotlin.Int? = null,
+    val catalogId: kotlin.Long? = null,
 
     @Json(name = "color1")
     val color1: kotlin.String? = null,
@@ -152,7 +154,7 @@ data class VintedItemDetail (
     val color2: kotlin.String? = null,
 
     @Json(name = "package_size_id")
-    val packageSizeId: kotlin.Int? = null,
+    val packageSizeId: kotlin.Long? = null,
 
     @Json(name = "is_favourite")
     val isFavourite: kotlin.Boolean? = false,
@@ -182,20 +184,22 @@ data class VintedItemDetail (
     val seller: VintedSellerSummary? = null,
 
     @Json(name = "size_id")
-    val sizeId: kotlin.Int? = null,
+    val sizeId: kotlin.Long? = null,
 
     @Json(name = "status_id")
-    val statusId: kotlin.Int? = null,
+    val statusId: kotlin.Long? = null,
 
     @Json(name = "brand_id")
-    val brandId: kotlin.Int? = null,
+    val brandId: kotlin.Long? = null,
 
     @Json(name = "category")
     val category: kotlin.collections.List<kotlin.String>? = null,
 
+    /* Vinted's own 'listed' wording, localised and relative ('9 uur geleden', 'Il y a 2 heures'). Some markets render it with no number at all ('godziny'), so it cannot be parsed into a date -- use uploaded_at. */
     @Json(name = "upload_date")
     val uploadDate: kotlin.String? = null,
 
+    /* Approximate absolute upload time, ISO 8601 UTC (e.g. '2026-09-23T11:28:44Z'), derived from the earliest photo Vinted timestamps, since the listing itself carries no creation time. It is approximate in both directions: replacing a photo after listing moves it later, and a photo uploaded before publishing can predate the listing by about 30 minutes. Null when Vinted stamps no photo. Item detail only -- search and image search responses carry no photo timestamps. */
     @Json(name = "uploaded_at")
     val uploadedAt: kotlin.String? = null
 

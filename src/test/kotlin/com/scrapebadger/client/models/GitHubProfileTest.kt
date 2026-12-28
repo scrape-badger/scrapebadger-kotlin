@@ -111,7 +111,7 @@ class GitHubProfileTest : ShouldSpec() {
             //modelInstance.localTime shouldBe ("TODO")
         }
 
-        // to test the property `utcOffset`
+        // to test the property `utcOffset` - Public profile UTC offset in hours.
         should("test utcOffset") {
             // uncomment below to test the property
             //modelInstance.utcOffset shouldBe ("TODO")
@@ -165,7 +165,7 @@ class GitHubProfileTest : ShouldSpec() {
             //modelInstance.status shouldBe ("TODO")
         }
 
-        // to test the property `followers`
+        // to test the property `followers` - Exact when public metadata is available.
         should("test followers") {
             // uncomment below to test the property
             //modelInstance.followers shouldBe ("TODO")

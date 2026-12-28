@@ -4,8 +4,8 @@
 ## Properties
 | Name | Type | Description | Notes |
 | ------------ | ------------- | ------------- | ------------- |
-| **count** | **kotlin.Int** |  |  |
-| **percent** | **kotlin.Int** |  |  |
+| **count** | **kotlin.Long** |  |  |
+| **percent** | **kotlin.Long** |  |  |
 
 
 

@@ -15,20 +15,7 @@
 
 package com.scrapebadger.client.models
 
-import com.scrapebadger.client.models.Brandid
-import com.scrapebadger.client.models.Brandname
-import com.scrapebadger.client.models.Colour
-import com.scrapebadger.client.models.Colourwayid
-import com.scrapebadger.client.models.Description1
-import com.scrapebadger.client.models.Gender
-import com.scrapebadger.client.models.Imageurl
-import com.scrapebadger.client.models.Isinstock
-import com.scrapebadger.client.models.Isrestockingsoon
-import com.scrapebadger.client.models.Issellingfast
-import com.scrapebadger.client.models.ProductPrice
-import com.scrapebadger.client.models.Productcode
-import com.scrapebadger.client.models.Ratings
-import com.scrapebadger.client.models.Url
+import com.scrapebadger.client.models.Price
 import com.scrapebadger.client.models.Variant
 
 import com.squareup.moshi.Json
@@ -63,34 +50,34 @@ import com.squareup.moshi.JsonClass
 data class Product (
 
     @Json(name = "id")
-    val id: kotlin.Int,
+    val id: kotlin.Long,
 
     @Json(name = "name")
     val name: kotlin.String,
 
     @Json(name = "productCode")
-    val productCode: Productcode? = null,
+    val productCode: kotlin.Any? = null,
 
     @Json(name = "brandName")
-    val brandName: Brandname? = null,
+    val brandName: kotlin.String? = null,
 
     @Json(name = "brandId")
-    val brandId: Brandid? = null,
+    val brandId: kotlin.Long? = null,
 
     @Json(name = "colour")
-    val colour: Colour? = null,
+    val colour: kotlin.String? = null,
 
     @Json(name = "colourWayId")
-    val colourWayId: Colourwayid? = null,
+    val colourWayId: kotlin.Long? = null,
 
     @Json(name = "price")
-    val price: ProductPrice? = null,
+    val price: Price? = null,
 
     @Json(name = "url")
-    val url: Url? = null,
+    val url: kotlin.String? = null,
 
     @Json(name = "imageUrl")
-    val imageUrl: Imageurl? = null,
+    val imageUrl: kotlin.String? = null,
 
     @Json(name = "additionalImageUrls")
     val additionalImageUrls: kotlin.collections.List<kotlin.String>? = null,
@@ -102,22 +89,22 @@ data class Product (
     val variants: kotlin.collections.List<Variant>? = null,
 
     @Json(name = "isSellingFast")
-    val isSellingFast: Issellingfast? = null,
+    val isSellingFast: kotlin.Boolean? = null,
 
     @Json(name = "isRestockingSoon")
-    val isRestockingSoon: Isrestockingsoon? = null,
+    val isRestockingSoon: kotlin.Boolean? = null,
 
     @Json(name = "isInStock")
-    val isInStock: Isinstock? = null,
+    val isInStock: kotlin.Boolean? = null,
 
     @Json(name = "gender")
-    val gender: Gender? = null,
+    val gender: kotlin.String? = null,
 
     @Json(name = "description")
-    val description: Description1? = null,
+    val description: kotlin.collections.Map<kotlin.String, kotlin.Any>? = null,
 
     @Json(name = "ratings")
-    val ratings: Ratings? = null,
+    val ratings: kotlin.collections.Map<kotlin.String, kotlin.Any>? = null,
 
     @Json(name = "breadcrumbs")
     val breadcrumbs: kotlin.collections.List<kotlin.collections.Map<kotlin.String, kotlin.Any>>? = null

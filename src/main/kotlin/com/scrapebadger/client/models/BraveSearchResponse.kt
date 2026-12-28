@@ -16,7 +16,6 @@
 package com.scrapebadger.client.models
 
 import com.scrapebadger.client.models.BraveResult
-import com.scrapebadger.client.models.NextPage
 
 import com.squareup.moshi.Json
 import com.squareup.moshi.JsonClass
@@ -62,7 +61,7 @@ data class BraveSearchResponse (
     val safeSearch: kotlin.String,
 
     @Json(name = "result_count")
-    val resultCount: kotlin.Int,
+    val resultCount: kotlin.Long,
 
     @Json(name = "results")
     val results: kotlin.collections.List<BraveResult>,
@@ -79,16 +78,16 @@ data class BraveSearchResponse (
     val fetchedAt: kotlin.String,
 
     @Json(name = "fetched_utc")
-    val fetchedUtc: java.math.BigDecimal,
+    val fetchedUtc: kotlin.Double,
 
     @Json(name = "page")
-    val page: kotlin.Int,
+    val page: kotlin.Long,
 
     @Json(name = "has_next")
     val hasNext: kotlin.Boolean,
 
     @Json(name = "next_page")
-    val nextPage: NextPage? = null,
+    val nextPage: kotlin.Long? = null,
 
     @Json(name = "faq")
     val faq: kotlin.collections.List<kotlin.collections.Map<kotlin.String, kotlin.Any>>? = null,

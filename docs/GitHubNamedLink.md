@@ -6,7 +6,7 @@
 | ------------ | ------------- | ------------- | ------------- |
 | **name** | **kotlin.String** |  |  |
 | **link** | **kotlin.String** |  |  |
-| **repositoryCount** | **kotlin.Int** |  |  [optional] |
+| **repositoryCount** | **kotlin.Long** | Star lists only: how many repositories the list holds. |  [optional] |
 
 
 

@@ -25,13 +25,13 @@ class VintedImageSearchRequestTest : ShouldSpec() {
         // uncomment below to create an instance of VintedImageSearchRequest
         //val modelInstance = VintedImageSearchRequest()
 
-        // to test the property `imageUrl`
+        // to test the property `imageUrl` - Public HTTP(S) image URL. Supply exactly one of image_url or image_base64.
         should("test imageUrl") {
             // uncomment below to test the property
             //modelInstance.imageUrl shouldBe ("TODO")
         }
 
-        // to test the property `imageBase64`
+        // to test the property `imageBase64` - JPEG, PNG or WebP, at most 5 MiB decoded. Bare base64 or a data:image/...;base64 URL.
         should("test imageBase64") {
             // uncomment below to test the property
             //modelInstance.imageBase64 shouldBe ("TODO")
@@ -67,49 +67,49 @@ class VintedImageSearchRequestTest : ShouldSpec() {
             //modelInstance.priceTo shouldBe ("TODO")
         }
 
-        // to test the property `brandIds`
+        // to test the property `brandIds` - Comma-separated brand IDs
         should("test brandIds") {
             // uncomment below to test the property
             //modelInstance.brandIds shouldBe ("TODO")
         }
 
-        // to test the property `catalogIds`
+        // to test the property `catalogIds` - Comma-separated category IDs
         should("test catalogIds") {
             // uncomment below to test the property
             //modelInstance.catalogIds shouldBe ("TODO")
         }
 
-        // to test the property `colorIds`
+        // to test the property `colorIds` - Comma-separated color IDs
         should("test colorIds") {
             // uncomment below to test the property
             //modelInstance.colorIds shouldBe ("TODO")
         }
 
-        // to test the property `sizeIds`
+        // to test the property `sizeIds` - Comma-separated size IDs
         should("test sizeIds") {
             // uncomment below to test the property
             //modelInstance.sizeIds shouldBe ("TODO")
         }
 
-        // to test the property `materialIds`
+        // to test the property `materialIds` - Comma-separated material IDs
         should("test materialIds") {
             // uncomment below to test the property
             //modelInstance.materialIds shouldBe ("TODO")
         }
 
-        // to test the property `statusIds`
+        // to test the property `statusIds` - Comma-separated condition IDs
         should("test statusIds") {
             // uncomment below to test the property
             //modelInstance.statusIds shouldBe ("TODO")
         }
 
-        // to test the property `time`
+        // to test the property `time` - Pagination time from the preceding page
         should("test time") {
             // uncomment below to test the property
             //modelInstance.time shouldBe ("TODO")
         }
 
-        // to test the property `searchSessionId`
+        // to test the property `searchSessionId` - Reuse across pages of one search
         should("test searchSessionId") {
             // uncomment below to test the property
             //modelInstance.searchSessionId shouldBe ("TODO")

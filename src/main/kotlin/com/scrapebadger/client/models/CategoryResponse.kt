@@ -43,13 +43,13 @@ data class CategoryResponse (
     val country: kotlin.String,
 
     @Json(name = "page")
-    val page: kotlin.Int,
+    val page: kotlin.Long,
 
     @Json(name = "total_pages")
-    val totalPages: kotlin.Int,
+    val totalPages: kotlin.Long,
 
     @Json(name = "total_results")
-    val totalResults: kotlin.Int,
+    val totalResults: kotlin.Long,
 
     @Json(name = "has_more")
     val hasMore: kotlin.Boolean,

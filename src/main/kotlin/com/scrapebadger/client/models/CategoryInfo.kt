@@ -46,7 +46,7 @@ data class CategoryInfo (
     val parentId: kotlin.String? = null,
 
     @Json(name = "business_count")
-    val businessCount: kotlin.Int? = null
+    val businessCount: kotlin.Long? = null
 
 ) : kotlin.collections.HashMap<String, kotlin.Any>() {
 

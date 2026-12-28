@@ -32,7 +32,7 @@ class GoogleResolveResponseTest : ShouldSpec() {
             //modelInstance.results shouldBe ("TODO")
         }
 
-        // to test the property `retryAfterSeconds`
+        // to test the property `retryAfterSeconds` - The smallest `retry_after_seconds` among the rows that are not ready. Null when every row is resolved or failed.
         should("test retryAfterSeconds") {
             // uncomment below to test the property
             //modelInstance.retryAfterSeconds shouldBe ("TODO")

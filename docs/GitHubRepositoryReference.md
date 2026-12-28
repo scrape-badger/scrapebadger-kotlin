@@ -7,7 +7,7 @@
 | **name** | **kotlin.String** |  |  |
 | **fullName** | **kotlin.String** |  |  |
 | **link** | **kotlin.String** |  |  |
-| **id** | **kotlin.Int** |  |  [optional] |
+| **id** | **kotlin.Long** |  |  [optional] |
 | **owner** | [**GitHubRepositoryAccount**](GitHubRepositoryAccount.md) |  |  [optional] |
 | **description** | **kotlin.String** |  |  [optional] |
 | **defaultBranch** | **kotlin.String** |  |  [optional] |

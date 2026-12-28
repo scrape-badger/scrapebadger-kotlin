@@ -6,7 +6,7 @@
 | ------------ | ------------- | ------------- | ------------- |
 | **code** | **kotlin.String** |  |  |
 | **name** | **kotlin.String** |  |  |
-| **reviewCount** | **kotlin.Int** |  |  |
+| **reviewCount** | **kotlin.Long** |  |  |
 
 
 

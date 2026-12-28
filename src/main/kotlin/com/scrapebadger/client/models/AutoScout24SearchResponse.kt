@@ -48,19 +48,19 @@ data class AutoScout24SearchResponse (
     val sourceUrl: kotlin.String,
 
     @Json(name = "total_results")
-    val totalResults: kotlin.Int,
+    val totalResults: kotlin.Long,
 
     @Json(name = "total_pages")
-    val totalPages: kotlin.Int,
+    val totalPages: kotlin.Long,
 
     @Json(name = "page")
-    val page: kotlin.Int,
+    val page: kotlin.Long,
 
     @Json(name = "has_next_page")
     val hasNextPage: kotlin.Boolean,
 
     @Json(name = "next_page")
-    val nextPage: kotlin.Int?,
+    val nextPage: kotlin.Long?,
 
     @Json(name = "results")
     val results: kotlin.collections.List<AutoScout24Listing>,
@@ -72,13 +72,13 @@ data class AutoScout24SearchResponse (
     val appliedFilters: kotlin.collections.Map<kotlin.String, kotlin.Any>,
 
     @Json(name = "latency_ms")
-    val latencyMs: kotlin.Int,
+    val latencyMs: kotlin.Long,
 
     @Json(name = "page_size")
-    val pageSize: kotlin.Int? = 20,
+    val pageSize: kotlin.Long? = 20L,
 
     @Json(name = "pagination_cap")
-    val paginationCap: kotlin.Int? = 200
+    val paginationCap: kotlin.Long? = 200L
 
 ) {
 

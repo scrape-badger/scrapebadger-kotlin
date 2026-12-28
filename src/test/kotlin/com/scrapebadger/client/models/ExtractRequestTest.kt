@@ -19,7 +19,6 @@ import io.kotlintest.shouldBe
 import io.kotlintest.specs.ShouldSpec
 
 import com.scrapebadger.client.models.ExtractRequest
-import com.scrapebadger.client.models.ExtractRequestExtractRulesValue
 
 class ExtractRequestTest : ShouldSpec() {
     init {
@@ -32,13 +31,13 @@ class ExtractRequestTest : ShouldSpec() {
             //modelInstance.url shouldBe ("TODO")
         }
 
-        // to test the property `waitFor`
+        // to test the property `waitFor` - CSS selector to wait for before capturing (browser render).
         should("test waitFor") {
             // uncomment below to test the property
             //modelInstance.waitFor shouldBe ("TODO")
         }
 
-        // to test the property `country`
+        // to test the property `country` - Proxy exit country (ISO code).
         should("test country") {
             // uncomment below to test the property
             //modelInstance.country shouldBe ("TODO")
@@ -50,19 +49,19 @@ class ExtractRequestTest : ShouldSpec() {
             //modelInstance.proxyTier shouldBe ("TODO")
         }
 
-        // to test the property `extractRules`
+        // to test the property `extractRules` - Field -> CSS/XPath selector, e.g. {\"title\": \"h1\", \"links\": {\"selector\": \"a::attr(href)\", \"all\": true}}. A selector starting with \"/\" or \"(\" is XPath.
         should("test extractRules") {
             // uncomment below to test the property
             //modelInstance.extractRules shouldBe ("TODO")
         }
 
-        // to test the property `aiExtractRules`
+        // to test the property `aiExtractRules` - Field -> description for the AI, e.g. {\"price\": \"product price\"}.
         should("test aiExtractRules") {
             // uncomment below to test the property
             //modelInstance.aiExtractRules shouldBe ("TODO")
         }
 
-        // to test the property `aiQuery`
+        // to test the property `aiQuery` - Freeform question about the page.
         should("test aiQuery") {
             // uncomment below to test the property
             //modelInstance.aiQuery shouldBe ("TODO")

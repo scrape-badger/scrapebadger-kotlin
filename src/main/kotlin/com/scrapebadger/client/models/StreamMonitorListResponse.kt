@@ -36,13 +36,13 @@ data class StreamMonitorListResponse (
     val monitors: kotlin.collections.List<StreamMonitorResponse>,
 
     @Json(name = "total")
-    val total: kotlin.Int,
+    val total: kotlin.Long,
 
     @Json(name = "page")
-    val page: kotlin.Int,
+    val page: kotlin.Long,
 
     @Json(name = "page_size")
-    val pageSize: kotlin.Int
+    val pageSize: kotlin.Long
 
 ) {
 

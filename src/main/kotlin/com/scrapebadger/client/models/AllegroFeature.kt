@@ -44,16 +44,16 @@ data class AllegroFeature (
     val sentiment: kotlin.String,
 
     @Json(name = "mentions")
-    val mentions: kotlin.Int,
+    val mentions: kotlin.Long,
 
     @Json(name = "positive")
-    val positive: kotlin.Int,
+    val positive: kotlin.Long,
 
     @Json(name = "negative")
-    val negative: kotlin.Int,
+    val negative: kotlin.Long,
 
     @Json(name = "neutral")
-    val neutral: kotlin.Int
+    val neutral: kotlin.Long
 
 ) {
 

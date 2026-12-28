@@ -39,11 +39,11 @@ import com.squareup.moshi.JsonClass
  * @param latestRelease 
  * @param contributors 
  * @param contributorsTruncated 
- * @param dependents 
+ * @param dependents Dependent owner account preview; not a repository or dependency tree.
  * @param dependentsTruncated 
  * @param funding 
  * @param communityFiles 
- * @param metadataAvailable 
+ * @param metadataAvailable Whether supplemental public REST metadata was available.
  */
 
 
@@ -73,6 +73,7 @@ data class GitHubRepositoryResponse (
     @Json(name = "contributors_truncated")
     val contributorsTruncated: kotlin.Boolean? = null,
 
+    /* Dependent owner account preview; not a repository or dependency tree. */
     @Json(name = "dependents")
     val dependents: kotlin.collections.List<GitHubRepositoryAccount>? = null,
 
@@ -85,6 +86,7 @@ data class GitHubRepositoryResponse (
     @Json(name = "community_files")
     val communityFiles: kotlin.collections.List<GitHubCommunityFile>? = null,
 
+    /* Whether supplemental public REST metadata was available. */
     @Json(name = "metadata_available")
     val metadataAvailable: kotlin.Boolean? = null
 

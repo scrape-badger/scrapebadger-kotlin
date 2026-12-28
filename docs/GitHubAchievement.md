@@ -7,7 +7,7 @@
 | **name** | **kotlin.String** |  |  |
 | **image** | **kotlin.String** |  |  [optional] |
 | **link** | **kotlin.String** |  |  [optional] |
-| **count** | **kotlin.Int** |  |  [optional] |
+| **count** | **kotlin.Long** |  |  [optional] |
 
 
 

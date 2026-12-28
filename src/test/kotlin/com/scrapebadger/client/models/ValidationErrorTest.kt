@@ -19,7 +19,6 @@ import io.kotlintest.shouldBe
 import io.kotlintest.specs.ShouldSpec
 
 import com.scrapebadger.client.models.ValidationError
-import com.scrapebadger.client.models.ValidationErrorLocInner
 
 class ValidationErrorTest : ShouldSpec() {
     init {

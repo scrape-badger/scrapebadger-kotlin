@@ -48,7 +48,7 @@ import com.squareup.moshi.JsonClass
 data class VintedUserProfile (
 
     @Json(name = "id")
-    val id: kotlin.Int,
+    val id: kotlin.Long,
 
     @Json(name = "login")
     val login: kotlin.String,
@@ -66,31 +66,31 @@ data class VintedUserProfile (
     val city: kotlin.String? = null,
 
     @Json(name = "feedback_count")
-    val feedbackCount: kotlin.Int? = 0,
+    val feedbackCount: kotlin.Long? = 0L,
 
     @Json(name = "feedback_reputation")
-    val feedbackReputation: java.math.BigDecimal? = java.math.BigDecimal("0.0"),
+    val feedbackReputation: kotlin.Double? = 0.0,
 
     @Json(name = "positive_feedback_count")
-    val positiveFeedbackCount: kotlin.Int? = 0,
+    val positiveFeedbackCount: kotlin.Long? = 0L,
 
     @Json(name = "neutral_feedback_count")
-    val neutralFeedbackCount: kotlin.Int? = 0,
+    val neutralFeedbackCount: kotlin.Long? = 0L,
 
     @Json(name = "negative_feedback_count")
-    val negativeFeedbackCount: kotlin.Int? = 0,
+    val negativeFeedbackCount: kotlin.Long? = 0L,
 
     @Json(name = "item_count")
-    val itemCount: kotlin.Int? = 0,
+    val itemCount: kotlin.Long? = 0L,
 
     @Json(name = "total_items_count")
-    val totalItemsCount: kotlin.Int? = 0,
+    val totalItemsCount: kotlin.Long? = 0L,
 
     @Json(name = "followers_count")
-    val followersCount: kotlin.Int? = 0,
+    val followersCount: kotlin.Long? = 0L,
 
     @Json(name = "following_count")
-    val followingCount: kotlin.Int? = 0,
+    val followingCount: kotlin.Long? = 0L,
 
     @Json(name = "is_online")
     val isOnline: kotlin.Boolean? = false,

@@ -69,7 +69,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun googleGetAuthorCitationsPerYearChart(authorId: kotlin.String, hl: kotlin.String? = "en", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun googleGetAuthorCitationsPerYearChart(authorId: kotlin.String, hl: kotlin.String? = "en", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = googleGetAuthorCitationsPerYearChartWithHttpInfo(authorId = authorId, hl = hl, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -105,7 +105,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun googleGetAuthorCitationsPerYearChartWithHttpInfo(authorId: kotlin.String, hl: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun googleGetAuthorCitationsPerYearChartWithHttpInfo(authorId: kotlin.String, hl: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = googleGetAuthorCitationsPerYearChartRequestConfig(authorId = authorId, hl = hl, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -127,7 +127,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun googleGetAuthorCitationsPerYearChartRequestConfig(authorId: kotlin.String, hl: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun googleGetAuthorCitationsPerYearChartRequestConfig(authorId: kotlin.String, hl: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -185,7 +185,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun googleGetBusinessPosts(dataId: kotlin.String, nextPageToken: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun googleGetBusinessPosts(dataId: kotlin.String, nextPageToken: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = googleGetBusinessPostsWithHttpInfo(dataId = dataId, nextPageToken = nextPageToken, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -221,7 +221,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun googleGetBusinessPostsWithHttpInfo(dataId: kotlin.String, nextPageToken: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun googleGetBusinessPostsWithHttpInfo(dataId: kotlin.String, nextPageToken: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = googleGetBusinessPostsRequestConfig(dataId = dataId, nextPageToken = nextPageToken, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -243,7 +243,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun googleGetBusinessPostsRequestConfig(dataId: kotlin.String, nextPageToken: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun googleGetBusinessPostsRequestConfig(dataId: kotlin.String, nextPageToken: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -301,7 +301,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun googleGetCitationFormatsForAScholarPaper(q: kotlin.String, hl: kotlin.String? = "en", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun googleGetCitationFormatsForAScholarPaper(q: kotlin.String, hl: kotlin.String? = "en", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = googleGetCitationFormatsForAScholarPaperWithHttpInfo(q = q, hl = hl, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -337,7 +337,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun googleGetCitationFormatsForAScholarPaperWithHttpInfo(q: kotlin.String, hl: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun googleGetCitationFormatsForAScholarPaperWithHttpInfo(q: kotlin.String, hl: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = googleGetCitationFormatsForAScholarPaperRequestConfig(q = q, hl = hl, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -359,7 +359,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun googleGetCitationFormatsForAScholarPaperRequestConfig(q: kotlin.String, hl: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun googleGetCitationFormatsForAScholarPaperRequestConfig(q: kotlin.String, hl: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -419,7 +419,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun googleGetPlaceDetails(placeId: kotlin.String? = null, dataId: kotlin.String? = null, hl: kotlin.String? = "en", gl: kotlin.String? = "us", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun googleGetPlaceDetails(placeId: kotlin.String? = null, dataId: kotlin.String? = null, hl: kotlin.String? = "en", gl: kotlin.String? = "us", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = googleGetPlaceDetailsWithHttpInfo(placeId = placeId, dataId = dataId, hl = hl, gl = gl, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -457,7 +457,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun googleGetPlaceDetailsWithHttpInfo(placeId: kotlin.String?, dataId: kotlin.String?, hl: kotlin.String?, gl: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun googleGetPlaceDetailsWithHttpInfo(placeId: kotlin.String?, dataId: kotlin.String?, hl: kotlin.String?, gl: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = googleGetPlaceDetailsRequestConfig(placeId = placeId, dataId = dataId, hl = hl, gl = gl, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -481,7 +481,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun googleGetPlaceDetailsRequestConfig(placeId: kotlin.String?, dataId: kotlin.String?, hl: kotlin.String?, gl: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun googleGetPlaceDetailsRequestConfig(placeId: kotlin.String?, dataId: kotlin.String?, hl: kotlin.String?, gl: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -548,7 +548,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun googleGetPlacePhotos(dataId: kotlin.String, hl: kotlin.String? = "en", nextPageToken: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun googleGetPlacePhotos(dataId: kotlin.String, hl: kotlin.String? = "en", nextPageToken: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = googleGetPlacePhotosWithHttpInfo(dataId = dataId, hl = hl, nextPageToken = nextPageToken, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -585,7 +585,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun googleGetPlacePhotosWithHttpInfo(dataId: kotlin.String, hl: kotlin.String?, nextPageToken: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun googleGetPlacePhotosWithHttpInfo(dataId: kotlin.String, hl: kotlin.String?, nextPageToken: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = googleGetPlacePhotosRequestConfig(dataId = dataId, hl = hl, nextPageToken = nextPageToken, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -608,7 +608,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun googleGetPlacePhotosRequestConfig(dataId: kotlin.String, hl: kotlin.String?, nextPageToken: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun googleGetPlacePhotosRequestConfig(dataId: kotlin.String, hl: kotlin.String?, nextPageToken: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -655,7 +655,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param sortBy qualityScore | newestFirst | ratingHigh | ratingLow (optional, default to "qualityScore")
      * @param hl  (optional, default to "en")
      * @param nextPageToken Cursor from the previous response&#39;s pagination.next; omit for page 1. (optional)
-     * @param results  (optional, default to 10)
+     * @param results  (optional, default to 10L)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -672,7 +672,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun googleGetPlaceReviews(dataId: kotlin.String, sortBy: kotlin.String? = "qualityScore", hl: kotlin.String? = "en", nextPageToken: kotlin.String? = null, results: kotlin.Int? = 10, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun googleGetPlaceReviews(dataId: kotlin.String, sortBy: kotlin.String? = "qualityScore", hl: kotlin.String? = "en", nextPageToken: kotlin.String? = null, results: kotlin.Long? = 10L, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = googleGetPlaceReviewsWithHttpInfo(dataId = dataId, sortBy = sortBy, hl = hl, nextPageToken = nextPageToken, results = results, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -697,7 +697,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param sortBy qualityScore | newestFirst | ratingHigh | ratingLow (optional, default to "qualityScore")
      * @param hl  (optional, default to "en")
      * @param nextPageToken Cursor from the previous response&#39;s pagination.next; omit for page 1. (optional)
-     * @param results  (optional, default to 10)
+     * @param results  (optional, default to 10L)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -711,7 +711,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun googleGetPlaceReviewsWithHttpInfo(dataId: kotlin.String, sortBy: kotlin.String?, hl: kotlin.String?, nextPageToken: kotlin.String?, results: kotlin.Int?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun googleGetPlaceReviewsWithHttpInfo(dataId: kotlin.String, sortBy: kotlin.String?, hl: kotlin.String?, nextPageToken: kotlin.String?, results: kotlin.Long?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = googleGetPlaceReviewsRequestConfig(dataId = dataId, sortBy = sortBy, hl = hl, nextPageToken = nextPageToken, results = results, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -726,7 +726,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param sortBy qualityScore | newestFirst | ratingHigh | ratingLow (optional, default to "qualityScore")
      * @param hl  (optional, default to "en")
      * @param nextPageToken Cursor from the previous response&#39;s pagination.next; omit for page 1. (optional)
-     * @param results  (optional, default to 10)
+     * @param results  (optional, default to 10L)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -736,7 +736,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun googleGetPlaceReviewsRequestConfig(dataId: kotlin.String, sortBy: kotlin.String?, hl: kotlin.String?, nextPageToken: kotlin.String?, results: kotlin.Int?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun googleGetPlaceReviewsRequestConfig(dataId: kotlin.String, sortBy: kotlin.String?, hl: kotlin.String?, nextPageToken: kotlin.String?, results: kotlin.Long?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -787,8 +787,8 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * Get detailed Google Scholar author profile including articles, stats, co-authors.
      * @param authorId Scholar user ID (the &#x60;user&#x60; query parameter)
      * @param hl Language code (optional, default to "en")
-     * @param cstart Articles pagination offset (optional, default to 0)
-     * @param pagesize Articles per page (optional, default to 20)
+     * @param cstart Articles pagination offset (optional, default to 0L)
+     * @param pagesize Articles per page (optional, default to 20L)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -805,7 +805,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun googleGetScholarAuthorProfile(authorId: kotlin.String, hl: kotlin.String? = "en", cstart: kotlin.Int? = 0, pagesize: kotlin.Int? = 20, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun googleGetScholarAuthorProfile(authorId: kotlin.String, hl: kotlin.String? = "en", cstart: kotlin.Long? = 0L, pagesize: kotlin.Long? = 20L, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = googleGetScholarAuthorProfileWithHttpInfo(authorId = authorId, hl = hl, cstart = cstart, pagesize = pagesize, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -828,8 +828,8 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * Get detailed Google Scholar author profile including articles, stats, co-authors.
      * @param authorId Scholar user ID (the &#x60;user&#x60; query parameter)
      * @param hl Language code (optional, default to "en")
-     * @param cstart Articles pagination offset (optional, default to 0)
-     * @param pagesize Articles per page (optional, default to 20)
+     * @param cstart Articles pagination offset (optional, default to 0L)
+     * @param pagesize Articles per page (optional, default to 20L)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -843,7 +843,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun googleGetScholarAuthorProfileWithHttpInfo(authorId: kotlin.String, hl: kotlin.String?, cstart: kotlin.Int?, pagesize: kotlin.Int?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun googleGetScholarAuthorProfileWithHttpInfo(authorId: kotlin.String, hl: kotlin.String?, cstart: kotlin.Long?, pagesize: kotlin.Long?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = googleGetScholarAuthorProfileRequestConfig(authorId = authorId, hl = hl, cstart = cstart, pagesize = pagesize, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -856,8 +856,8 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      *
      * @param authorId Scholar user ID (the &#x60;user&#x60; query parameter)
      * @param hl Language code (optional, default to "en")
-     * @param cstart Articles pagination offset (optional, default to 0)
-     * @param pagesize Articles per page (optional, default to 20)
+     * @param cstart Articles pagination offset (optional, default to 0L)
+     * @param pagesize Articles per page (optional, default to 20L)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -867,7 +867,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun googleGetScholarAuthorProfileRequestConfig(authorId: kotlin.String, hl: kotlin.String?, cstart: kotlin.Int?, pagesize: kotlin.Int?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun googleGetScholarAuthorProfileRequestConfig(authorId: kotlin.String, hl: kotlin.String?, cstart: kotlin.Long?, pagesize: kotlin.Long?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -931,7 +931,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun googleGetStockIndexQuote(q: kotlin.String, hl: kotlin.String? = "en", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun googleGetStockIndexQuote(q: kotlin.String, hl: kotlin.String? = "en", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = googleGetStockIndexQuoteWithHttpInfo(q = q, hl = hl, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -967,7 +967,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun googleGetStockIndexQuoteWithHttpInfo(q: kotlin.String, hl: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun googleGetStockIndexQuoteWithHttpInfo(q: kotlin.String, hl: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = googleGetStockIndexQuoteRequestConfig(q = q, hl = hl, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -989,7 +989,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun googleGetStockIndexQuoteRequestConfig(q: kotlin.String, hl: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun googleGetStockIndexQuoteRequestConfig(q: kotlin.String, hl: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -1053,7 +1053,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun googleGoogleAiModeSearch(q: kotlin.String, gl: kotlin.String? = "us", hl: kotlin.String? = "en", includeHtml: kotlin.Boolean? = true, location: kotlin.String? = null, uule: kotlin.String? = null, lat: java.math.BigDecimal? = null, lon: java.math.BigDecimal? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun googleGoogleAiModeSearch(q: kotlin.String, gl: kotlin.String? = "us", hl: kotlin.String? = "en", includeHtml: kotlin.Boolean? = true, location: kotlin.String? = null, uule: kotlin.String? = null, lat: kotlin.Double? = null, lon: kotlin.Double? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = googleGoogleAiModeSearchWithHttpInfo(q = q, gl = gl, hl = hl, includeHtml = includeHtml, location = location, uule = uule, lat = lat, lon = lon, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -1095,7 +1095,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun googleGoogleAiModeSearchWithHttpInfo(q: kotlin.String, gl: kotlin.String?, hl: kotlin.String?, includeHtml: kotlin.Boolean?, location: kotlin.String?, uule: kotlin.String?, lat: java.math.BigDecimal?, lon: java.math.BigDecimal?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun googleGoogleAiModeSearchWithHttpInfo(q: kotlin.String, gl: kotlin.String?, hl: kotlin.String?, includeHtml: kotlin.Boolean?, location: kotlin.String?, uule: kotlin.String?, lat: kotlin.Double?, lon: kotlin.Double?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = googleGoogleAiModeSearchRequestConfig(q = q, gl = gl, hl = hl, includeHtml = includeHtml, location = location, uule = uule, lat = lat, lon = lon, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -1123,7 +1123,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun googleGoogleAiModeSearchRequestConfig(q: kotlin.String, gl: kotlin.String?, hl: kotlin.String?, includeHtml: kotlin.Boolean?, location: kotlin.String?, uule: kotlin.String?, lat: java.math.BigDecimal?, lon: java.math.BigDecimal?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun googleGoogleAiModeSearchRequestConfig(q: kotlin.String, gl: kotlin.String?, hl: kotlin.String?, includeHtml: kotlin.Boolean?, location: kotlin.String?, uule: kotlin.String?, lat: kotlin.Double?, lon: kotlin.Double?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -1200,7 +1200,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun googleGoogleAiOverviewInlineSerpBlock(q: kotlin.String, gl: kotlin.String? = "us", hl: kotlin.String? = "en", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun googleGoogleAiOverviewInlineSerpBlock(q: kotlin.String, gl: kotlin.String? = "us", hl: kotlin.String? = "en", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = googleGoogleAiOverviewInlineSerpBlockWithHttpInfo(q = q, gl = gl, hl = hl, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -1237,7 +1237,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun googleGoogleAiOverviewInlineSerpBlockWithHttpInfo(q: kotlin.String, gl: kotlin.String?, hl: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun googleGoogleAiOverviewInlineSerpBlockWithHttpInfo(q: kotlin.String, gl: kotlin.String?, hl: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = googleGoogleAiOverviewInlineSerpBlockRequestConfig(q = q, gl = gl, hl = hl, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -1260,7 +1260,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun googleGoogleAiOverviewInlineSerpBlockRequestConfig(q: kotlin.String, gl: kotlin.String?, hl: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun googleGoogleAiOverviewInlineSerpBlockRequestConfig(q: kotlin.String, gl: kotlin.String?, hl: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -1311,10 +1311,10 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param tripLengthDays Round-trip stay length in nights (price-graph mode). Defaults to 7. (optional)
      * @param returnDateFrom Date-grid mode: first return date. With return_date_to, returns the full outbound x return matrix (each range at most 14 days). Round-trip only. (optional)
      * @param returnDateTo Date-grid mode: last return date (optional)
-     * @param adults  (optional, default to 1)
-     * @param children  (optional, default to 0)
-     * @param infantsInSeat  (optional, default to 0)
-     * @param infantsOnLap  (optional, default to 0)
+     * @param adults  (optional, default to 1L)
+     * @param children  (optional, default to 0L)
+     * @param infantsInSeat  (optional, default to 0L)
+     * @param infantsOnLap  (optional, default to 0L)
      * @param travelClass  (optional, default to "economy")
      * @param currency ISO-4217 currency (optional, default to "USD")
      * @param gl  (optional, default to "us")
@@ -1335,7 +1335,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun googleGoogleFlightsCalendarCheapestFarePerDate(departureId: kotlin.String, arrivalId: kotlin.String, outboundDateFrom: kotlin.String, outboundDateTo: kotlin.String, tripType: kotlin.String? = "one_way", tripLengthDays: kotlin.Int? = null, returnDateFrom: kotlin.String? = null, returnDateTo: kotlin.String? = null, adults: kotlin.Int? = 1, children: kotlin.Int? = 0, infantsInSeat: kotlin.Int? = 0, infantsOnLap: kotlin.Int? = 0, travelClass: kotlin.String? = "economy", currency: kotlin.String? = "USD", gl: kotlin.String? = "us", hl: kotlin.String? = "en", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun googleGoogleFlightsCalendarCheapestFarePerDate(departureId: kotlin.String, arrivalId: kotlin.String, outboundDateFrom: kotlin.String, outboundDateTo: kotlin.String, tripType: kotlin.String? = "one_way", tripLengthDays: kotlin.Long? = null, returnDateFrom: kotlin.String? = null, returnDateTo: kotlin.String? = null, adults: kotlin.Long? = 1L, children: kotlin.Long? = 0L, infantsInSeat: kotlin.Long? = 0L, infantsOnLap: kotlin.Long? = 0L, travelClass: kotlin.String? = "economy", currency: kotlin.String? = "USD", gl: kotlin.String? = "us", hl: kotlin.String? = "en", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = googleGoogleFlightsCalendarCheapestFarePerDateWithHttpInfo(departureId = departureId, arrivalId = arrivalId, outboundDateFrom = outboundDateFrom, outboundDateTo = outboundDateTo, tripType = tripType, tripLengthDays = tripLengthDays, returnDateFrom = returnDateFrom, returnDateTo = returnDateTo, adults = adults, children = children, infantsInSeat = infantsInSeat, infantsOnLap = infantsOnLap, travelClass = travelClass, currency = currency, gl = gl, hl = hl, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -1364,10 +1364,10 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param tripLengthDays Round-trip stay length in nights (price-graph mode). Defaults to 7. (optional)
      * @param returnDateFrom Date-grid mode: first return date. With return_date_to, returns the full outbound x return matrix (each range at most 14 days). Round-trip only. (optional)
      * @param returnDateTo Date-grid mode: last return date (optional)
-     * @param adults  (optional, default to 1)
-     * @param children  (optional, default to 0)
-     * @param infantsInSeat  (optional, default to 0)
-     * @param infantsOnLap  (optional, default to 0)
+     * @param adults  (optional, default to 1L)
+     * @param children  (optional, default to 0L)
+     * @param infantsInSeat  (optional, default to 0L)
+     * @param infantsOnLap  (optional, default to 0L)
      * @param travelClass  (optional, default to "economy")
      * @param currency ISO-4217 currency (optional, default to "USD")
      * @param gl  (optional, default to "us")
@@ -1385,7 +1385,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun googleGoogleFlightsCalendarCheapestFarePerDateWithHttpInfo(departureId: kotlin.String, arrivalId: kotlin.String, outboundDateFrom: kotlin.String, outboundDateTo: kotlin.String, tripType: kotlin.String?, tripLengthDays: kotlin.Int?, returnDateFrom: kotlin.String?, returnDateTo: kotlin.String?, adults: kotlin.Int?, children: kotlin.Int?, infantsInSeat: kotlin.Int?, infantsOnLap: kotlin.Int?, travelClass: kotlin.String?, currency: kotlin.String?, gl: kotlin.String?, hl: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun googleGoogleFlightsCalendarCheapestFarePerDateWithHttpInfo(departureId: kotlin.String, arrivalId: kotlin.String, outboundDateFrom: kotlin.String, outboundDateTo: kotlin.String, tripType: kotlin.String?, tripLengthDays: kotlin.Long?, returnDateFrom: kotlin.String?, returnDateTo: kotlin.String?, adults: kotlin.Long?, children: kotlin.Long?, infantsInSeat: kotlin.Long?, infantsOnLap: kotlin.Long?, travelClass: kotlin.String?, currency: kotlin.String?, gl: kotlin.String?, hl: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = googleGoogleFlightsCalendarCheapestFarePerDateRequestConfig(departureId = departureId, arrivalId = arrivalId, outboundDateFrom = outboundDateFrom, outboundDateTo = outboundDateTo, tripType = tripType, tripLengthDays = tripLengthDays, returnDateFrom = returnDateFrom, returnDateTo = returnDateTo, adults = adults, children = children, infantsInSeat = infantsInSeat, infantsOnLap = infantsOnLap, travelClass = travelClass, currency = currency, gl = gl, hl = hl, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -1404,10 +1404,10 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param tripLengthDays Round-trip stay length in nights (price-graph mode). Defaults to 7. (optional)
      * @param returnDateFrom Date-grid mode: first return date. With return_date_to, returns the full outbound x return matrix (each range at most 14 days). Round-trip only. (optional)
      * @param returnDateTo Date-grid mode: last return date (optional)
-     * @param adults  (optional, default to 1)
-     * @param children  (optional, default to 0)
-     * @param infantsInSeat  (optional, default to 0)
-     * @param infantsOnLap  (optional, default to 0)
+     * @param adults  (optional, default to 1L)
+     * @param children  (optional, default to 0L)
+     * @param infantsInSeat  (optional, default to 0L)
+     * @param infantsOnLap  (optional, default to 0L)
      * @param travelClass  (optional, default to "economy")
      * @param currency ISO-4217 currency (optional, default to "USD")
      * @param gl  (optional, default to "us")
@@ -1421,7 +1421,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun googleGoogleFlightsCalendarCheapestFarePerDateRequestConfig(departureId: kotlin.String, arrivalId: kotlin.String, outboundDateFrom: kotlin.String, outboundDateTo: kotlin.String, tripType: kotlin.String?, tripLengthDays: kotlin.Int?, returnDateFrom: kotlin.String?, returnDateTo: kotlin.String?, adults: kotlin.Int?, children: kotlin.Int?, infantsInSeat: kotlin.Int?, infantsOnLap: kotlin.Int?, travelClass: kotlin.String?, currency: kotlin.String?, gl: kotlin.String?, hl: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun googleGoogleFlightsCalendarCheapestFarePerDateRequestConfig(departureId: kotlin.String, arrivalId: kotlin.String, outboundDateFrom: kotlin.String, outboundDateTo: kotlin.String, tripType: kotlin.String?, tripLengthDays: kotlin.Long?, returnDateFrom: kotlin.String?, returnDateTo: kotlin.String?, adults: kotlin.Long?, children: kotlin.Long?, infantsInSeat: kotlin.Long?, infantsOnLap: kotlin.Long?, travelClass: kotlin.String?, currency: kotlin.String?, gl: kotlin.String?, hl: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -1519,10 +1519,10 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param outboundDate Outbound date (YYYY-MM-DD)
      * @param returnDate Return date (round-trip only) (optional)
      * @param tripType round_trip | one_way | multi_city (optional, default to "round_trip")
-     * @param adults  (optional, default to 1)
-     * @param children  (optional, default to 0)
-     * @param infantsInSeat  (optional, default to 0)
-     * @param infantsOnLap  (optional, default to 0)
+     * @param adults  (optional, default to 1L)
+     * @param children  (optional, default to 0L)
+     * @param infantsInSeat  (optional, default to 0L)
+     * @param infantsOnLap  (optional, default to 0L)
      * @param travelClass  (optional, default to "economy")
      * @param currency ISO-4217 currency (optional, default to "USD")
      * @param gl  (optional, default to "us")
@@ -1547,7 +1547,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun googleGoogleFlightsSearch(departureId: kotlin.String, arrivalId: kotlin.String, outboundDate: kotlin.String, returnDate: kotlin.String? = null, tripType: kotlin.String? = "round_trip", adults: kotlin.Int? = 1, children: kotlin.Int? = 0, infantsInSeat: kotlin.Int? = 0, infantsOnLap: kotlin.Int? = 0, travelClass: kotlin.String? = "economy", currency: kotlin.String? = "USD", gl: kotlin.String? = "us", hl: kotlin.String? = "en", stops: kotlin.String? = "any", maxPrice: kotlin.Int? = null, sortBy: SortByGoogleGoogleFlightsSearch? = SortByGoogleGoogleFlightsSearch.top, departureToken: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun googleGoogleFlightsSearch(departureId: kotlin.String, arrivalId: kotlin.String, outboundDate: kotlin.String, returnDate: kotlin.String? = null, tripType: kotlin.String? = "round_trip", adults: kotlin.Long? = 1L, children: kotlin.Long? = 0L, infantsInSeat: kotlin.Long? = 0L, infantsOnLap: kotlin.Long? = 0L, travelClass: kotlin.String? = "economy", currency: kotlin.String? = "USD", gl: kotlin.String? = "us", hl: kotlin.String? = "en", stops: kotlin.String? = "any", maxPrice: kotlin.Long? = null, sortBy: SortByGoogleGoogleFlightsSearch? = SortByGoogleGoogleFlightsSearch.top, departureToken: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = googleGoogleFlightsSearchWithHttpInfo(departureId = departureId, arrivalId = arrivalId, outboundDate = outboundDate, returnDate = returnDate, tripType = tripType, adults = adults, children = children, infantsInSeat = infantsInSeat, infantsOnLap = infantsOnLap, travelClass = travelClass, currency = currency, gl = gl, hl = hl, stops = stops, maxPrice = maxPrice, sortBy = sortBy, departureToken = departureToken, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -1573,10 +1573,10 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param outboundDate Outbound date (YYYY-MM-DD)
      * @param returnDate Return date (round-trip only) (optional)
      * @param tripType round_trip | one_way | multi_city (optional, default to "round_trip")
-     * @param adults  (optional, default to 1)
-     * @param children  (optional, default to 0)
-     * @param infantsInSeat  (optional, default to 0)
-     * @param infantsOnLap  (optional, default to 0)
+     * @param adults  (optional, default to 1L)
+     * @param children  (optional, default to 0L)
+     * @param infantsInSeat  (optional, default to 0L)
+     * @param infantsOnLap  (optional, default to 0L)
      * @param travelClass  (optional, default to "economy")
      * @param currency ISO-4217 currency (optional, default to "USD")
      * @param gl  (optional, default to "us")
@@ -1598,7 +1598,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun googleGoogleFlightsSearchWithHttpInfo(departureId: kotlin.String, arrivalId: kotlin.String, outboundDate: kotlin.String, returnDate: kotlin.String?, tripType: kotlin.String?, adults: kotlin.Int?, children: kotlin.Int?, infantsInSeat: kotlin.Int?, infantsOnLap: kotlin.Int?, travelClass: kotlin.String?, currency: kotlin.String?, gl: kotlin.String?, hl: kotlin.String?, stops: kotlin.String?, maxPrice: kotlin.Int?, sortBy: SortByGoogleGoogleFlightsSearch?, departureToken: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun googleGoogleFlightsSearchWithHttpInfo(departureId: kotlin.String, arrivalId: kotlin.String, outboundDate: kotlin.String, returnDate: kotlin.String?, tripType: kotlin.String?, adults: kotlin.Long?, children: kotlin.Long?, infantsInSeat: kotlin.Long?, infantsOnLap: kotlin.Long?, travelClass: kotlin.String?, currency: kotlin.String?, gl: kotlin.String?, hl: kotlin.String?, stops: kotlin.String?, maxPrice: kotlin.Long?, sortBy: SortByGoogleGoogleFlightsSearch?, departureToken: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = googleGoogleFlightsSearchRequestConfig(departureId = departureId, arrivalId = arrivalId, outboundDate = outboundDate, returnDate = returnDate, tripType = tripType, adults = adults, children = children, infantsInSeat = infantsInSeat, infantsOnLap = infantsOnLap, travelClass = travelClass, currency = currency, gl = gl, hl = hl, stops = stops, maxPrice = maxPrice, sortBy = sortBy, departureToken = departureToken, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -1614,10 +1614,10 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param outboundDate Outbound date (YYYY-MM-DD)
      * @param returnDate Return date (round-trip only) (optional)
      * @param tripType round_trip | one_way | multi_city (optional, default to "round_trip")
-     * @param adults  (optional, default to 1)
-     * @param children  (optional, default to 0)
-     * @param infantsInSeat  (optional, default to 0)
-     * @param infantsOnLap  (optional, default to 0)
+     * @param adults  (optional, default to 1L)
+     * @param children  (optional, default to 0L)
+     * @param infantsInSeat  (optional, default to 0L)
+     * @param infantsOnLap  (optional, default to 0L)
      * @param travelClass  (optional, default to "economy")
      * @param currency ISO-4217 currency (optional, default to "USD")
      * @param gl  (optional, default to "us")
@@ -1635,7 +1635,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun googleGoogleFlightsSearchRequestConfig(departureId: kotlin.String, arrivalId: kotlin.String, outboundDate: kotlin.String, returnDate: kotlin.String?, tripType: kotlin.String?, adults: kotlin.Int?, children: kotlin.Int?, infantsInSeat: kotlin.Int?, infantsOnLap: kotlin.Int?, travelClass: kotlin.String?, currency: kotlin.String?, gl: kotlin.String?, hl: kotlin.String?, stops: kotlin.String?, maxPrice: kotlin.Int?, sortBy: SortByGoogleGoogleFlightsSearch?, departureToken: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun googleGoogleFlightsSearchRequestConfig(departureId: kotlin.String, arrivalId: kotlin.String, outboundDate: kotlin.String, returnDate: kotlin.String?, tripType: kotlin.String?, adults: kotlin.Long?, children: kotlin.Long?, infantsInSeat: kotlin.Long?, infantsOnLap: kotlin.Long?, travelClass: kotlin.String?, currency: kotlin.String?, gl: kotlin.String?, hl: kotlin.String?, stops: kotlin.String?, maxPrice: kotlin.Long?, sortBy: SortByGoogleGoogleFlightsSearch?, departureToken: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -1741,7 +1741,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun googleGoogleLensVisualSearch(url: kotlin.String, query: kotlin.String? = null, country: kotlin.String? = null, language: kotlin.String? = null, gl: kotlin.String? = "us", hl: kotlin.String? = "en", product: kotlin.Boolean? = false, visualMatches: kotlin.Boolean? = true, exactMatches: kotlin.Boolean? = false, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun googleGoogleLensVisualSearch(url: kotlin.String, query: kotlin.String? = null, country: kotlin.String? = null, language: kotlin.String? = null, gl: kotlin.String? = "us", hl: kotlin.String? = "en", product: kotlin.Boolean? = false, visualMatches: kotlin.Boolean? = true, exactMatches: kotlin.Boolean? = false, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = googleGoogleLensVisualSearchWithHttpInfo(url = url, query = query, country = country, language = language, gl = gl, hl = hl, product = product, visualMatches = visualMatches, exactMatches = exactMatches, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -1784,7 +1784,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun googleGoogleLensVisualSearchWithHttpInfo(url: kotlin.String, query: kotlin.String?, country: kotlin.String?, language: kotlin.String?, gl: kotlin.String?, hl: kotlin.String?, product: kotlin.Boolean?, visualMatches: kotlin.Boolean?, exactMatches: kotlin.Boolean?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun googleGoogleLensVisualSearchWithHttpInfo(url: kotlin.String, query: kotlin.String?, country: kotlin.String?, language: kotlin.String?, gl: kotlin.String?, hl: kotlin.String?, product: kotlin.Boolean?, visualMatches: kotlin.Boolean?, exactMatches: kotlin.Boolean?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = googleGoogleLensVisualSearchRequestConfig(url = url, query = query, country = country, language = language, gl = gl, hl = hl, product = product, visualMatches = visualMatches, exactMatches = exactMatches, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -1813,7 +1813,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun googleGoogleLensVisualSearchRequestConfig(url: kotlin.String, query: kotlin.String?, country: kotlin.String?, language: kotlin.String?, gl: kotlin.String?, hl: kotlin.String?, product: kotlin.Boolean?, visualMatches: kotlin.Boolean?, exactMatches: kotlin.Boolean?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun googleGoogleLensVisualSearchRequestConfig(url: kotlin.String, query: kotlin.String?, country: kotlin.String?, language: kotlin.String?, gl: kotlin.String?, hl: kotlin.String?, product: kotlin.Boolean?, visualMatches: kotlin.Boolean?, exactMatches: kotlin.Boolean?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -1933,8 +1933,8 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param q Search query (supports Google operators)
      * @param gl Country code (optional, default to "us")
      * @param hl Language code (optional, default to "en")
-     * @param num  (optional, default to 10)
-     * @param start Page offset (0, 10, 20...) (optional, default to 0)
+     * @param num  (optional, default to 10L)
+     * @param start Page offset (0, 10, 20...) (optional, default to 0L)
      * @param domain Google domain (optional, default to "google.com")
      * @param location City-level geo-targeting (optional)
      * @param uule Encoded location (optional)
@@ -1942,12 +1942,12 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param tbs Time filter (e.g. qdr:d) (optional)
      * @param safe Safe search: off or active (optional, default to "off")
      * @param filter  (optional)
-     * @param nfpr Disable auto-correction (optional, default to 0)
+     * @param nfpr Disable auto-correction (optional, default to 0L)
      * @param requireResolvedLinks Accepted for compatibility with &#x60;GET /v1/google/search&#x60;. It does not apply to Light: a Light result whose link is still a Google redirect carries a &#x60;link_token&#x60; for &#x60;POST /v1/google/resolve&#x60;. (optional, default to false)
      * @param output  (optional, default to json)
      * @param oq Original query sent to Google. Defaults to q; an empty string omits it. (optional)
-     * @param sourceid Google source identifier. Defaults to chrome; an empty string omits it. (optional)
-     * @param ie Google input encoding hint. Defaults to UTF-8; an empty string omits it. (optional)
+     * @param sourceid Google source identifier. Defaults to chrome; an empty string omits it. (optional, default to "chrome")
+     * @param ie Google input encoding hint. Defaults to UTF-8; an empty string omits it. (optional, default to "UTF-8")
      * @param googleDomain Alias for domain; Google requests use google.com with country targeting. (optional)
      * @param lat Latitude; supply together with lon instead of location or uule. (optional)
      * @param lon Longitude; supply together with lat. (optional)
@@ -1992,7 +1992,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun googleGoogleLightWebSearch(q: kotlin.String, gl: kotlin.String? = "us", hl: kotlin.String? = "en", num: kotlin.Int? = 10, start: kotlin.Int? = 0, domain: kotlin.String? = "google.com", location: kotlin.String? = null, uule: kotlin.String? = null, lr: kotlin.String? = null, tbs: kotlin.String? = null, safe: kotlin.String? = "off", filter: kotlin.Int? = null, nfpr: kotlin.Int? = 0, requireResolvedLinks: kotlin.Boolean? = false, output: OutputGoogleGoogleLightWebSearch? = OutputGoogleGoogleLightWebSearch.json, oq: kotlin.String? = null, sourceid: kotlin.String? = null, ie: kotlin.String? = null, googleDomain: kotlin.String? = null, lat: java.math.BigDecimal? = null, lon: java.math.BigDecimal? = null, radius: java.math.BigDecimal? = null, colorScheme: ColorSchemeGoogleGoogleLightWebSearch? = null, tbm: TbmGoogleGoogleLightWebSearch? = null, udm: kotlin.String? = null, noCache: kotlin.Boolean? = false, asDt: kotlin.String? = null, asEpq: kotlin.String? = null, asEq: kotlin.String? = null, asLq: kotlin.String? = null, asNlo: kotlin.String? = null, asNhi: kotlin.String? = null, asOq: kotlin.String? = null, asQ: kotlin.String? = null, asQdr: kotlin.String? = null, asRq: kotlin.String? = null, asSitesearch: kotlin.String? = null, device: kotlin.String? = null, userAgent: kotlin.String? = null, cr: kotlin.String? = null, ludocid: kotlin.String? = null, lsig: kotlin.String? = null, kgmid: kotlin.String? = null, si: kotlin.String? = null, ibp: kotlin.String? = null, uds: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun googleGoogleLightWebSearch(q: kotlin.String, gl: kotlin.String? = "us", hl: kotlin.String? = "en", num: kotlin.Long? = 10L, start: kotlin.Long? = 0L, domain: kotlin.String? = "google.com", location: kotlin.String? = null, uule: kotlin.String? = null, lr: kotlin.String? = null, tbs: kotlin.String? = null, safe: kotlin.String? = "off", filter: kotlin.Long? = null, nfpr: kotlin.Long? = 0L, requireResolvedLinks: kotlin.Boolean? = false, output: OutputGoogleGoogleLightWebSearch? = OutputGoogleGoogleLightWebSearch.json, oq: kotlin.String? = null, sourceid: kotlin.String? = "chrome", ie: kotlin.String? = "UTF-8", googleDomain: kotlin.String? = null, lat: kotlin.Double? = null, lon: kotlin.Double? = null, radius: kotlin.Double? = null, colorScheme: ColorSchemeGoogleGoogleLightWebSearch? = null, tbm: TbmGoogleGoogleLightWebSearch? = null, udm: kotlin.String? = null, noCache: kotlin.Boolean? = false, asDt: kotlin.String? = null, asEpq: kotlin.String? = null, asEq: kotlin.String? = null, asLq: kotlin.String? = null, asNlo: kotlin.String? = null, asNhi: kotlin.String? = null, asOq: kotlin.String? = null, asQ: kotlin.String? = null, asQdr: kotlin.String? = null, asRq: kotlin.String? = null, asSitesearch: kotlin.String? = null, device: kotlin.String? = null, userAgent: kotlin.String? = null, cr: kotlin.String? = null, ludocid: kotlin.String? = null, lsig: kotlin.String? = null, kgmid: kotlin.String? = null, si: kotlin.String? = null, ibp: kotlin.String? = null, uds: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = googleGoogleLightWebSearchWithHttpInfo(q = q, gl = gl, hl = hl, num = num, start = start, domain = domain, location = location, uule = uule, lr = lr, tbs = tbs, safe = safe, filter = filter, nfpr = nfpr, requireResolvedLinks = requireResolvedLinks, output = output, oq = oq, sourceid = sourceid, ie = ie, googleDomain = googleDomain, lat = lat, lon = lon, radius = radius, colorScheme = colorScheme, tbm = tbm, udm = udm, noCache = noCache, asDt = asDt, asEpq = asEpq, asEq = asEq, asLq = asLq, asNlo = asNlo, asNhi = asNhi, asOq = asOq, asQ = asQ, asQdr = asQdr, asRq = asRq, asSitesearch = asSitesearch, device = device, userAgent = userAgent, cr = cr, ludocid = ludocid, lsig = lsig, kgmid = kgmid, si = si, ibp = ibp, uds = uds, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -2016,8 +2016,8 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param q Search query (supports Google operators)
      * @param gl Country code (optional, default to "us")
      * @param hl Language code (optional, default to "en")
-     * @param num  (optional, default to 10)
-     * @param start Page offset (0, 10, 20...) (optional, default to 0)
+     * @param num  (optional, default to 10L)
+     * @param start Page offset (0, 10, 20...) (optional, default to 0L)
      * @param domain Google domain (optional, default to "google.com")
      * @param location City-level geo-targeting (optional)
      * @param uule Encoded location (optional)
@@ -2025,12 +2025,12 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param tbs Time filter (e.g. qdr:d) (optional)
      * @param safe Safe search: off or active (optional, default to "off")
      * @param filter  (optional)
-     * @param nfpr Disable auto-correction (optional, default to 0)
+     * @param nfpr Disable auto-correction (optional, default to 0L)
      * @param requireResolvedLinks Accepted for compatibility with &#x60;GET /v1/google/search&#x60;. It does not apply to Light: a Light result whose link is still a Google redirect carries a &#x60;link_token&#x60; for &#x60;POST /v1/google/resolve&#x60;. (optional, default to false)
      * @param output  (optional, default to json)
      * @param oq Original query sent to Google. Defaults to q; an empty string omits it. (optional)
-     * @param sourceid Google source identifier. Defaults to chrome; an empty string omits it. (optional)
-     * @param ie Google input encoding hint. Defaults to UTF-8; an empty string omits it. (optional)
+     * @param sourceid Google source identifier. Defaults to chrome; an empty string omits it. (optional, default to "chrome")
+     * @param ie Google input encoding hint. Defaults to UTF-8; an empty string omits it. (optional, default to "UTF-8")
      * @param googleDomain Alias for domain; Google requests use google.com with country targeting. (optional)
      * @param lat Latitude; supply together with lon instead of location or uule. (optional)
      * @param lon Longitude; supply together with lat. (optional)
@@ -2072,7 +2072,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun googleGoogleLightWebSearchWithHttpInfo(q: kotlin.String, gl: kotlin.String?, hl: kotlin.String?, num: kotlin.Int?, start: kotlin.Int?, domain: kotlin.String?, location: kotlin.String?, uule: kotlin.String?, lr: kotlin.String?, tbs: kotlin.String?, safe: kotlin.String?, filter: kotlin.Int?, nfpr: kotlin.Int?, requireResolvedLinks: kotlin.Boolean?, output: OutputGoogleGoogleLightWebSearch?, oq: kotlin.String?, sourceid: kotlin.String?, ie: kotlin.String?, googleDomain: kotlin.String?, lat: java.math.BigDecimal?, lon: java.math.BigDecimal?, radius: java.math.BigDecimal?, colorScheme: ColorSchemeGoogleGoogleLightWebSearch?, tbm: TbmGoogleGoogleLightWebSearch?, udm: kotlin.String?, noCache: kotlin.Boolean?, asDt: kotlin.String?, asEpq: kotlin.String?, asEq: kotlin.String?, asLq: kotlin.String?, asNlo: kotlin.String?, asNhi: kotlin.String?, asOq: kotlin.String?, asQ: kotlin.String?, asQdr: kotlin.String?, asRq: kotlin.String?, asSitesearch: kotlin.String?, device: kotlin.String?, userAgent: kotlin.String?, cr: kotlin.String?, ludocid: kotlin.String?, lsig: kotlin.String?, kgmid: kotlin.String?, si: kotlin.String?, ibp: kotlin.String?, uds: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun googleGoogleLightWebSearchWithHttpInfo(q: kotlin.String, gl: kotlin.String?, hl: kotlin.String?, num: kotlin.Long?, start: kotlin.Long?, domain: kotlin.String?, location: kotlin.String?, uule: kotlin.String?, lr: kotlin.String?, tbs: kotlin.String?, safe: kotlin.String?, filter: kotlin.Long?, nfpr: kotlin.Long?, requireResolvedLinks: kotlin.Boolean?, output: OutputGoogleGoogleLightWebSearch?, oq: kotlin.String?, sourceid: kotlin.String?, ie: kotlin.String?, googleDomain: kotlin.String?, lat: kotlin.Double?, lon: kotlin.Double?, radius: kotlin.Double?, colorScheme: ColorSchemeGoogleGoogleLightWebSearch?, tbm: TbmGoogleGoogleLightWebSearch?, udm: kotlin.String?, noCache: kotlin.Boolean?, asDt: kotlin.String?, asEpq: kotlin.String?, asEq: kotlin.String?, asLq: kotlin.String?, asNlo: kotlin.String?, asNhi: kotlin.String?, asOq: kotlin.String?, asQ: kotlin.String?, asQdr: kotlin.String?, asRq: kotlin.String?, asSitesearch: kotlin.String?, device: kotlin.String?, userAgent: kotlin.String?, cr: kotlin.String?, ludocid: kotlin.String?, lsig: kotlin.String?, kgmid: kotlin.String?, si: kotlin.String?, ibp: kotlin.String?, uds: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = googleGoogleLightWebSearchRequestConfig(q = q, gl = gl, hl = hl, num = num, start = start, domain = domain, location = location, uule = uule, lr = lr, tbs = tbs, safe = safe, filter = filter, nfpr = nfpr, requireResolvedLinks = requireResolvedLinks, output = output, oq = oq, sourceid = sourceid, ie = ie, googleDomain = googleDomain, lat = lat, lon = lon, radius = radius, colorScheme = colorScheme, tbm = tbm, udm = udm, noCache = noCache, asDt = asDt, asEpq = asEpq, asEq = asEq, asLq = asLq, asNlo = asNlo, asNhi = asNhi, asOq = asOq, asQ = asQ, asQdr = asQdr, asRq = asRq, asSitesearch = asSitesearch, device = device, userAgent = userAgent, cr = cr, ludocid = ludocid, lsig = lsig, kgmid = kgmid, si = si, ibp = ibp, uds = uds, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -2086,8 +2086,8 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param q Search query (supports Google operators)
      * @param gl Country code (optional, default to "us")
      * @param hl Language code (optional, default to "en")
-     * @param num  (optional, default to 10)
-     * @param start Page offset (0, 10, 20...) (optional, default to 0)
+     * @param num  (optional, default to 10L)
+     * @param start Page offset (0, 10, 20...) (optional, default to 0L)
      * @param domain Google domain (optional, default to "google.com")
      * @param location City-level geo-targeting (optional)
      * @param uule Encoded location (optional)
@@ -2095,12 +2095,12 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param tbs Time filter (e.g. qdr:d) (optional)
      * @param safe Safe search: off or active (optional, default to "off")
      * @param filter  (optional)
-     * @param nfpr Disable auto-correction (optional, default to 0)
+     * @param nfpr Disable auto-correction (optional, default to 0L)
      * @param requireResolvedLinks Accepted for compatibility with &#x60;GET /v1/google/search&#x60;. It does not apply to Light: a Light result whose link is still a Google redirect carries a &#x60;link_token&#x60; for &#x60;POST /v1/google/resolve&#x60;. (optional, default to false)
      * @param output  (optional, default to json)
      * @param oq Original query sent to Google. Defaults to q; an empty string omits it. (optional)
-     * @param sourceid Google source identifier. Defaults to chrome; an empty string omits it. (optional)
-     * @param ie Google input encoding hint. Defaults to UTF-8; an empty string omits it. (optional)
+     * @param sourceid Google source identifier. Defaults to chrome; an empty string omits it. (optional, default to "chrome")
+     * @param ie Google input encoding hint. Defaults to UTF-8; an empty string omits it. (optional, default to "UTF-8")
      * @param googleDomain Alias for domain; Google requests use google.com with country targeting. (optional)
      * @param lat Latitude; supply together with lon instead of location or uule. (optional)
      * @param lon Longitude; supply together with lat. (optional)
@@ -2138,7 +2138,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun googleGoogleLightWebSearchRequestConfig(q: kotlin.String, gl: kotlin.String?, hl: kotlin.String?, num: kotlin.Int?, start: kotlin.Int?, domain: kotlin.String?, location: kotlin.String?, uule: kotlin.String?, lr: kotlin.String?, tbs: kotlin.String?, safe: kotlin.String?, filter: kotlin.Int?, nfpr: kotlin.Int?, requireResolvedLinks: kotlin.Boolean?, output: OutputGoogleGoogleLightWebSearch?, oq: kotlin.String?, sourceid: kotlin.String?, ie: kotlin.String?, googleDomain: kotlin.String?, lat: java.math.BigDecimal?, lon: java.math.BigDecimal?, radius: java.math.BigDecimal?, colorScheme: ColorSchemeGoogleGoogleLightWebSearch?, tbm: TbmGoogleGoogleLightWebSearch?, udm: kotlin.String?, noCache: kotlin.Boolean?, asDt: kotlin.String?, asEpq: kotlin.String?, asEq: kotlin.String?, asLq: kotlin.String?, asNlo: kotlin.String?, asNhi: kotlin.String?, asOq: kotlin.String?, asQ: kotlin.String?, asQdr: kotlin.String?, asRq: kotlin.String?, asSitesearch: kotlin.String?, device: kotlin.String?, userAgent: kotlin.String?, cr: kotlin.String?, ludocid: kotlin.String?, lsig: kotlin.String?, kgmid: kotlin.String?, si: kotlin.String?, ibp: kotlin.String?, uds: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun googleGoogleLightWebSearchRequestConfig(q: kotlin.String, gl: kotlin.String?, hl: kotlin.String?, num: kotlin.Long?, start: kotlin.Long?, domain: kotlin.String?, location: kotlin.String?, uule: kotlin.String?, lr: kotlin.String?, tbs: kotlin.String?, safe: kotlin.String?, filter: kotlin.Long?, nfpr: kotlin.Long?, requireResolvedLinks: kotlin.Boolean?, output: OutputGoogleGoogleLightWebSearch?, oq: kotlin.String?, sourceid: kotlin.String?, ie: kotlin.String?, googleDomain: kotlin.String?, lat: kotlin.Double?, lon: kotlin.Double?, radius: kotlin.Double?, colorScheme: ColorSchemeGoogleGoogleLightWebSearch?, tbm: TbmGoogleGoogleLightWebSearch?, udm: kotlin.String?, noCache: kotlin.Boolean?, asDt: kotlin.String?, asEpq: kotlin.String?, asEq: kotlin.String?, asLq: kotlin.String?, asNlo: kotlin.String?, asNhi: kotlin.String?, asOq: kotlin.String?, asQ: kotlin.String?, asQdr: kotlin.String?, asRq: kotlin.String?, asSitesearch: kotlin.String?, device: kotlin.String?, userAgent: kotlin.String?, cr: kotlin.String?, ludocid: kotlin.String?, lsig: kotlin.String?, kgmid: kotlin.String?, si: kotlin.String?, ibp: kotlin.String?, uds: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -2465,7 +2465,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun googleGoogleSearchSuggestions(q: kotlin.String, hl: kotlin.String? = "en", gl: kotlin.String? = "us", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun googleGoogleSearchSuggestions(q: kotlin.String, hl: kotlin.String? = "en", gl: kotlin.String? = "us", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = googleGoogleSearchSuggestionsWithHttpInfo(q = q, hl = hl, gl = gl, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -2502,7 +2502,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun googleGoogleSearchSuggestionsWithHttpInfo(q: kotlin.String, hl: kotlin.String?, gl: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun googleGoogleSearchSuggestionsWithHttpInfo(q: kotlin.String, hl: kotlin.String?, gl: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = googleGoogleSearchSuggestionsRequestConfig(q = q, hl = hl, gl = gl, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -2525,7 +2525,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun googleGoogleSearchSuggestionsRequestConfig(q: kotlin.String, hl: kotlin.String?, gl: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun googleGoogleSearchSuggestionsRequestConfig(q: kotlin.String, hl: kotlin.String?, gl: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -2572,8 +2572,8 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param gl Country code (optional, default to "us")
      * @param hl Language code (optional, default to "en")
      * @param domain Google domain (optional, default to "google.com")
-     * @param num Results per page (optional, default to 20)
-     * @param start Pagination offset (optional, default to 0)
+     * @param num Results per page (optional, default to 20L)
+     * @param start Pagination offset (optional, default to 0L)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -2590,7 +2590,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun googleGoogleShortsSearch(q: kotlin.String, gl: kotlin.String? = "us", hl: kotlin.String? = "en", domain: kotlin.String? = "google.com", num: kotlin.Int? = 20, start: kotlin.Int? = 0, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun googleGoogleShortsSearch(q: kotlin.String, gl: kotlin.String? = "us", hl: kotlin.String? = "en", domain: kotlin.String? = "google.com", num: kotlin.Long? = 20L, start: kotlin.Long? = 0L, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = googleGoogleShortsSearchWithHttpInfo(q = q, gl = gl, hl = hl, domain = domain, num = num, start = start, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -2615,8 +2615,8 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param gl Country code (optional, default to "us")
      * @param hl Language code (optional, default to "en")
      * @param domain Google domain (optional, default to "google.com")
-     * @param num Results per page (optional, default to 20)
-     * @param start Pagination offset (optional, default to 0)
+     * @param num Results per page (optional, default to 20L)
+     * @param start Pagination offset (optional, default to 0L)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -2630,7 +2630,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun googleGoogleShortsSearchWithHttpInfo(q: kotlin.String, gl: kotlin.String?, hl: kotlin.String?, domain: kotlin.String?, num: kotlin.Int?, start: kotlin.Int?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun googleGoogleShortsSearchWithHttpInfo(q: kotlin.String, gl: kotlin.String?, hl: kotlin.String?, domain: kotlin.String?, num: kotlin.Long?, start: kotlin.Long?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = googleGoogleShortsSearchRequestConfig(q = q, gl = gl, hl = hl, domain = domain, num = num, start = start, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -2645,8 +2645,8 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param gl Country code (optional, default to "us")
      * @param hl Language code (optional, default to "en")
      * @param domain Google domain (optional, default to "google.com")
-     * @param num Results per page (optional, default to 20)
-     * @param start Pagination offset (optional, default to 0)
+     * @param num Results per page (optional, default to 20L)
+     * @param start Pagination offset (optional, default to 0L)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -2656,7 +2656,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun googleGoogleShortsSearchRequestConfig(q: kotlin.String, gl: kotlin.String?, hl: kotlin.String?, domain: kotlin.String?, num: kotlin.Int?, start: kotlin.Int?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun googleGoogleShortsSearchRequestConfig(q: kotlin.String, gl: kotlin.String?, hl: kotlin.String?, domain: kotlin.String?, num: kotlin.Long?, start: kotlin.Long?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -2804,8 +2804,8 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param q Search query (supports Google operators)
      * @param gl Country code (optional, default to "us")
      * @param hl Language code (optional, default to "en")
-     * @param num  (optional, default to 10)
-     * @param start Page offset (0, 10, 20...) (optional, default to 0)
+     * @param num  (optional, default to 10L)
+     * @param start Page offset (0, 10, 20...) (optional, default to 0L)
      * @param domain Google domain (optional, default to "google.com")
      * @param device Device target: desktop, mobile, iphone, android, tablet (optional, default to desktop)
      * @param userAgent Custom User-Agent (overrides device) (optional)
@@ -2817,7 +2817,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param safe  (optional, default to "off")
      * @param uule UULE encoded location (optional)
      * @param filter Show omitted results (optional)
-     * @param nfpr Disable auto-correction (optional, default to 0)
+     * @param nfpr Disable auto-correction (optional, default to 0L)
      * @param cr Country restrict (optional)
      * @param ludocid Google Place CID (optional)
      * @param lsig Knowledge Graph map ID (optional)
@@ -2829,8 +2829,8 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param mode  (optional, default to full)
      * @param expandRelatedQuestions Open all People Also Ask answers (true) or the first N (0-99). (optional)
      * @param oq Original query sent to Google. Defaults to q; an empty string omits it. (optional)
-     * @param sourceid Google source identifier. Defaults to chrome; an empty string omits it. (optional)
-     * @param ie Google input encoding hint. Defaults to UTF-8; an empty string omits it. (optional)
+     * @param sourceid Google source identifier. Defaults to chrome; an empty string omits it. (optional, default to "chrome")
+     * @param ie Google input encoding hint. Defaults to UTF-8; an empty string omits it. (optional, default to "UTF-8")
      * @param googleDomain Alias for domain; Google requests use google.com with country targeting. (optional)
      * @param lat Latitude; supply together with lon instead of location or uule. (optional)
      * @param lon Longitude; supply together with lat. (optional)
@@ -2866,7 +2866,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun googleGoogleWebSearch(q: kotlin.String, gl: kotlin.String? = "us", hl: kotlin.String? = "en", num: kotlin.Int? = 10, start: kotlin.Int? = 0, domain: kotlin.String? = "google.com", device: DeviceGoogleGoogleWebSearch? = DeviceGoogleGoogleWebSearch.desktop, userAgent: kotlin.String? = null, requireResolvedLinks: kotlin.Boolean? = false, output: OutputGoogleGoogleWebSearch? = OutputGoogleGoogleWebSearch.json, location: kotlin.String? = null, lr: kotlin.String? = null, tbs: kotlin.String? = null, safe: kotlin.String? = "off", uule: kotlin.String? = null, filter: kotlin.Int? = null, nfpr: kotlin.Int? = 0, cr: kotlin.String? = null, ludocid: kotlin.String? = null, lsig: kotlin.String? = null, kgmid: kotlin.String? = null, si: kotlin.String? = null, ibp: kotlin.String? = null, uds: kotlin.String? = null, aiOverview: kotlin.Boolean? = false, mode: ModeGoogleGoogleWebSearch? = ModeGoogleGoogleWebSearch.full, expandRelatedQuestions: kotlin.String? = null, oq: kotlin.String? = null, sourceid: kotlin.String? = null, ie: kotlin.String? = null, googleDomain: kotlin.String? = null, lat: java.math.BigDecimal? = null, lon: java.math.BigDecimal? = null, radius: java.math.BigDecimal? = null, colorScheme: ColorSchemeGoogleGoogleWebSearch? = null, tbm: TbmGoogleGoogleWebSearch? = null, udm: kotlin.String? = null, noCache: kotlin.Boolean? = false, asDt: kotlin.String? = null, asEpq: kotlin.String? = null, asEq: kotlin.String? = null, asLq: kotlin.String? = null, asNlo: kotlin.String? = null, asNhi: kotlin.String? = null, asOq: kotlin.String? = null, asQ: kotlin.String? = null, asQdr: kotlin.String? = null, asRq: kotlin.String? = null, asSitesearch: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun googleGoogleWebSearch(q: kotlin.String, gl: kotlin.String? = "us", hl: kotlin.String? = "en", num: kotlin.Long? = 10L, start: kotlin.Long? = 0L, domain: kotlin.String? = "google.com", device: DeviceGoogleGoogleWebSearch? = DeviceGoogleGoogleWebSearch.desktop, userAgent: kotlin.String? = null, requireResolvedLinks: kotlin.Boolean? = false, output: OutputGoogleGoogleWebSearch? = OutputGoogleGoogleWebSearch.json, location: kotlin.String? = null, lr: kotlin.String? = null, tbs: kotlin.String? = null, safe: kotlin.String? = "off", uule: kotlin.String? = null, filter: kotlin.Long? = null, nfpr: kotlin.Long? = 0L, cr: kotlin.String? = null, ludocid: kotlin.String? = null, lsig: kotlin.String? = null, kgmid: kotlin.String? = null, si: kotlin.String? = null, ibp: kotlin.String? = null, uds: kotlin.String? = null, aiOverview: kotlin.Boolean? = false, mode: ModeGoogleGoogleWebSearch? = ModeGoogleGoogleWebSearch.full, expandRelatedQuestions: kotlin.String? = null, oq: kotlin.String? = null, sourceid: kotlin.String? = "chrome", ie: kotlin.String? = "UTF-8", googleDomain: kotlin.String? = null, lat: kotlin.Double? = null, lon: kotlin.Double? = null, radius: kotlin.Double? = null, colorScheme: ColorSchemeGoogleGoogleWebSearch? = null, tbm: TbmGoogleGoogleWebSearch? = null, udm: kotlin.String? = null, noCache: kotlin.Boolean? = false, asDt: kotlin.String? = null, asEpq: kotlin.String? = null, asEq: kotlin.String? = null, asLq: kotlin.String? = null, asNlo: kotlin.String? = null, asNhi: kotlin.String? = null, asOq: kotlin.String? = null, asQ: kotlin.String? = null, asQdr: kotlin.String? = null, asRq: kotlin.String? = null, asSitesearch: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = googleGoogleWebSearchWithHttpInfo(q = q, gl = gl, hl = hl, num = num, start = start, domain = domain, device = device, userAgent = userAgent, requireResolvedLinks = requireResolvedLinks, output = output, location = location, lr = lr, tbs = tbs, safe = safe, uule = uule, filter = filter, nfpr = nfpr, cr = cr, ludocid = ludocid, lsig = lsig, kgmid = kgmid, si = si, ibp = ibp, uds = uds, aiOverview = aiOverview, mode = mode, expandRelatedQuestions = expandRelatedQuestions, oq = oq, sourceid = sourceid, ie = ie, googleDomain = googleDomain, lat = lat, lon = lon, radius = radius, colorScheme = colorScheme, tbm = tbm, udm = udm, noCache = noCache, asDt = asDt, asEpq = asEpq, asEq = asEq, asLq = asLq, asNlo = asNlo, asNhi = asNhi, asOq = asOq, asQ = asQ, asQdr = asQdr, asRq = asRq, asSitesearch = asSitesearch, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -2890,8 +2890,8 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param q Search query (supports Google operators)
      * @param gl Country code (optional, default to "us")
      * @param hl Language code (optional, default to "en")
-     * @param num  (optional, default to 10)
-     * @param start Page offset (0, 10, 20...) (optional, default to 0)
+     * @param num  (optional, default to 10L)
+     * @param start Page offset (0, 10, 20...) (optional, default to 0L)
      * @param domain Google domain (optional, default to "google.com")
      * @param device Device target: desktop, mobile, iphone, android, tablet (optional, default to desktop)
      * @param userAgent Custom User-Agent (overrides device) (optional)
@@ -2903,7 +2903,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param safe  (optional, default to "off")
      * @param uule UULE encoded location (optional)
      * @param filter Show omitted results (optional)
-     * @param nfpr Disable auto-correction (optional, default to 0)
+     * @param nfpr Disable auto-correction (optional, default to 0L)
      * @param cr Country restrict (optional)
      * @param ludocid Google Place CID (optional)
      * @param lsig Knowledge Graph map ID (optional)
@@ -2915,8 +2915,8 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param mode  (optional, default to full)
      * @param expandRelatedQuestions Open all People Also Ask answers (true) or the first N (0-99). (optional)
      * @param oq Original query sent to Google. Defaults to q; an empty string omits it. (optional)
-     * @param sourceid Google source identifier. Defaults to chrome; an empty string omits it. (optional)
-     * @param ie Google input encoding hint. Defaults to UTF-8; an empty string omits it. (optional)
+     * @param sourceid Google source identifier. Defaults to chrome; an empty string omits it. (optional, default to "chrome")
+     * @param ie Google input encoding hint. Defaults to UTF-8; an empty string omits it. (optional, default to "UTF-8")
      * @param googleDomain Alias for domain; Google requests use google.com with country targeting. (optional)
      * @param lat Latitude; supply together with lon instead of location or uule. (optional)
      * @param lon Longitude; supply together with lat. (optional)
@@ -2949,7 +2949,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun googleGoogleWebSearchWithHttpInfo(q: kotlin.String, gl: kotlin.String?, hl: kotlin.String?, num: kotlin.Int?, start: kotlin.Int?, domain: kotlin.String?, device: DeviceGoogleGoogleWebSearch?, userAgent: kotlin.String?, requireResolvedLinks: kotlin.Boolean?, output: OutputGoogleGoogleWebSearch?, location: kotlin.String?, lr: kotlin.String?, tbs: kotlin.String?, safe: kotlin.String?, uule: kotlin.String?, filter: kotlin.Int?, nfpr: kotlin.Int?, cr: kotlin.String?, ludocid: kotlin.String?, lsig: kotlin.String?, kgmid: kotlin.String?, si: kotlin.String?, ibp: kotlin.String?, uds: kotlin.String?, aiOverview: kotlin.Boolean?, mode: ModeGoogleGoogleWebSearch?, expandRelatedQuestions: kotlin.String?, oq: kotlin.String?, sourceid: kotlin.String?, ie: kotlin.String?, googleDomain: kotlin.String?, lat: java.math.BigDecimal?, lon: java.math.BigDecimal?, radius: java.math.BigDecimal?, colorScheme: ColorSchemeGoogleGoogleWebSearch?, tbm: TbmGoogleGoogleWebSearch?, udm: kotlin.String?, noCache: kotlin.Boolean?, asDt: kotlin.String?, asEpq: kotlin.String?, asEq: kotlin.String?, asLq: kotlin.String?, asNlo: kotlin.String?, asNhi: kotlin.String?, asOq: kotlin.String?, asQ: kotlin.String?, asQdr: kotlin.String?, asRq: kotlin.String?, asSitesearch: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun googleGoogleWebSearchWithHttpInfo(q: kotlin.String, gl: kotlin.String?, hl: kotlin.String?, num: kotlin.Long?, start: kotlin.Long?, domain: kotlin.String?, device: DeviceGoogleGoogleWebSearch?, userAgent: kotlin.String?, requireResolvedLinks: kotlin.Boolean?, output: OutputGoogleGoogleWebSearch?, location: kotlin.String?, lr: kotlin.String?, tbs: kotlin.String?, safe: kotlin.String?, uule: kotlin.String?, filter: kotlin.Long?, nfpr: kotlin.Long?, cr: kotlin.String?, ludocid: kotlin.String?, lsig: kotlin.String?, kgmid: kotlin.String?, si: kotlin.String?, ibp: kotlin.String?, uds: kotlin.String?, aiOverview: kotlin.Boolean?, mode: ModeGoogleGoogleWebSearch?, expandRelatedQuestions: kotlin.String?, oq: kotlin.String?, sourceid: kotlin.String?, ie: kotlin.String?, googleDomain: kotlin.String?, lat: kotlin.Double?, lon: kotlin.Double?, radius: kotlin.Double?, colorScheme: ColorSchemeGoogleGoogleWebSearch?, tbm: TbmGoogleGoogleWebSearch?, udm: kotlin.String?, noCache: kotlin.Boolean?, asDt: kotlin.String?, asEpq: kotlin.String?, asEq: kotlin.String?, asLq: kotlin.String?, asNlo: kotlin.String?, asNhi: kotlin.String?, asOq: kotlin.String?, asQ: kotlin.String?, asQdr: kotlin.String?, asRq: kotlin.String?, asSitesearch: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = googleGoogleWebSearchRequestConfig(q = q, gl = gl, hl = hl, num = num, start = start, domain = domain, device = device, userAgent = userAgent, requireResolvedLinks = requireResolvedLinks, output = output, location = location, lr = lr, tbs = tbs, safe = safe, uule = uule, filter = filter, nfpr = nfpr, cr = cr, ludocid = ludocid, lsig = lsig, kgmid = kgmid, si = si, ibp = ibp, uds = uds, aiOverview = aiOverview, mode = mode, expandRelatedQuestions = expandRelatedQuestions, oq = oq, sourceid = sourceid, ie = ie, googleDomain = googleDomain, lat = lat, lon = lon, radius = radius, colorScheme = colorScheme, tbm = tbm, udm = udm, noCache = noCache, asDt = asDt, asEpq = asEpq, asEq = asEq, asLq = asLq, asNlo = asNlo, asNhi = asNhi, asOq = asOq, asQ = asQ, asQdr = asQdr, asRq = asRq, asSitesearch = asSitesearch, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -2963,8 +2963,8 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param q Search query (supports Google operators)
      * @param gl Country code (optional, default to "us")
      * @param hl Language code (optional, default to "en")
-     * @param num  (optional, default to 10)
-     * @param start Page offset (0, 10, 20...) (optional, default to 0)
+     * @param num  (optional, default to 10L)
+     * @param start Page offset (0, 10, 20...) (optional, default to 0L)
      * @param domain Google domain (optional, default to "google.com")
      * @param device Device target: desktop, mobile, iphone, android, tablet (optional, default to desktop)
      * @param userAgent Custom User-Agent (overrides device) (optional)
@@ -2976,7 +2976,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param safe  (optional, default to "off")
      * @param uule UULE encoded location (optional)
      * @param filter Show omitted results (optional)
-     * @param nfpr Disable auto-correction (optional, default to 0)
+     * @param nfpr Disable auto-correction (optional, default to 0L)
      * @param cr Country restrict (optional)
      * @param ludocid Google Place CID (optional)
      * @param lsig Knowledge Graph map ID (optional)
@@ -2988,8 +2988,8 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param mode  (optional, default to full)
      * @param expandRelatedQuestions Open all People Also Ask answers (true) or the first N (0-99). (optional)
      * @param oq Original query sent to Google. Defaults to q; an empty string omits it. (optional)
-     * @param sourceid Google source identifier. Defaults to chrome; an empty string omits it. (optional)
-     * @param ie Google input encoding hint. Defaults to UTF-8; an empty string omits it. (optional)
+     * @param sourceid Google source identifier. Defaults to chrome; an empty string omits it. (optional, default to "chrome")
+     * @param ie Google input encoding hint. Defaults to UTF-8; an empty string omits it. (optional, default to "UTF-8")
      * @param googleDomain Alias for domain; Google requests use google.com with country targeting. (optional)
      * @param lat Latitude; supply together with lon instead of location or uule. (optional)
      * @param lon Longitude; supply together with lat. (optional)
@@ -3018,7 +3018,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun googleGoogleWebSearchRequestConfig(q: kotlin.String, gl: kotlin.String?, hl: kotlin.String?, num: kotlin.Int?, start: kotlin.Int?, domain: kotlin.String?, device: DeviceGoogleGoogleWebSearch?, userAgent: kotlin.String?, requireResolvedLinks: kotlin.Boolean?, output: OutputGoogleGoogleWebSearch?, location: kotlin.String?, lr: kotlin.String?, tbs: kotlin.String?, safe: kotlin.String?, uule: kotlin.String?, filter: kotlin.Int?, nfpr: kotlin.Int?, cr: kotlin.String?, ludocid: kotlin.String?, lsig: kotlin.String?, kgmid: kotlin.String?, si: kotlin.String?, ibp: kotlin.String?, uds: kotlin.String?, aiOverview: kotlin.Boolean?, mode: ModeGoogleGoogleWebSearch?, expandRelatedQuestions: kotlin.String?, oq: kotlin.String?, sourceid: kotlin.String?, ie: kotlin.String?, googleDomain: kotlin.String?, lat: java.math.BigDecimal?, lon: java.math.BigDecimal?, radius: java.math.BigDecimal?, colorScheme: ColorSchemeGoogleGoogleWebSearch?, tbm: TbmGoogleGoogleWebSearch?, udm: kotlin.String?, noCache: kotlin.Boolean?, asDt: kotlin.String?, asEpq: kotlin.String?, asEq: kotlin.String?, asLq: kotlin.String?, asNlo: kotlin.String?, asNhi: kotlin.String?, asOq: kotlin.String?, asQ: kotlin.String?, asQdr: kotlin.String?, asRq: kotlin.String?, asSitesearch: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun googleGoogleWebSearchRequestConfig(q: kotlin.String, gl: kotlin.String?, hl: kotlin.String?, num: kotlin.Long?, start: kotlin.Long?, domain: kotlin.String?, device: DeviceGoogleGoogleWebSearch?, userAgent: kotlin.String?, requireResolvedLinks: kotlin.Boolean?, output: OutputGoogleGoogleWebSearch?, location: kotlin.String?, lr: kotlin.String?, tbs: kotlin.String?, safe: kotlin.String?, uule: kotlin.String?, filter: kotlin.Long?, nfpr: kotlin.Long?, cr: kotlin.String?, ludocid: kotlin.String?, lsig: kotlin.String?, kgmid: kotlin.String?, si: kotlin.String?, ibp: kotlin.String?, uds: kotlin.String?, aiOverview: kotlin.Boolean?, mode: ModeGoogleGoogleWebSearch?, expandRelatedQuestions: kotlin.String?, oq: kotlin.String?, sourceid: kotlin.String?, ie: kotlin.String?, googleDomain: kotlin.String?, lat: kotlin.Double?, lon: kotlin.Double?, radius: kotlin.Double?, colorScheme: ColorSchemeGoogleGoogleWebSearch?, tbm: TbmGoogleGoogleWebSearch?, udm: kotlin.String?, noCache: kotlin.Boolean?, asDt: kotlin.String?, asEpq: kotlin.String?, asEq: kotlin.String?, asLq: kotlin.String?, asNlo: kotlin.String?, asNhi: kotlin.String?, asOq: kotlin.String?, asQ: kotlin.String?, asQdr: kotlin.String?, asRq: kotlin.String?, asSitesearch: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -3202,7 +3202,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param propertyToken Property token
      * @param checkIn YYYY-MM-DD
      * @param checkOut YYYY-MM-DD
-     * @param adults  (optional, default to 2)
+     * @param adults  (optional, default to 2L)
      * @param currency ISO 4217 code the rates are given in, any currency Google Hotels offers (USD, EUR, GBP, JPY, ...); another code is a 422 (optional, default to "USD")
      * @param gl  (optional, default to "us")
      * @param hl Language code (optional, default to "en")
@@ -3222,7 +3222,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun googleHotelDetails(propertyToken: kotlin.String, checkIn: kotlin.String, checkOut: kotlin.String, adults: kotlin.Int? = 2, currency: kotlin.String? = "USD", gl: kotlin.String? = "us", hl: kotlin.String? = "en", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun googleHotelDetails(propertyToken: kotlin.String, checkIn: kotlin.String, checkOut: kotlin.String, adults: kotlin.Long? = 2L, currency: kotlin.String? = "USD", gl: kotlin.String? = "us", hl: kotlin.String? = "en", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = googleHotelDetailsWithHttpInfo(propertyToken = propertyToken, checkIn = checkIn, checkOut = checkOut, adults = adults, currency = currency, gl = gl, hl = hl, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -3246,7 +3246,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param propertyToken Property token
      * @param checkIn YYYY-MM-DD
      * @param checkOut YYYY-MM-DD
-     * @param adults  (optional, default to 2)
+     * @param adults  (optional, default to 2L)
      * @param currency ISO 4217 code the rates are given in, any currency Google Hotels offers (USD, EUR, GBP, JPY, ...); another code is a 422 (optional, default to "USD")
      * @param gl  (optional, default to "us")
      * @param hl Language code (optional, default to "en")
@@ -3263,7 +3263,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun googleHotelDetailsWithHttpInfo(propertyToken: kotlin.String, checkIn: kotlin.String, checkOut: kotlin.String, adults: kotlin.Int?, currency: kotlin.String?, gl: kotlin.String?, hl: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun googleHotelDetailsWithHttpInfo(propertyToken: kotlin.String, checkIn: kotlin.String, checkOut: kotlin.String, adults: kotlin.Long?, currency: kotlin.String?, gl: kotlin.String?, hl: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = googleHotelDetailsRequestConfig(propertyToken = propertyToken, checkIn = checkIn, checkOut = checkOut, adults = adults, currency = currency, gl = gl, hl = hl, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -3277,7 +3277,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param propertyToken Property token
      * @param checkIn YYYY-MM-DD
      * @param checkOut YYYY-MM-DD
-     * @param adults  (optional, default to 2)
+     * @param adults  (optional, default to 2L)
      * @param currency ISO 4217 code the rates are given in, any currency Google Hotels offers (USD, EUR, GBP, JPY, ...); another code is a 422 (optional, default to "USD")
      * @param gl  (optional, default to "us")
      * @param hl Language code (optional, default to "en")
@@ -3290,7 +3290,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun googleHotelDetailsRequestConfig(propertyToken: kotlin.String, checkIn: kotlin.String, checkOut: kotlin.String, adults: kotlin.Int?, currency: kotlin.String?, gl: kotlin.String?, hl: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun googleHotelDetailsRequestConfig(propertyToken: kotlin.String, checkIn: kotlin.String, checkOut: kotlin.String, adults: kotlin.Long?, currency: kotlin.String?, gl: kotlin.String?, hl: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -3368,7 +3368,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun googleImmersiveProductDetail(pageToken: kotlin.String? = null, productId: kotlin.String? = null, q: kotlin.String? = null, gl: kotlin.String? = "us", hl: kotlin.String? = "en", catalogId: kotlin.String? = null, imageDocid: kotlin.String? = null, headlineOfferDocid: kotlin.String? = null, mid: kotlin.String? = null, includeOffers: kotlin.Boolean? = false, includeVariants: kotlin.Boolean? = false, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun googleImmersiveProductDetail(pageToken: kotlin.String? = null, productId: kotlin.String? = null, q: kotlin.String? = null, gl: kotlin.String? = "us", hl: kotlin.String? = "en", catalogId: kotlin.String? = null, imageDocid: kotlin.String? = null, headlineOfferDocid: kotlin.String? = null, mid: kotlin.String? = null, includeOffers: kotlin.Boolean? = false, includeVariants: kotlin.Boolean? = false, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = googleImmersiveProductDetailWithHttpInfo(pageToken = pageToken, productId = productId, q = q, gl = gl, hl = hl, catalogId = catalogId, imageDocid = imageDocid, headlineOfferDocid = headlineOfferDocid, mid = mid, includeOffers = includeOffers, includeVariants = includeVariants, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -3413,7 +3413,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun googleImmersiveProductDetailWithHttpInfo(pageToken: kotlin.String?, productId: kotlin.String?, q: kotlin.String?, gl: kotlin.String?, hl: kotlin.String?, catalogId: kotlin.String?, imageDocid: kotlin.String?, headlineOfferDocid: kotlin.String?, mid: kotlin.String?, includeOffers: kotlin.Boolean?, includeVariants: kotlin.Boolean?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun googleImmersiveProductDetailWithHttpInfo(pageToken: kotlin.String?, productId: kotlin.String?, q: kotlin.String?, gl: kotlin.String?, hl: kotlin.String?, catalogId: kotlin.String?, imageDocid: kotlin.String?, headlineOfferDocid: kotlin.String?, mid: kotlin.String?, includeOffers: kotlin.Boolean?, includeVariants: kotlin.Boolean?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = googleImmersiveProductDetailRequestConfig(pageToken = pageToken, productId = productId, q = q, gl = gl, hl = hl, catalogId = catalogId, imageDocid = imageDocid, headlineOfferDocid = headlineOfferDocid, mid = mid, includeOffers = includeOffers, includeVariants = includeVariants, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -3444,7 +3444,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun googleImmersiveProductDetailRequestConfig(pageToken: kotlin.String?, productId: kotlin.String?, q: kotlin.String?, gl: kotlin.String?, hl: kotlin.String?, catalogId: kotlin.String?, imageDocid: kotlin.String?, headlineOfferDocid: kotlin.String?, mid: kotlin.String?, includeOffers: kotlin.Boolean?, includeVariants: kotlin.Boolean?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun googleImmersiveProductDetailRequestConfig(pageToken: kotlin.String?, productId: kotlin.String?, q: kotlin.String?, gl: kotlin.String?, hl: kotlin.String?, catalogId: kotlin.String?, imageDocid: kotlin.String?, headlineOfferDocid: kotlin.String?, mid: kotlin.String?, includeOffers: kotlin.Boolean?, includeVariants: kotlin.Boolean?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -3531,7 +3531,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun googleInterestByRegion(q: kotlin.String, geo: kotlin.String? = "", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun googleInterestByRegion(q: kotlin.String, geo: kotlin.String? = "", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = googleInterestByRegionWithHttpInfo(q = q, geo = geo, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -3567,7 +3567,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun googleInterestByRegionWithHttpInfo(q: kotlin.String, geo: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun googleInterestByRegionWithHttpInfo(q: kotlin.String, geo: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = googleInterestByRegionRequestConfig(q = q, geo = geo, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -3589,7 +3589,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun googleInterestByRegionRequestConfig(q: kotlin.String, geo: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun googleInterestByRegionRequestConfig(q: kotlin.String, geo: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -3648,7 +3648,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun googleInterestOverTime(q: kotlin.String, geo: kotlin.String? = "", date: kotlin.String? = "today 12-m", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun googleInterestOverTime(q: kotlin.String, geo: kotlin.String? = "", date: kotlin.String? = "today 12-m", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = googleInterestOverTimeWithHttpInfo(q = q, geo = geo, date = date, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -3685,7 +3685,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun googleInterestOverTimeWithHttpInfo(q: kotlin.String, geo: kotlin.String?, date: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun googleInterestOverTimeWithHttpInfo(q: kotlin.String, geo: kotlin.String?, date: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = googleInterestOverTimeRequestConfig(q = q, geo = geo, date = date, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -3708,7 +3708,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun googleInterestOverTimeRequestConfig(q: kotlin.String, geo: kotlin.String?, date: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun googleInterestOverTimeRequestConfig(q: kotlin.String, geo: kotlin.String?, date: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -3772,7 +3772,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun googleMultiSellerOffersByBarcode(barcode: kotlin.String? = null, catalogId: kotlin.String? = null, gl: kotlin.String? = null, hl: kotlin.String? = "en", domain: kotlin.String? = "google.com", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun googleMultiSellerOffersByBarcode(barcode: kotlin.String? = null, catalogId: kotlin.String? = null, gl: kotlin.String? = null, hl: kotlin.String? = "en", domain: kotlin.String? = "google.com", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = googleMultiSellerOffersByBarcodeWithHttpInfo(barcode = barcode, catalogId = catalogId, gl = gl, hl = hl, domain = domain, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -3811,7 +3811,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun googleMultiSellerOffersByBarcodeWithHttpInfo(barcode: kotlin.String?, catalogId: kotlin.String?, gl: kotlin.String?, hl: kotlin.String?, domain: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun googleMultiSellerOffersByBarcodeWithHttpInfo(barcode: kotlin.String?, catalogId: kotlin.String?, gl: kotlin.String?, hl: kotlin.String?, domain: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = googleMultiSellerOffersByBarcodeRequestConfig(barcode = barcode, catalogId = catalogId, gl = gl, hl = hl, domain = domain, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -3836,7 +3836,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun googleMultiSellerOffersByBarcodeRequestConfig(barcode: kotlin.String?, catalogId: kotlin.String?, gl: kotlin.String?, hl: kotlin.String?, domain: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun googleMultiSellerOffersByBarcodeRequestConfig(barcode: kotlin.String?, catalogId: kotlin.String?, gl: kotlin.String?, hl: kotlin.String?, domain: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -3890,7 +3890,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param topic Topic name
      * @param hl  (optional, default to "en")
      * @param gl  (optional, default to "US")
-     * @param maxResults  (optional, default to 10)
+     * @param maxResults  (optional, default to 10L)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -3907,7 +3907,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun googleNewsByTopic(topic: kotlin.String, hl: kotlin.String? = "en", gl: kotlin.String? = "US", maxResults: kotlin.Int? = 10, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun googleNewsByTopic(topic: kotlin.String, hl: kotlin.String? = "en", gl: kotlin.String? = "US", maxResults: kotlin.Long? = 10L, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = googleNewsByTopicWithHttpInfo(topic = topic, hl = hl, gl = gl, maxResults = maxResults, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -3931,7 +3931,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param topic Topic name
      * @param hl  (optional, default to "en")
      * @param gl  (optional, default to "US")
-     * @param maxResults  (optional, default to 10)
+     * @param maxResults  (optional, default to 10L)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -3945,7 +3945,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun googleNewsByTopicWithHttpInfo(topic: kotlin.String, hl: kotlin.String?, gl: kotlin.String?, maxResults: kotlin.Int?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun googleNewsByTopicWithHttpInfo(topic: kotlin.String, hl: kotlin.String?, gl: kotlin.String?, maxResults: kotlin.Long?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = googleNewsByTopicRequestConfig(topic = topic, hl = hl, gl = gl, maxResults = maxResults, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -3959,7 +3959,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param topic Topic name
      * @param hl  (optional, default to "en")
      * @param gl  (optional, default to "US")
-     * @param maxResults  (optional, default to 10)
+     * @param maxResults  (optional, default to 10L)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -3969,7 +3969,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun googleNewsByTopicRequestConfig(topic: kotlin.String, hl: kotlin.String?, gl: kotlin.String?, maxResults: kotlin.Int?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun googleNewsByTopicRequestConfig(topic: kotlin.String, hl: kotlin.String?, gl: kotlin.String?, maxResults: kotlin.Long?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -4032,7 +4032,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun googlePatentDetails(patentId: kotlin.String, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun googlePatentDetails(patentId: kotlin.String, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = googlePatentDetailsWithHttpInfo(patentId = patentId, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -4067,7 +4067,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun googlePatentDetailsWithHttpInfo(patentId: kotlin.String, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun googlePatentDetailsWithHttpInfo(patentId: kotlin.String, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = googlePatentDetailsRequestConfig(patentId = patentId, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -4088,7 +4088,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun googlePatentDetailsRequestConfig(patentId: kotlin.String, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun googlePatentDetailsRequestConfig(patentId: kotlin.String, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -4143,7 +4143,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun googleRelatedTopicsQueries(q: kotlin.String, geo: kotlin.String? = "", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun googleRelatedTopicsQueries(q: kotlin.String, geo: kotlin.String? = "", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = googleRelatedTopicsQueriesWithHttpInfo(q = q, geo = geo, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -4179,7 +4179,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun googleRelatedTopicsQueriesWithHttpInfo(q: kotlin.String, geo: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun googleRelatedTopicsQueriesWithHttpInfo(q: kotlin.String, geo: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = googleRelatedTopicsQueriesRequestConfig(q = q, geo = geo, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -4201,7 +4201,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun googleRelatedTopicsQueriesRequestConfig(q: kotlin.String, geo: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun googleRelatedTopicsQueriesRequestConfig(q: kotlin.String, geo: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -4321,7 +4321,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param imgcolor Image color filter (optional)
      * @param imgtype Image type: face, photo, clipart (optional)
      * @param safe Safe search (optional, default to "off")
-     * @param page Page number (optional, default to 0)
+     * @param page Page number (optional, default to 0L)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -4338,7 +4338,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun googleSearchGoogleImages(q: kotlin.String, gl: kotlin.String? = "us", hl: kotlin.String? = "en", tbs: kotlin.String? = null, imgsz: kotlin.String? = null, imgcolor: kotlin.String? = null, imgtype: kotlin.String? = null, safe: kotlin.String? = "off", page: kotlin.Int? = 0, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun googleSearchGoogleImages(q: kotlin.String, gl: kotlin.String? = "us", hl: kotlin.String? = "en", tbs: kotlin.String? = null, imgsz: kotlin.String? = null, imgcolor: kotlin.String? = null, imgtype: kotlin.String? = null, safe: kotlin.String? = "off", page: kotlin.Long? = 0L, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = googleSearchGoogleImagesWithHttpInfo(q = q, gl = gl, hl = hl, tbs = tbs, imgsz = imgsz, imgcolor = imgcolor, imgtype = imgtype, safe = safe, page = page, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -4367,7 +4367,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param imgcolor Image color filter (optional)
      * @param imgtype Image type: face, photo, clipart (optional)
      * @param safe Safe search (optional, default to "off")
-     * @param page Page number (optional, default to 0)
+     * @param page Page number (optional, default to 0L)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -4381,7 +4381,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun googleSearchGoogleImagesWithHttpInfo(q: kotlin.String, gl: kotlin.String?, hl: kotlin.String?, tbs: kotlin.String?, imgsz: kotlin.String?, imgcolor: kotlin.String?, imgtype: kotlin.String?, safe: kotlin.String?, page: kotlin.Int?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun googleSearchGoogleImagesWithHttpInfo(q: kotlin.String, gl: kotlin.String?, hl: kotlin.String?, tbs: kotlin.String?, imgsz: kotlin.String?, imgcolor: kotlin.String?, imgtype: kotlin.String?, safe: kotlin.String?, page: kotlin.Long?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = googleSearchGoogleImagesRequestConfig(q = q, gl = gl, hl = hl, tbs = tbs, imgsz = imgsz, imgcolor = imgcolor, imgtype = imgtype, safe = safe, page = page, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -4400,7 +4400,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param imgcolor Image color filter (optional)
      * @param imgtype Image type: face, photo, clipart (optional)
      * @param safe Safe search (optional, default to "off")
-     * @param page Page number (optional, default to 0)
+     * @param page Page number (optional, default to 0L)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -4410,7 +4410,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun googleSearchGoogleImagesRequestConfig(q: kotlin.String, gl: kotlin.String?, hl: kotlin.String?, tbs: kotlin.String?, imgsz: kotlin.String?, imgcolor: kotlin.String?, imgtype: kotlin.String?, safe: kotlin.String?, page: kotlin.Int?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun googleSearchGoogleImagesRequestConfig(q: kotlin.String, gl: kotlin.String?, hl: kotlin.String?, tbs: kotlin.String?, imgsz: kotlin.String?, imgcolor: kotlin.String?, imgtype: kotlin.String?, safe: kotlin.String?, page: kotlin.Long?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -4520,7 +4520,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun googleSearchGoogleJobs(q: kotlin.String, location: kotlin.String? = null, gl: kotlin.String? = "us", hl: kotlin.String? = "en", language: kotlin.String? = null, country: kotlin.String? = null, domain: kotlin.String? = "google.com", jobType: kotlin.String? = null, datePosted: kotlin.String? = null, ltype: kotlin.String? = null, chips: kotlin.String? = null, uds: kotlin.String? = null, uule: kotlin.String? = null, lrad: kotlin.String? = null, mode: ModeGoogleSearchGoogleJobs? = ModeGoogleSearchGoogleJobs.serp, nextPageToken: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun googleSearchGoogleJobs(q: kotlin.String, location: kotlin.String? = null, gl: kotlin.String? = "us", hl: kotlin.String? = "en", language: kotlin.String? = null, country: kotlin.String? = null, domain: kotlin.String? = "google.com", jobType: kotlin.String? = null, datePosted: kotlin.String? = null, ltype: kotlin.String? = null, chips: kotlin.String? = null, uds: kotlin.String? = null, uule: kotlin.String? = null, lrad: kotlin.String? = null, mode: ModeGoogleSearchGoogleJobs? = ModeGoogleSearchGoogleJobs.serp, nextPageToken: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = googleSearchGoogleJobsWithHttpInfo(q = q, location = location, gl = gl, hl = hl, language = language, country = country, domain = domain, jobType = jobType, datePosted = datePosted, ltype = ltype, chips = chips, uds = uds, uule = uule, lrad = lrad, mode = mode, nextPageToken = nextPageToken, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -4570,7 +4570,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun googleSearchGoogleJobsWithHttpInfo(q: kotlin.String, location: kotlin.String?, gl: kotlin.String?, hl: kotlin.String?, language: kotlin.String?, country: kotlin.String?, domain: kotlin.String?, jobType: kotlin.String?, datePosted: kotlin.String?, ltype: kotlin.String?, chips: kotlin.String?, uds: kotlin.String?, uule: kotlin.String?, lrad: kotlin.String?, mode: ModeGoogleSearchGoogleJobs?, nextPageToken: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun googleSearchGoogleJobsWithHttpInfo(q: kotlin.String, location: kotlin.String?, gl: kotlin.String?, hl: kotlin.String?, language: kotlin.String?, country: kotlin.String?, domain: kotlin.String?, jobType: kotlin.String?, datePosted: kotlin.String?, ltype: kotlin.String?, chips: kotlin.String?, uds: kotlin.String?, uule: kotlin.String?, lrad: kotlin.String?, mode: ModeGoogleSearchGoogleJobs?, nextPageToken: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = googleSearchGoogleJobsRequestConfig(q = q, location = location, gl = gl, hl = hl, language = language, country = country, domain = domain, jobType = jobType, datePosted = datePosted, ltype = ltype, chips = chips, uds = uds, uule = uule, lrad = lrad, mode = mode, nextPageToken = nextPageToken, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -4606,7 +4606,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun googleSearchGoogleJobsRequestConfig(q: kotlin.String, location: kotlin.String?, gl: kotlin.String?, hl: kotlin.String?, language: kotlin.String?, country: kotlin.String?, domain: kotlin.String?, jobType: kotlin.String?, datePosted: kotlin.String?, ltype: kotlin.String?, chips: kotlin.String?, uds: kotlin.String?, uule: kotlin.String?, lrad: kotlin.String?, mode: ModeGoogleSearchGoogleJobs?, nextPageToken: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun googleSearchGoogleJobsRequestConfig(q: kotlin.String, location: kotlin.String?, gl: kotlin.String?, hl: kotlin.String?, language: kotlin.String?, country: kotlin.String?, domain: kotlin.String?, jobType: kotlin.String?, datePosted: kotlin.String?, ltype: kotlin.String?, chips: kotlin.String?, uds: kotlin.String?, uule: kotlin.String?, lrad: kotlin.String?, mode: ModeGoogleSearchGoogleJobs?, nextPageToken: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -4692,7 +4692,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param ll  (optional)
      * @param gl  (optional, default to "us")
      * @param hl  (optional, default to "en")
-     * @param start  (optional, default to 0)
+     * @param start  (optional, default to 0L)
      * @param page 1-based page of 20 places (page 2 is start&#x3D;20); wins over start. pagination.next is the next page&#39;s number, null on the last page. (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
@@ -4710,7 +4710,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun googleSearchGoogleMapsPlaces(q: kotlin.String, ll: kotlin.String? = null, gl: kotlin.String? = "us", hl: kotlin.String? = "en", start: kotlin.Int? = 0, page: kotlin.Int? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun googleSearchGoogleMapsPlaces(q: kotlin.String, ll: kotlin.String? = null, gl: kotlin.String? = "us", hl: kotlin.String? = "en", start: kotlin.Long? = 0L, page: kotlin.Long? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = googleSearchGoogleMapsPlacesWithHttpInfo(q = q, ll = ll, gl = gl, hl = hl, start = start, page = page, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -4735,7 +4735,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param ll  (optional)
      * @param gl  (optional, default to "us")
      * @param hl  (optional, default to "en")
-     * @param start  (optional, default to 0)
+     * @param start  (optional, default to 0L)
      * @param page 1-based page of 20 places (page 2 is start&#x3D;20); wins over start. pagination.next is the next page&#39;s number, null on the last page. (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
@@ -4750,7 +4750,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun googleSearchGoogleMapsPlacesWithHttpInfo(q: kotlin.String, ll: kotlin.String?, gl: kotlin.String?, hl: kotlin.String?, start: kotlin.Int?, page: kotlin.Int?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun googleSearchGoogleMapsPlacesWithHttpInfo(q: kotlin.String, ll: kotlin.String?, gl: kotlin.String?, hl: kotlin.String?, start: kotlin.Long?, page: kotlin.Long?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = googleSearchGoogleMapsPlacesRequestConfig(q = q, ll = ll, gl = gl, hl = hl, start = start, page = page, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -4765,7 +4765,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param ll  (optional)
      * @param gl  (optional, default to "us")
      * @param hl  (optional, default to "en")
-     * @param start  (optional, default to 0)
+     * @param start  (optional, default to 0L)
      * @param page 1-based page of 20 places (page 2 is start&#x3D;20); wins over start. pagination.next is the next page&#39;s number, null on the last page. (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
@@ -4776,7 +4776,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun googleSearchGoogleMapsPlacesRequestConfig(q: kotlin.String, ll: kotlin.String?, gl: kotlin.String?, hl: kotlin.String?, start: kotlin.Int?, page: kotlin.Int?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun googleSearchGoogleMapsPlacesRequestConfig(q: kotlin.String, ll: kotlin.String?, gl: kotlin.String?, hl: kotlin.String?, start: kotlin.Long?, page: kotlin.Long?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -4831,7 +4831,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param q Search query
      * @param hl  (optional, default to "en")
      * @param gl  (optional, default to "US")
-     * @param maxResults  (optional, default to 10)
+     * @param maxResults  (optional, default to 10L)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -4848,7 +4848,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun googleSearchGoogleNews(q: kotlin.String, hl: kotlin.String? = "en", gl: kotlin.String? = "US", maxResults: kotlin.Int? = 10, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun googleSearchGoogleNews(q: kotlin.String, hl: kotlin.String? = "en", gl: kotlin.String? = "US", maxResults: kotlin.Long? = 10L, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = googleSearchGoogleNewsWithHttpInfo(q = q, hl = hl, gl = gl, maxResults = maxResults, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -4872,7 +4872,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param q Search query
      * @param hl  (optional, default to "en")
      * @param gl  (optional, default to "US")
-     * @param maxResults  (optional, default to 10)
+     * @param maxResults  (optional, default to 10L)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -4886,7 +4886,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun googleSearchGoogleNewsWithHttpInfo(q: kotlin.String, hl: kotlin.String?, gl: kotlin.String?, maxResults: kotlin.Int?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun googleSearchGoogleNewsWithHttpInfo(q: kotlin.String, hl: kotlin.String?, gl: kotlin.String?, maxResults: kotlin.Long?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = googleSearchGoogleNewsRequestConfig(q = q, hl = hl, gl = gl, maxResults = maxResults, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -4900,7 +4900,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param q Search query
      * @param hl  (optional, default to "en")
      * @param gl  (optional, default to "US")
-     * @param maxResults  (optional, default to 10)
+     * @param maxResults  (optional, default to 10L)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -4910,7 +4910,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun googleSearchGoogleNewsRequestConfig(q: kotlin.String, hl: kotlin.String?, gl: kotlin.String?, maxResults: kotlin.Int?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun googleSearchGoogleNewsRequestConfig(q: kotlin.String, hl: kotlin.String?, gl: kotlin.String?, maxResults: kotlin.Long?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -4961,8 +4961,8 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param asYlo Year from (e.g. 2020) (optional)
      * @param asYhi Year to (e.g. 2024) (optional)
      * @param asSdt Search type: 0&#x3D;exclude patents, 7&#x3D;include (optional, default to "0")
-     * @param page Page number (0-based) (optional, default to 0)
-     * @param num Results per page (max 20) (optional, default to 10)
+     * @param page Page number (0-based) (optional, default to 0L)
+     * @param num Results per page (max 20) (optional, default to 10L)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -4979,7 +4979,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun googleSearchGoogleScholar(q: kotlin.String, hl: kotlin.String? = "en", asYlo: kotlin.Int? = null, asYhi: kotlin.Int? = null, asSdt: kotlin.String? = "0", page: kotlin.Int? = 0, num: kotlin.Int? = 10, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun googleSearchGoogleScholar(q: kotlin.String, hl: kotlin.String? = "en", asYlo: kotlin.Long? = null, asYhi: kotlin.Long? = null, asSdt: kotlin.String? = "0", page: kotlin.Long? = 0L, num: kotlin.Long? = 10L, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = googleSearchGoogleScholarWithHttpInfo(q = q, hl = hl, asYlo = asYlo, asYhi = asYhi, asSdt = asSdt, page = page, num = num, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -5005,8 +5005,8 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param asYlo Year from (e.g. 2020) (optional)
      * @param asYhi Year to (e.g. 2024) (optional)
      * @param asSdt Search type: 0&#x3D;exclude patents, 7&#x3D;include (optional, default to "0")
-     * @param page Page number (0-based) (optional, default to 0)
-     * @param num Results per page (max 20) (optional, default to 10)
+     * @param page Page number (0-based) (optional, default to 0L)
+     * @param num Results per page (max 20) (optional, default to 10L)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -5020,7 +5020,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun googleSearchGoogleScholarWithHttpInfo(q: kotlin.String, hl: kotlin.String?, asYlo: kotlin.Int?, asYhi: kotlin.Int?, asSdt: kotlin.String?, page: kotlin.Int?, num: kotlin.Int?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun googleSearchGoogleScholarWithHttpInfo(q: kotlin.String, hl: kotlin.String?, asYlo: kotlin.Long?, asYhi: kotlin.Long?, asSdt: kotlin.String?, page: kotlin.Long?, num: kotlin.Long?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = googleSearchGoogleScholarRequestConfig(q = q, hl = hl, asYlo = asYlo, asYhi = asYhi, asSdt = asSdt, page = page, num = num, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -5036,8 +5036,8 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param asYlo Year from (e.g. 2020) (optional)
      * @param asYhi Year to (e.g. 2024) (optional)
      * @param asSdt Search type: 0&#x3D;exclude patents, 7&#x3D;include (optional, default to "0")
-     * @param page Page number (0-based) (optional, default to 0)
-     * @param num Results per page (max 20) (optional, default to 10)
+     * @param page Page number (0-based) (optional, default to 0L)
+     * @param num Results per page (max 20) (optional, default to 10L)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -5047,7 +5047,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun googleSearchGoogleScholarRequestConfig(q: kotlin.String, hl: kotlin.String?, asYlo: kotlin.Int?, asYhi: kotlin.Int?, asSdt: kotlin.String?, page: kotlin.Int?, num: kotlin.Int?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun googleSearchGoogleScholarRequestConfig(q: kotlin.String, hl: kotlin.String?, asYlo: kotlin.Long?, asYhi: kotlin.Long?, asSdt: kotlin.String?, page: kotlin.Long?, num: kotlin.Long?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -5107,7 +5107,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param hl Language code (optional, default to "en")
      * @param tbs Time filter (e.g. qdr:d) (optional)
      * @param safe Safe search (optional, default to "off")
-     * @param page Page number (optional, default to 0)
+     * @param page Page number (optional, default to 0L)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -5124,7 +5124,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun googleSearchGoogleVideos(q: kotlin.String, gl: kotlin.String? = "us", hl: kotlin.String? = "en", tbs: kotlin.String? = null, safe: kotlin.String? = "off", page: kotlin.Int? = 0, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun googleSearchGoogleVideos(q: kotlin.String, gl: kotlin.String? = "us", hl: kotlin.String? = "en", tbs: kotlin.String? = null, safe: kotlin.String? = "off", page: kotlin.Long? = 0L, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = googleSearchGoogleVideosWithHttpInfo(q = q, gl = gl, hl = hl, tbs = tbs, safe = safe, page = page, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -5150,7 +5150,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param hl Language code (optional, default to "en")
      * @param tbs Time filter (e.g. qdr:d) (optional)
      * @param safe Safe search (optional, default to "off")
-     * @param page Page number (optional, default to 0)
+     * @param page Page number (optional, default to 0L)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -5164,7 +5164,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun googleSearchGoogleVideosWithHttpInfo(q: kotlin.String, gl: kotlin.String?, hl: kotlin.String?, tbs: kotlin.String?, safe: kotlin.String?, page: kotlin.Int?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun googleSearchGoogleVideosWithHttpInfo(q: kotlin.String, gl: kotlin.String?, hl: kotlin.String?, tbs: kotlin.String?, safe: kotlin.String?, page: kotlin.Long?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = googleSearchGoogleVideosRequestConfig(q = q, gl = gl, hl = hl, tbs = tbs, safe = safe, page = page, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -5180,7 +5180,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param hl Language code (optional, default to "en")
      * @param tbs Time filter (e.g. qdr:d) (optional)
      * @param safe Safe search (optional, default to "off")
-     * @param page Page number (optional, default to 0)
+     * @param page Page number (optional, default to 0L)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -5190,7 +5190,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun googleSearchGoogleVideosRequestConfig(q: kotlin.String, gl: kotlin.String?, hl: kotlin.String?, tbs: kotlin.String?, safe: kotlin.String?, page: kotlin.Int?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun googleSearchGoogleVideosRequestConfig(q: kotlin.String, gl: kotlin.String?, hl: kotlin.String?, tbs: kotlin.String?, safe: kotlin.String?, page: kotlin.Long?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -5264,8 +5264,8 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param q Location or hotel name
      * @param checkIn YYYY-MM-DD
      * @param checkOut YYYY-MM-DD
-     * @param adults  (optional, default to 2)
-     * @param children  (optional, default to 0)
+     * @param adults  (optional, default to 2L)
+     * @param children  (optional, default to 0L)
      * @param currency ISO 4217 code the rates are given in, any currency Google Hotels offers (USD, EUR, GBP, JPY, ...); another code is a 422 (optional, default to "USD")
      * @param gl  (optional, default to "us")
      * @param hl Language code (optional, default to "en")
@@ -5289,7 +5289,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun googleSearchHotels(q: kotlin.String, checkIn: kotlin.String, checkOut: kotlin.String, adults: kotlin.Int? = 2, children: kotlin.Int? = 0, currency: kotlin.String? = "USD", gl: kotlin.String? = "us", hl: kotlin.String? = "en", sortBy: SortByGoogleSearchHotels? = null, minPrice: kotlin.Int? = null, maxPrice: kotlin.Int? = null, hotelClass: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun googleSearchHotels(q: kotlin.String, checkIn: kotlin.String, checkOut: kotlin.String, adults: kotlin.Long? = 2L, children: kotlin.Long? = 0L, currency: kotlin.String? = "USD", gl: kotlin.String? = "us", hl: kotlin.String? = "en", sortBy: SortByGoogleSearchHotels? = null, minPrice: kotlin.Long? = null, maxPrice: kotlin.Long? = null, hotelClass: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = googleSearchHotelsWithHttpInfo(q = q, checkIn = checkIn, checkOut = checkOut, adults = adults, children = children, currency = currency, gl = gl, hl = hl, sortBy = sortBy, minPrice = minPrice, maxPrice = maxPrice, hotelClass = hotelClass, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -5313,8 +5313,8 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param q Location or hotel name
      * @param checkIn YYYY-MM-DD
      * @param checkOut YYYY-MM-DD
-     * @param adults  (optional, default to 2)
-     * @param children  (optional, default to 0)
+     * @param adults  (optional, default to 2L)
+     * @param children  (optional, default to 0L)
      * @param currency ISO 4217 code the rates are given in, any currency Google Hotels offers (USD, EUR, GBP, JPY, ...); another code is a 422 (optional, default to "USD")
      * @param gl  (optional, default to "us")
      * @param hl Language code (optional, default to "en")
@@ -5335,7 +5335,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun googleSearchHotelsWithHttpInfo(q: kotlin.String, checkIn: kotlin.String, checkOut: kotlin.String, adults: kotlin.Int?, children: kotlin.Int?, currency: kotlin.String?, gl: kotlin.String?, hl: kotlin.String?, sortBy: SortByGoogleSearchHotels?, minPrice: kotlin.Int?, maxPrice: kotlin.Int?, hotelClass: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun googleSearchHotelsWithHttpInfo(q: kotlin.String, checkIn: kotlin.String, checkOut: kotlin.String, adults: kotlin.Long?, children: kotlin.Long?, currency: kotlin.String?, gl: kotlin.String?, hl: kotlin.String?, sortBy: SortByGoogleSearchHotels?, minPrice: kotlin.Long?, maxPrice: kotlin.Long?, hotelClass: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = googleSearchHotelsRequestConfig(q = q, checkIn = checkIn, checkOut = checkOut, adults = adults, children = children, currency = currency, gl = gl, hl = hl, sortBy = sortBy, minPrice = minPrice, maxPrice = maxPrice, hotelClass = hotelClass, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -5349,8 +5349,8 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param q Location or hotel name
      * @param checkIn YYYY-MM-DD
      * @param checkOut YYYY-MM-DD
-     * @param adults  (optional, default to 2)
-     * @param children  (optional, default to 0)
+     * @param adults  (optional, default to 2L)
+     * @param children  (optional, default to 0L)
      * @param currency ISO 4217 code the rates are given in, any currency Google Hotels offers (USD, EUR, GBP, JPY, ...); another code is a 422 (optional, default to "USD")
      * @param gl  (optional, default to "us")
      * @param hl Language code (optional, default to "en")
@@ -5367,7 +5367,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun googleSearchHotelsRequestConfig(q: kotlin.String, checkIn: kotlin.String, checkOut: kotlin.String, adults: kotlin.Int?, children: kotlin.Int?, currency: kotlin.String?, gl: kotlin.String?, hl: kotlin.String?, sortBy: SortByGoogleSearchHotels?, minPrice: kotlin.Int?, maxPrice: kotlin.Int?, hotelClass: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun googleSearchHotelsRequestConfig(q: kotlin.String, checkIn: kotlin.String, checkOut: kotlin.String, adults: kotlin.Long?, children: kotlin.Long?, currency: kotlin.String?, gl: kotlin.String?, hl: kotlin.String?, sortBy: SortByGoogleSearchHotels?, minPrice: kotlin.Long?, maxPrice: kotlin.Long?, hotelClass: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -5434,8 +5434,8 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * Search patents
      * Search Google Patents. A malformed &#x60;before&#x60;/&#x60;after&#x60; date is a 422.
      * @param q Search query (Boolean logic supported)
-     * @param page  (optional, default to 0)
-     * @param num  (optional, default to 10)
+     * @param page  (optional, default to 0L)
+     * @param num  (optional, default to 10L)
      * @param sort &#39;new&#39; or &#39;old&#39; (optional)
      * @param inventor Inventor name(s), comma-separated (optional)
      * @param assignee Assignee / company name(s), comma-separated (optional)
@@ -5461,7 +5461,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun googleSearchPatents(q: kotlin.String, page: kotlin.Int? = 0, num: kotlin.Int? = 10, sort: kotlin.String? = null, inventor: kotlin.String? = null, assignee: kotlin.String? = null, country: kotlin.String? = null, language: kotlin.String? = null, status: kotlin.String? = null, patentType: kotlin.String? = null, before: kotlin.String? = null, after: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun googleSearchPatents(q: kotlin.String, page: kotlin.Long? = 0L, num: kotlin.Long? = 10L, sort: kotlin.String? = null, inventor: kotlin.String? = null, assignee: kotlin.String? = null, country: kotlin.String? = null, language: kotlin.String? = null, status: kotlin.String? = null, patentType: kotlin.String? = null, before: kotlin.String? = null, after: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = googleSearchPatentsWithHttpInfo(q = q, page = page, num = num, sort = sort, inventor = inventor, assignee = assignee, country = country, language = language, status = status, patentType = patentType, before = before, after = after, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -5483,8 +5483,8 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * Search patents
      * Search Google Patents. A malformed &#x60;before&#x60;/&#x60;after&#x60; date is a 422.
      * @param q Search query (Boolean logic supported)
-     * @param page  (optional, default to 0)
-     * @param num  (optional, default to 10)
+     * @param page  (optional, default to 0L)
+     * @param num  (optional, default to 10L)
      * @param sort &#39;new&#39; or &#39;old&#39; (optional)
      * @param inventor Inventor name(s), comma-separated (optional)
      * @param assignee Assignee / company name(s), comma-separated (optional)
@@ -5507,7 +5507,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun googleSearchPatentsWithHttpInfo(q: kotlin.String, page: kotlin.Int?, num: kotlin.Int?, sort: kotlin.String?, inventor: kotlin.String?, assignee: kotlin.String?, country: kotlin.String?, language: kotlin.String?, status: kotlin.String?, patentType: kotlin.String?, before: kotlin.String?, after: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun googleSearchPatentsWithHttpInfo(q: kotlin.String, page: kotlin.Long?, num: kotlin.Long?, sort: kotlin.String?, inventor: kotlin.String?, assignee: kotlin.String?, country: kotlin.String?, language: kotlin.String?, status: kotlin.String?, patentType: kotlin.String?, before: kotlin.String?, after: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = googleSearchPatentsRequestConfig(q = q, page = page, num = num, sort = sort, inventor = inventor, assignee = assignee, country = country, language = language, status = status, patentType = patentType, before = before, after = after, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -5519,8 +5519,8 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * To obtain the request config of the operation googleSearchPatents
      *
      * @param q Search query (Boolean logic supported)
-     * @param page  (optional, default to 0)
-     * @param num  (optional, default to 10)
+     * @param page  (optional, default to 0L)
+     * @param num  (optional, default to 10L)
      * @param sort &#39;new&#39; or &#39;old&#39; (optional)
      * @param inventor Inventor name(s), comma-separated (optional)
      * @param assignee Assignee / company name(s), comma-separated (optional)
@@ -5539,7 +5539,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun googleSearchPatentsRequestConfig(q: kotlin.String, page: kotlin.Int?, num: kotlin.Int?, sort: kotlin.String?, inventor: kotlin.String?, assignee: kotlin.String?, country: kotlin.String?, language: kotlin.String?, status: kotlin.String?, patentType: kotlin.String?, before: kotlin.String?, after: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun googleSearchPatentsRequestConfig(q: kotlin.String, page: kotlin.Long?, num: kotlin.Long?, sort: kotlin.String?, inventor: kotlin.String?, assignee: kotlin.String?, country: kotlin.String?, language: kotlin.String?, status: kotlin.String?, patentType: kotlin.String?, before: kotlin.String?, after: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -5630,7 +5630,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun googleSearchProducts(q: kotlin.String, gl: kotlin.String? = "us", minPrice: kotlin.Int? = null, maxPrice: kotlin.Int? = null, sortBy: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun googleSearchProducts(q: kotlin.String, gl: kotlin.String? = "us", minPrice: kotlin.Long? = null, maxPrice: kotlin.Long? = null, sortBy: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = googleSearchProductsWithHttpInfo(q = q, gl = gl, minPrice = minPrice, maxPrice = maxPrice, sortBy = sortBy, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -5669,7 +5669,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun googleSearchProductsWithHttpInfo(q: kotlin.String, gl: kotlin.String?, minPrice: kotlin.Int?, maxPrice: kotlin.Int?, sortBy: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun googleSearchProductsWithHttpInfo(q: kotlin.String, gl: kotlin.String?, minPrice: kotlin.Long?, maxPrice: kotlin.Long?, sortBy: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = googleSearchProductsRequestConfig(q = q, gl = gl, minPrice = minPrice, maxPrice = maxPrice, sortBy = sortBy, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -5694,7 +5694,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun googleSearchProductsRequestConfig(q: kotlin.String, gl: kotlin.String?, minPrice: kotlin.Int?, maxPrice: kotlin.Int?, sortBy: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun googleSearchProductsRequestConfig(q: kotlin.String, gl: kotlin.String?, minPrice: kotlin.Long?, maxPrice: kotlin.Long?, sortBy: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -5763,7 +5763,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun googleSearchScholarAuthorProfiles(mauthors: kotlin.String, hl: kotlin.String? = "en", afterAuthor: kotlin.String? = null, beforeAuthor: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun googleSearchScholarAuthorProfiles(mauthors: kotlin.String, hl: kotlin.String? = "en", afterAuthor: kotlin.String? = null, beforeAuthor: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = googleSearchScholarAuthorProfilesWithHttpInfo(mauthors = mauthors, hl = hl, afterAuthor = afterAuthor, beforeAuthor = beforeAuthor, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -5801,7 +5801,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun googleSearchScholarAuthorProfilesWithHttpInfo(mauthors: kotlin.String, hl: kotlin.String?, afterAuthor: kotlin.String?, beforeAuthor: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun googleSearchScholarAuthorProfilesWithHttpInfo(mauthors: kotlin.String, hl: kotlin.String?, afterAuthor: kotlin.String?, beforeAuthor: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = googleSearchScholarAuthorProfilesRequestConfig(mauthors = mauthors, hl = hl, afterAuthor = afterAuthor, beforeAuthor = beforeAuthor, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -5825,7 +5825,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun googleSearchScholarAuthorProfilesRequestConfig(mauthors: kotlin.String, hl: kotlin.String?, afterAuthor: kotlin.String?, beforeAuthor: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun googleSearchScholarAuthorProfilesRequestConfig(mauthors: kotlin.String, hl: kotlin.String?, afterAuthor: kotlin.String?, beforeAuthor: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -5873,7 +5873,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * 
      * @param hl  (optional, default to "en")
      * @param gl  (optional, default to "US")
-     * @param maxResults  (optional, default to 10)
+     * @param maxResults  (optional, default to 10L)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -5890,7 +5890,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun googleTrendingNews(hl: kotlin.String? = "en", gl: kotlin.String? = "US", maxResults: kotlin.Int? = 10, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun googleTrendingNews(hl: kotlin.String? = "en", gl: kotlin.String? = "US", maxResults: kotlin.Long? = 10L, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = googleTrendingNewsWithHttpInfo(hl = hl, gl = gl, maxResults = maxResults, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -5913,7 +5913,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * 
      * @param hl  (optional, default to "en")
      * @param gl  (optional, default to "US")
-     * @param maxResults  (optional, default to 10)
+     * @param maxResults  (optional, default to 10L)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -5927,7 +5927,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun googleTrendingNewsWithHttpInfo(hl: kotlin.String?, gl: kotlin.String?, maxResults: kotlin.Int?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun googleTrendingNewsWithHttpInfo(hl: kotlin.String?, gl: kotlin.String?, maxResults: kotlin.Long?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = googleTrendingNewsRequestConfig(hl = hl, gl = gl, maxResults = maxResults, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -5940,7 +5940,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      *
      * @param hl  (optional, default to "en")
      * @param gl  (optional, default to "US")
-     * @param maxResults  (optional, default to 10)
+     * @param maxResults  (optional, default to 10L)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -5950,7 +5950,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun googleTrendingNewsRequestConfig(hl: kotlin.String?, gl: kotlin.String?, maxResults: kotlin.Int?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun googleTrendingNewsRequestConfig(hl: kotlin.String?, gl: kotlin.String?, maxResults: kotlin.Long?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -6012,7 +6012,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun googleTrendingSearches(geo: kotlin.String? = "US", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun googleTrendingSearches(geo: kotlin.String? = "US", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = googleTrendingSearchesWithHttpInfo(geo = geo, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -6047,7 +6047,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun googleTrendingSearchesWithHttpInfo(geo: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun googleTrendingSearchesWithHttpInfo(geo: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = googleTrendingSearchesRequestConfig(geo = geo, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -6068,7 +6068,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun googleTrendingSearchesRequestConfig(geo: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun googleTrendingSearchesRequestConfig(geo: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -6126,7 +6126,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun googleTrendsTopicAutocomplete(q: kotlin.String, hl: kotlin.String? = "en-US", tz: kotlin.String? = "0", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun googleTrendsTopicAutocomplete(q: kotlin.String, hl: kotlin.String? = "en-US", tz: kotlin.String? = "0", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = googleTrendsTopicAutocompleteWithHttpInfo(q = q, hl = hl, tz = tz, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -6163,7 +6163,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun googleTrendsTopicAutocompleteWithHttpInfo(q: kotlin.String, hl: kotlin.String?, tz: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun googleTrendsTopicAutocompleteWithHttpInfo(q: kotlin.String, hl: kotlin.String?, tz: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = googleTrendsTopicAutocompleteRequestConfig(q = q, hl = hl, tz = tz, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -6186,7 +6186,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun googleTrendsTopicAutocompleteRequestConfig(q: kotlin.String, hl: kotlin.String?, tz: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun googleTrendsTopicAutocompleteRequestConfig(q: kotlin.String, hl: kotlin.String?, tz: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {

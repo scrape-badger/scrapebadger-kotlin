@@ -130,13 +130,13 @@ class VintedItemSummaryTest : ShouldSpec() {
             //modelInstance.contentSource shouldBe ("TODO")
         }
 
-        // to test the property `sellerCountryCode`
+        // to test the property `sellerCountryCode` - Physical country of the seller, ISO-2 upper-case. Populated only when a search requests seller-country enrichment via the seller_country filter.
         should("test sellerCountryCode") {
             // uncomment below to test the property
             //modelInstance.sellerCountryCode shouldBe ("TODO")
         }
 
-        // to test the property `similarityScore`
+        // to test the property `similarityScore` - Visual similarity to the query image, on Vinted's own scale, which has no fixed range and can change without notice. Use it only to rank items within the same response, never against a fixed threshold or across responses. Set only by search_by_image, and only when Vinted ranks the call; null otherwise, which says nothing about the item.
         should("test similarityScore") {
             // uncomment below to test the property
             //modelInstance.similarityScore shouldBe ("TODO")

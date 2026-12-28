@@ -63,16 +63,16 @@ data class GitHubLatestCommit (
     val bodyHtml: kotlin.String? = null,
 
     @Json(name = "committed_at")
-    val committedAt: kotlin.String? = null,
+    val committedAt: java.time.OffsetDateTime? = null,
 
     @Json(name = "committed_utc")
-    val committedUtc: java.math.BigDecimal? = null,
+    val committedUtc: kotlin.Double? = null,
 
     @Json(name = "pushed_at")
-    val pushedAt: kotlin.String? = null,
+    val pushedAt: java.time.OffsetDateTime? = null,
 
     @Json(name = "pushed_utc")
-    val pushedUtc: java.math.BigDecimal? = null,
+    val pushedUtc: kotlin.Double? = null,
 
     @Json(name = "authors")
     val authors: kotlin.collections.List<GitHubCommitActor>? = null,

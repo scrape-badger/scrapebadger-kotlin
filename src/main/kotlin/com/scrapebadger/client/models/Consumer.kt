@@ -50,7 +50,7 @@ data class Consumer (
     val countryCode: kotlin.String? = null,
 
     @Json(name = "review_count")
-    val reviewCount: kotlin.Int? = null,
+    val reviewCount: kotlin.Long? = null,
 
     @Json(name = "image_url")
     val imageUrl: kotlin.String? = null

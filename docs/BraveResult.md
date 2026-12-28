@@ -4,48 +4,48 @@
 ## Properties
 | Name | Type | Description | Notes |
 | ------------ | ------------- | ------------- | ------------- |
-| **position** | **kotlin.Int** |  |  |
+| **position** | **kotlin.Long** |  |  |
 | **title** | **kotlin.String** |  |  |
 | **url** | **kotlin.String** |  |  |
-| **snippet** | [**Snippet**](Snippet.md) |  |  [optional] |
-| **description** | [**Description**](Description.md) |  |  [optional] |
-| **displayUrl** | [**DisplayUrl**](DisplayUrl.md) |  |  [optional] |
-| **siteName** | [**SiteName**](SiteName.md) |  |  [optional] |
-| **language** | [**Language1**](Language1.md) |  |  [optional] |
-| **type** | [**Type**](Type.md) |  |  [optional] |
-| **subtype** | [**Subtype**](Subtype.md) |  |  [optional] |
-| **isLive** | [**IsLive**](IsLive.md) |  |  [optional] |
-| **profile** | [**Profile**](Profile.md) |  |  [optional] |
-| **metaUrl** | [**MetaUrl**](MetaUrl.md) |  |  [optional] |
-| **thumbnail** | [**Thumbnail**](Thumbnail.md) |  |  [optional] |
-| **age** | [**Age**](Age.md) |  |  [optional] |
-| **pageAge** | [**PageAge**](PageAge.md) |  |  [optional] |
-| **publishedAt** | [**PublishedAt**](PublishedAt.md) |  |  [optional] |
-| **publishedUtc** | [**PublishedUtc**](PublishedUtc.md) |  |  [optional] |
-| **pageFetched** | [**PageFetched**](PageFetched.md) |  |  [optional] |
-| **pageFetchedAt** | [**PageFetchedAt**](PageFetchedAt.md) |  |  [optional] |
-| **pageFetchedUtc** | [**PageFetchedUtc**](PageFetchedUtc.md) |  |  [optional] |
-| **sitelinks** | **kotlin.collections.List&lt;kotlin.collections.Map&lt;kotlin.String, kotlin.Any&gt;?&gt;** |  |  [optional] |
-| **article** | [**Article**](Article.md) |  |  [optional] |
-| **book** | [**Book**](Book.md) |  |  [optional] |
-| **organization** | [**Organization**](Organization.md) |  |  [optional] |
-| **location** | [**Location1**](Location1.md) |  |  [optional] |
-| **product** | [**Product1**](Product1.md) |  |  [optional] |
-| **productCluster** | [**ProductCluster**](ProductCluster.md) |  |  [optional] |
-| **rating** | [**Rating**](Rating.md) |  |  [optional] |
-| **recipe** | [**Recipe**](Recipe.md) |  |  [optional] |
-| **review** | [**Review1**](Review1.md) |  |  [optional] |
-| **software** | [**Software**](Software.md) |  |  [optional] |
-| **faq** | [**Faq**](Faq.md) |  |  [optional] |
-| **qa** | [**Qa**](Qa.md) |  |  [optional] |
-| **deepResults** | [**DeepResults**](DeepResults.md) |  |  [optional] |
-| **cluster** | [**Cluster**](Cluster.md) |  |  [optional] |
-| **video** | [**Video**](Video.md) |  |  [optional] |
-| **properties** | [**Properties**](Properties.md) |  |  [optional] |
-| **&#x60;data&#x60;** | [**Data**](Data.md) |  |  [optional] |
-| **familyFriendly** | [**FamilyFriendly**](FamilyFriendly.md) |  |  [optional] |
-| **confidence** | [**Confidence**](Confidence.md) |  |  [optional] |
-| **source** | [**Source**](Source.md) |  |  [optional] |
+| **snippet** | **kotlin.String** |  |  [optional] |
+| **description** | **kotlin.String** |  |  [optional] |
+| **displayUrl** | **kotlin.String** |  |  [optional] |
+| **siteName** | **kotlin.String** |  |  [optional] |
+| **language** | **kotlin.String** |  |  [optional] |
+| **type** | **kotlin.String** |  |  [optional] |
+| **subtype** | **kotlin.String** |  |  [optional] |
+| **isLive** | **kotlin.Boolean** |  |  [optional] |
+| **profile** | [**kotlin.collections.Map&lt;kotlin.String, kotlin.Any&gt;**](kotlin.Any.md) |  |  [optional] |
+| **metaUrl** | [**kotlin.collections.Map&lt;kotlin.String, kotlin.Any&gt;**](kotlin.Any.md) |  |  [optional] |
+| **thumbnail** | [**kotlin.collections.Map&lt;kotlin.String, kotlin.Any&gt;**](kotlin.Any.md) |  |  [optional] |
+| **age** | **kotlin.String** |  |  [optional] |
+| **pageAge** | **kotlin.String** |  |  [optional] |
+| **publishedAt** | **kotlin.String** |  |  [optional] |
+| **publishedUtc** | **kotlin.Double** |  |  [optional] |
+| **pageFetched** | **kotlin.String** |  |  [optional] |
+| **pageFetchedAt** | **kotlin.String** |  |  [optional] |
+| **pageFetchedUtc** | **kotlin.Double** |  |  [optional] |
+| **sitelinks** | **kotlin.collections.List&lt;kotlin.collections.Map&lt;kotlin.String, kotlin.Any&gt;&gt;** |  |  [optional] |
+| **article** | [**kotlin.collections.Map&lt;kotlin.String, kotlin.Any&gt;**](kotlin.Any.md) |  |  [optional] |
+| **book** | [**kotlin.collections.Map&lt;kotlin.String, kotlin.Any&gt;**](kotlin.Any.md) |  |  [optional] |
+| **organization** | [**kotlin.collections.Map&lt;kotlin.String, kotlin.Any&gt;**](kotlin.Any.md) |  |  [optional] |
+| **location** | [**kotlin.collections.Map&lt;kotlin.String, kotlin.Any&gt;**](kotlin.Any.md) |  |  [optional] |
+| **product** | [**kotlin.collections.Map&lt;kotlin.String, kotlin.Any&gt;**](kotlin.Any.md) |  |  [optional] |
+| **productCluster** | **kotlin.collections.List&lt;kotlin.collections.Map&lt;kotlin.String, kotlin.Any&gt;&gt;** |  |  [optional] |
+| **rating** | [**kotlin.collections.Map&lt;kotlin.String, kotlin.Any&gt;**](kotlin.Any.md) |  |  [optional] |
+| **recipe** | [**kotlin.collections.Map&lt;kotlin.String, kotlin.Any&gt;**](kotlin.Any.md) |  |  [optional] |
+| **review** | [**kotlin.collections.Map&lt;kotlin.String, kotlin.Any&gt;**](kotlin.Any.md) |  |  [optional] |
+| **software** | [**kotlin.collections.Map&lt;kotlin.String, kotlin.Any&gt;**](kotlin.Any.md) |  |  [optional] |
+| **faq** | [**kotlin.Any**](.md) |  |  [optional] |
+| **qa** | [**kotlin.collections.Map&lt;kotlin.String, kotlin.Any&gt;**](kotlin.Any.md) |  |  [optional] |
+| **deepResults** | [**kotlin.collections.Map&lt;kotlin.String, kotlin.Any&gt;**](kotlin.Any.md) |  |  [optional] |
+| **cluster** | **kotlin.collections.List&lt;kotlin.collections.Map&lt;kotlin.String, kotlin.Any&gt;&gt;** |  |  [optional] |
+| **video** | [**kotlin.collections.Map&lt;kotlin.String, kotlin.Any&gt;**](kotlin.Any.md) |  |  [optional] |
+| **properties** | [**kotlin.collections.Map&lt;kotlin.String, kotlin.Any&gt;**](kotlin.Any.md) |  |  [optional] |
+| **&#x60;data&#x60;** | [**kotlin.collections.Map&lt;kotlin.String, kotlin.Any&gt;**](kotlin.Any.md) |  |  [optional] |
+| **familyFriendly** | **kotlin.Boolean** |  |  [optional] |
+| **confidence** | **kotlin.String** |  |  [optional] |
+| **source** | **kotlin.String** |  |  [optional] |
 
 
 

@@ -43,7 +43,7 @@ class YelpResolvedLocationTest : ShouldSpec() {
             //modelInstance.country shouldBe ("TODO")
         }
 
-        // to test the property `latitude`
+        // to test the property `latitude` - Search centre, not a business.
         should("test latitude") {
             // uncomment below to test the property
             //modelInstance.latitude shouldBe ("TODO")

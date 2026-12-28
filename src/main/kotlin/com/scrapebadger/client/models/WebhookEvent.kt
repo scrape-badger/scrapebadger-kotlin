@@ -24,13 +24,13 @@ import com.squareup.moshi.JsonClass
  *
  * @param event 
  * @param requestId 
- * @param batchId 
+ * @param batchId Set for an item of `POST /v1/batch`.
  * @param status The call's own HTTP status.
  * @param headers The call's kept response headers, lower-case (content-type, x-credits-used, x-request-duration-ms).
  * @param resultUrl 
  * @param resultExpiresAt Unix time.
  * @param bodySize 
- * @param body 
+ * @param body The call's body: parsed JSON for a JSON response, else text; null when omitted.
  * @param attempt 
  * @param sentAt Unix time of this attempt.
  * @param bodyOmitted Present (true) when the body was over 1 MB: fetch `result_url`.
@@ -43,38 +43,40 @@ data class WebhookEvent (
     val event: WebhookEvent.Event,
 
     @Json(name = "request_id")
-    val requestId: kotlin.String?,
+    val requestId: kotlin.String,
 
+    /* Set for an item of `POST /v1/batch`. */
     @Json(name = "batch_id")
     val batchId: kotlin.String?,
 
     /* The call's own HTTP status. */
     @Json(name = "status")
-    val status: kotlin.Int,
+    val status: kotlin.Long,
 
     /* The call's kept response headers, lower-case (content-type, x-credits-used, x-request-duration-ms). */
     @Json(name = "headers")
     val headers: kotlin.collections.Map<kotlin.String, kotlin.String>,
 
     @Json(name = "result_url")
-    val resultUrl: kotlin.String?,
+    val resultUrl: kotlin.String,
 
     /* Unix time. */
     @Json(name = "result_expires_at")
-    val resultExpiresAt: kotlin.Int,
+    val resultExpiresAt: kotlin.Long,
 
     @Json(name = "body_size")
-    val bodySize: kotlin.Int?,
+    val bodySize: kotlin.Long,
 
+    /* The call's body: parsed JSON for a JSON response, else text; null when omitted. */
     @Json(name = "body")
     val body: kotlin.Any?,
 
     @Json(name = "attempt")
-    val attempt: kotlin.Int?,
+    val attempt: kotlin.Long,
 
     /* Unix time of this attempt. */
     @Json(name = "sent_at")
-    val sentAt: kotlin.Int,
+    val sentAt: kotlin.Long,
 
     /* Present (true) when the body was over 1 MB: fetch `result_url`. */
     @Json(name = "body_omitted")

@@ -7,7 +7,7 @@
 | **market** | **kotlin.String** |  |  |
 | **sourceUrl** | **kotlin.String** |  |  |
 | **listing** | [**AutoScout24ListingDetail**](AutoScout24ListingDetail.md) |  |  |
-| **latencyMs** | **kotlin.Int** |  |  |
+| **latencyMs** | **kotlin.Long** |  |  |
 
 
 

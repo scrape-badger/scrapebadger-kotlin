@@ -211,7 +211,7 @@ class AutoScout24ListingTest : ShouldSpec() {
             //modelInstance.mileageKm shouldBe ("TODO")
         }
 
-        // to test the property `firstRegistration`
+        // to test the property `firstRegistration` - Month precision, YYYY-MM; no invented day.
         should("test firstRegistration") {
             // uncomment below to test the property
             //modelInstance.firstRegistration shouldBe ("TODO")

@@ -34,7 +34,7 @@ data class WebhookListResponse (
     val webhooks: kotlin.collections.List<WebhookListItem>,
 
     @Json(name = "total")
-    val total: kotlin.Int
+    val total: kotlin.Long
 
 ) {
 

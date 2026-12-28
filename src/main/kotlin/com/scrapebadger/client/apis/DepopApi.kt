@@ -187,8 +187,8 @@ class DepopApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
      * A user&#39;s active listings. Page with &#x60;cursor&#x60; (the previous page&#39;s &#x60;meta.next_cursor&#x60;).
      * @param username 
      * @param market Market code (optional, default to "us")
-     * @param perPage Results per page (at most 24) (optional, default to 24)
-     * @param page Page number; or page with &#x60;cursor&#x60; (optional, default to 1)
+     * @param perPage Results per page (at most 24) (optional, default to 24L)
+     * @param page Page number; or page with &#x60;cursor&#x60; (optional, default to 1L)
      * @param cursor &#x60;meta.next_cursor&#x60; of the previous page, to get the next one (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
@@ -206,7 +206,7 @@ class DepopApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun depopGetAUserSProducts(username: kotlin.String, market: kotlin.String? = "us", perPage: kotlin.Int? = 24, page: kotlin.Int? = 1, cursor: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun depopGetAUserSProducts(username: kotlin.String, market: kotlin.String? = "us", perPage: kotlin.Long? = 24L, page: kotlin.Long? = 1L, cursor: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = depopGetAUserSProductsWithHttpInfo(username = username, market = market, perPage = perPage, page = page, cursor = cursor, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -229,8 +229,8 @@ class DepopApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
      * A user&#39;s active listings. Page with &#x60;cursor&#x60; (the previous page&#39;s &#x60;meta.next_cursor&#x60;).
      * @param username 
      * @param market Market code (optional, default to "us")
-     * @param perPage Results per page (at most 24) (optional, default to 24)
-     * @param page Page number; or page with &#x60;cursor&#x60; (optional, default to 1)
+     * @param perPage Results per page (at most 24) (optional, default to 24L)
+     * @param page Page number; or page with &#x60;cursor&#x60; (optional, default to 1L)
      * @param cursor &#x60;meta.next_cursor&#x60; of the previous page, to get the next one (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
@@ -245,7 +245,7 @@ class DepopApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun depopGetAUserSProductsWithHttpInfo(username: kotlin.String, market: kotlin.String?, perPage: kotlin.Int?, page: kotlin.Int?, cursor: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun depopGetAUserSProductsWithHttpInfo(username: kotlin.String, market: kotlin.String?, perPage: kotlin.Long?, page: kotlin.Long?, cursor: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = depopGetAUserSProductsRequestConfig(username = username, market = market, perPage = perPage, page = page, cursor = cursor, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -258,8 +258,8 @@ class DepopApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
      *
      * @param username 
      * @param market Market code (optional, default to "us")
-     * @param perPage Results per page (at most 24) (optional, default to 24)
-     * @param page Page number; or page with &#x60;cursor&#x60; (optional, default to 1)
+     * @param perPage Results per page (at most 24) (optional, default to 24L)
+     * @param page Page number; or page with &#x60;cursor&#x60; (optional, default to 1L)
      * @param cursor &#x60;meta.next_cursor&#x60; of the previous page, to get the next one (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
@@ -270,7 +270,7 @@ class DepopApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun depopGetAUserSProductsRequestConfig(username: kotlin.String, market: kotlin.String?, perPage: kotlin.Int?, page: kotlin.Int?, cursor: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun depopGetAUserSProductsRequestConfig(username: kotlin.String, market: kotlin.String?, perPage: kotlin.Long?, page: kotlin.Long?, cursor: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -336,7 +336,7 @@ class DepopApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun depopGetProductDetail(productId: kotlin.String, market: kotlin.String? = "us", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun depopGetProductDetail(productId: kotlin.String, market: kotlin.String? = "us", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = depopGetProductDetailWithHttpInfo(productId = productId, market = market, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -372,7 +372,7 @@ class DepopApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun depopGetProductDetailWithHttpInfo(productId: kotlin.String, market: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun depopGetProductDetailWithHttpInfo(productId: kotlin.String, market: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = depopGetProductDetailRequestConfig(productId = productId, market = market, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -394,7 +394,7 @@ class DepopApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun depopGetProductDetailRequestConfig(productId: kotlin.String, market: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun depopGetProductDetailRequestConfig(productId: kotlin.String, market: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -451,7 +451,7 @@ class DepopApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun depopGetShopUserProfile(username: kotlin.String, market: kotlin.String? = "us", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun depopGetShopUserProfile(username: kotlin.String, market: kotlin.String? = "us", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = depopGetShopUserProfileWithHttpInfo(username = username, market = market, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -487,7 +487,7 @@ class DepopApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun depopGetShopUserProfileWithHttpInfo(username: kotlin.String, market: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun depopGetShopUserProfileWithHttpInfo(username: kotlin.String, market: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = depopGetShopUserProfileRequestConfig(username = username, market = market, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -509,7 +509,7 @@ class DepopApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun depopGetShopUserProfileRequestConfig(username: kotlin.String, market: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun depopGetShopUserProfileRequestConfig(username: kotlin.String, market: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -564,7 +564,7 @@ class DepopApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun depopListMarkets(prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun depopListMarkets(prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = depopListMarketsWithHttpInfo(prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -598,7 +598,7 @@ class DepopApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun depopListMarketsWithHttpInfo(prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun depopListMarketsWithHttpInfo(prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = depopListMarketsRequestConfig(prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -618,7 +618,7 @@ class DepopApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun depopListMarketsRequestConfig(prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun depopListMarketsRequestConfig(prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -656,8 +656,8 @@ class DepopApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
      * Search the Depop catalog with filters.  Page with &#x60;cursor&#x60; (the previous page&#39;s &#x60;meta.next_cursor&#x60;) while &#x60;meta.has_more&#x60; is true. Search results carry no seller: &#x60;seller_username&#x60; is null; get the seller from product detail.
      * @param query Search text, e.g. &#39;nike vintage&#39;
      * @param market Market code (us, gb, au, it, fr, ...) (optional, default to "us")
-     * @param perPage Results per page (at most 24) (optional, default to 24)
-     * @param page Page number; or page with &#x60;cursor&#x60; (optional, default to 1)
+     * @param perPage Results per page (at most 24) (optional, default to 24L)
+     * @param page Page number; or page with &#x60;cursor&#x60; (optional, default to 1L)
      * @param cursor &#x60;meta.next_cursor&#x60; of the previous page, to get the next one (optional)
      * @param priceMin Minimum price (optional)
      * @param priceMax Maximum price (optional)
@@ -683,7 +683,7 @@ class DepopApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun depopSearchDepopProducts(query: kotlin.String, market: kotlin.String? = "us", perPage: kotlin.Int? = 24, page: kotlin.Int? = 1, cursor: kotlin.String? = null, priceMin: java.math.BigDecimal? = null, priceMax: java.math.BigDecimal? = null, brands: kotlin.String? = null, colours: kotlin.String? = null, sizes: kotlin.String? = null, conditions: kotlin.String? = null, gender: kotlin.String? = null, sort: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun depopSearchDepopProducts(query: kotlin.String, market: kotlin.String? = "us", perPage: kotlin.Long? = 24L, page: kotlin.Long? = 1L, cursor: kotlin.String? = null, priceMin: kotlin.Double? = null, priceMax: kotlin.Double? = null, brands: kotlin.String? = null, colours: kotlin.String? = null, sizes: kotlin.String? = null, conditions: kotlin.String? = null, gender: kotlin.String? = null, sort: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = depopSearchDepopProductsWithHttpInfo(query = query, market = market, perPage = perPage, page = page, cursor = cursor, priceMin = priceMin, priceMax = priceMax, brands = brands, colours = colours, sizes = sizes, conditions = conditions, gender = gender, sort = sort, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -706,8 +706,8 @@ class DepopApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
      * Search the Depop catalog with filters.  Page with &#x60;cursor&#x60; (the previous page&#39;s &#x60;meta.next_cursor&#x60;) while &#x60;meta.has_more&#x60; is true. Search results carry no seller: &#x60;seller_username&#x60; is null; get the seller from product detail.
      * @param query Search text, e.g. &#39;nike vintage&#39;
      * @param market Market code (us, gb, au, it, fr, ...) (optional, default to "us")
-     * @param perPage Results per page (at most 24) (optional, default to 24)
-     * @param page Page number; or page with &#x60;cursor&#x60; (optional, default to 1)
+     * @param perPage Results per page (at most 24) (optional, default to 24L)
+     * @param page Page number; or page with &#x60;cursor&#x60; (optional, default to 1L)
      * @param cursor &#x60;meta.next_cursor&#x60; of the previous page, to get the next one (optional)
      * @param priceMin Minimum price (optional)
      * @param priceMax Maximum price (optional)
@@ -730,7 +730,7 @@ class DepopApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun depopSearchDepopProductsWithHttpInfo(query: kotlin.String, market: kotlin.String?, perPage: kotlin.Int?, page: kotlin.Int?, cursor: kotlin.String?, priceMin: java.math.BigDecimal?, priceMax: java.math.BigDecimal?, brands: kotlin.String?, colours: kotlin.String?, sizes: kotlin.String?, conditions: kotlin.String?, gender: kotlin.String?, sort: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun depopSearchDepopProductsWithHttpInfo(query: kotlin.String, market: kotlin.String?, perPage: kotlin.Long?, page: kotlin.Long?, cursor: kotlin.String?, priceMin: kotlin.Double?, priceMax: kotlin.Double?, brands: kotlin.String?, colours: kotlin.String?, sizes: kotlin.String?, conditions: kotlin.String?, gender: kotlin.String?, sort: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = depopSearchDepopProductsRequestConfig(query = query, market = market, perPage = perPage, page = page, cursor = cursor, priceMin = priceMin, priceMax = priceMax, brands = brands, colours = colours, sizes = sizes, conditions = conditions, gender = gender, sort = sort, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -743,8 +743,8 @@ class DepopApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
      *
      * @param query Search text, e.g. &#39;nike vintage&#39;
      * @param market Market code (us, gb, au, it, fr, ...) (optional, default to "us")
-     * @param perPage Results per page (at most 24) (optional, default to 24)
-     * @param page Page number; or page with &#x60;cursor&#x60; (optional, default to 1)
+     * @param perPage Results per page (at most 24) (optional, default to 24L)
+     * @param page Page number; or page with &#x60;cursor&#x60; (optional, default to 1L)
      * @param cursor &#x60;meta.next_cursor&#x60; of the previous page, to get the next one (optional)
      * @param priceMin Minimum price (optional)
      * @param priceMax Maximum price (optional)
@@ -763,7 +763,7 @@ class DepopApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun depopSearchDepopProductsRequestConfig(query: kotlin.String, market: kotlin.String?, perPage: kotlin.Int?, page: kotlin.Int?, cursor: kotlin.String?, priceMin: java.math.BigDecimal?, priceMax: java.math.BigDecimal?, brands: kotlin.String?, colours: kotlin.String?, sizes: kotlin.String?, conditions: kotlin.String?, gender: kotlin.String?, sort: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun depopSearchDepopProductsRequestConfig(query: kotlin.String, market: kotlin.String?, perPage: kotlin.Long?, page: kotlin.Long?, cursor: kotlin.String?, priceMin: kotlin.Double?, priceMax: kotlin.Double?, brands: kotlin.String?, colours: kotlin.String?, sizes: kotlin.String?, conditions: kotlin.String?, gender: kotlin.String?, sort: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {

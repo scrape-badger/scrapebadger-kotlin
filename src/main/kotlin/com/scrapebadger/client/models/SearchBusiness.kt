@@ -57,7 +57,7 @@ data class SearchBusiness (
     val trustpilotUrl: kotlin.String,
 
     @Json(name = "review_count")
-    val reviewCount: kotlin.Int,
+    val reviewCount: kotlin.Long,
 
     @Json(name = "is_verified")
     val isVerified: kotlin.Boolean,
@@ -75,10 +75,10 @@ data class SearchBusiness (
     val logoUrl: kotlin.String? = null,
 
     @Json(name = "trust_score")
-    val trustScore: java.math.BigDecimal? = null,
+    val trustScore: kotlin.Double? = null,
 
     @Json(name = "stars")
-    val stars: java.math.BigDecimal? = null,
+    val stars: kotlin.Double? = null,
 
     @Json(name = "country_code")
     val countryCode: kotlin.String? = null,

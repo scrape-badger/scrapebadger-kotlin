@@ -8,10 +8,10 @@
 | **monitorId** | **kotlin.String** |  |  |
 | **monitorName** | **kotlin.String** |  |  |
 | **billedAt** | [**java.time.OffsetDateTime**](java.time.OffsetDateTime.md) |  |  |
-| **numAccounts** | **kotlin.Int** |  |  |
-| **creditsDeducted** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  |
+| **numAccounts** | **kotlin.Long** |  |  |
+| **creditsDeducted** | **kotlin.Double** |  |  |
 | **tierLabel** | **kotlin.String** |  |  |
-| **rateApplied** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  |
+| **rateApplied** | **kotlin.Double** |  |  |
 
 
 

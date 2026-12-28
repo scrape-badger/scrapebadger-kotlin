@@ -19,10 +19,7 @@ import io.kotlintest.shouldBe
 import io.kotlintest.specs.ShouldSpec
 
 import com.scrapebadger.client.models.PortalApiRoutersV1AsosSearchResponse
-import com.scrapebadger.client.models.Categoryname
-import com.scrapebadger.client.models.NextOffset
 import com.scrapebadger.client.models.Product
-import com.scrapebadger.client.models.Searchterm
 
 class PortalApiRoutersV1AsosSearchResponseTest : ShouldSpec() {
     init {

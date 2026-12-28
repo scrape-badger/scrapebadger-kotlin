@@ -4,13 +4,13 @@
 ## Properties
 | Name | Type | Description | Notes |
 | ------------ | ------------- | ------------- | ------------- |
-| **id** | **kotlin.Int** |  |  |
+| **id** | **kotlin.Long** |  |  |
 | **login** | **kotlin.String** |  |  [optional] |
 | **photoUrl** | **kotlin.String** |  |  [optional] |
 | **business** | **kotlin.Boolean** |  |  [optional] |
-| **feedbackCount** | **kotlin.Int** |  |  [optional] |
-| **feedbackReputation** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  [optional] |
-| **itemCount** | **kotlin.Int** |  |  [optional] |
+| **feedbackCount** | **kotlin.Long** |  |  [optional] |
+| **feedbackReputation** | **kotlin.Double** |  |  [optional] |
+| **itemCount** | **kotlin.Long** |  |  [optional] |
 | **location** | **kotlin.String** |  |  [optional] |
 | **lastSeen** | **kotlin.String** |  |  [optional] |
 | **badges** | **kotlin.collections.List&lt;kotlin.String&gt;** |  |  [optional] |

@@ -30,10 +30,10 @@ import com.squareup.moshi.JsonClass
 data class PortalApiRoutersV1TwitterFilterRulesFilterRulePricingResponse (
 
     @Json(name = "credits_per_empty_call")
-    val creditsPerEmptyCall: java.math.BigDecimal,
+    val creditsPerEmptyCall: kotlin.Double,
 
     @Json(name = "credits_per_tweet_returned")
-    val creditsPerTweetReturned: java.math.BigDecimal
+    val creditsPerTweetReturned: kotlin.Double
 
 ) {
 

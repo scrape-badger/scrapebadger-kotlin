@@ -41,7 +41,7 @@ data class GitHubAchievement (
     val link: kotlin.String? = null,
 
     @Json(name = "count")
-    val count: kotlin.Int? = null
+    val count: kotlin.Long? = null
 
 ) : kotlin.collections.HashMap<String, kotlin.Any>() {
 

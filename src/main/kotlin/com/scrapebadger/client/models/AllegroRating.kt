@@ -76,13 +76,13 @@ data class AllegroRating (
     val createdAt: kotlin.String,
 
     @Json(name = "created_utc")
-    val createdUtc: java.math.BigDecimal,
+    val createdUtc: kotlin.Double,
 
     @Json(name = "updated_at")
     val updatedAt: kotlin.String?,
 
     @Json(name = "updated_utc")
-    val updatedUtc: java.math.BigDecimal?,
+    val updatedUtc: kotlin.Double?,
 
     @Json(name = "translated_comment")
     val translatedComment: kotlin.String? = "",
@@ -97,7 +97,7 @@ data class AllegroRating (
     val editedAt: kotlin.String? = null,
 
     @Json(name = "edited_utc")
-    val editedUtc: java.math.BigDecimal? = null,
+    val editedUtc: kotlin.Double? = null,
 
     @Json(name = "exclusion_code")
     val exclusionCode: kotlin.String? = "",

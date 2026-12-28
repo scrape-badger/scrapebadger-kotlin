@@ -64,7 +64,7 @@ data class SubscriptionInfo (
     val cancelEffectiveAt: java.time.OffsetDateTime? = null,
 
     @Json(name = "monthly_credits")
-    val monthlyCredits: kotlin.Int? = 0,
+    val monthlyCredits: kotlin.Long? = 0L,
 
     @Json(name = "pending_plan_code")
     val pendingPlanCode: kotlin.String? = null,

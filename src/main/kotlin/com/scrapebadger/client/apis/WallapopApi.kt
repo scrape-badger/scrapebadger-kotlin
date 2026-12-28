@@ -67,7 +67,7 @@ class WallapopApi(basePath: kotlin.String = defaultBasePath, client: Call.Factor
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun wallapopAutocomplete(query: kotlin.String, market: kotlin.String? = "es", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun wallapopAutocomplete(query: kotlin.String, market: kotlin.String? = "es", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = wallapopAutocompleteWithHttpInfo(query = query, market = market, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -103,7 +103,7 @@ class WallapopApi(basePath: kotlin.String = defaultBasePath, client: Call.Factor
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun wallapopAutocompleteWithHttpInfo(query: kotlin.String, market: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun wallapopAutocompleteWithHttpInfo(query: kotlin.String, market: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = wallapopAutocompleteRequestConfig(query = query, market = market, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -125,7 +125,7 @@ class WallapopApi(basePath: kotlin.String = defaultBasePath, client: Call.Factor
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun wallapopAutocompleteRequestConfig(query: kotlin.String, market: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun wallapopAutocompleteRequestConfig(query: kotlin.String, market: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -183,7 +183,7 @@ class WallapopApi(basePath: kotlin.String = defaultBasePath, client: Call.Factor
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun wallapopGetListingDetail(itemId: kotlin.String, market: kotlin.String? = "es", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun wallapopGetListingDetail(itemId: kotlin.String, market: kotlin.String? = "es", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = wallapopGetListingDetailWithHttpInfo(itemId = itemId, market = market, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -219,7 +219,7 @@ class WallapopApi(basePath: kotlin.String = defaultBasePath, client: Call.Factor
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun wallapopGetListingDetailWithHttpInfo(itemId: kotlin.String, market: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun wallapopGetListingDetailWithHttpInfo(itemId: kotlin.String, market: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = wallapopGetListingDetailRequestConfig(itemId = itemId, market = market, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -241,7 +241,7 @@ class WallapopApi(basePath: kotlin.String = defaultBasePath, client: Call.Factor
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun wallapopGetListingDetailRequestConfig(itemId: kotlin.String, market: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun wallapopGetListingDetailRequestConfig(itemId: kotlin.String, market: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -299,7 +299,7 @@ class WallapopApi(basePath: kotlin.String = defaultBasePath, client: Call.Factor
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun wallapopGetUserListings(userId: kotlin.String, market: kotlin.String? = "es", nextPage: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun wallapopGetUserListings(userId: kotlin.String, market: kotlin.String? = "es", nextPage: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = wallapopGetUserListingsWithHttpInfo(userId = userId, market = market, nextPage = nextPage, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -336,7 +336,7 @@ class WallapopApi(basePath: kotlin.String = defaultBasePath, client: Call.Factor
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun wallapopGetUserListingsWithHttpInfo(userId: kotlin.String, market: kotlin.String?, nextPage: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun wallapopGetUserListingsWithHttpInfo(userId: kotlin.String, market: kotlin.String?, nextPage: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = wallapopGetUserListingsRequestConfig(userId = userId, market = market, nextPage = nextPage, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -359,7 +359,7 @@ class WallapopApi(basePath: kotlin.String = defaultBasePath, client: Call.Factor
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun wallapopGetUserListingsRequestConfig(userId: kotlin.String, market: kotlin.String?, nextPage: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun wallapopGetUserListingsRequestConfig(userId: kotlin.String, market: kotlin.String?, nextPage: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -419,7 +419,7 @@ class WallapopApi(basePath: kotlin.String = defaultBasePath, client: Call.Factor
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun wallapopGetUserProfile(userId: kotlin.String, market: kotlin.String? = "es", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun wallapopGetUserProfile(userId: kotlin.String, market: kotlin.String? = "es", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = wallapopGetUserProfileWithHttpInfo(userId = userId, market = market, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -455,7 +455,7 @@ class WallapopApi(basePath: kotlin.String = defaultBasePath, client: Call.Factor
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun wallapopGetUserProfileWithHttpInfo(userId: kotlin.String, market: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun wallapopGetUserProfileWithHttpInfo(userId: kotlin.String, market: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = wallapopGetUserProfileRequestConfig(userId = userId, market = market, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -477,7 +477,7 @@ class WallapopApi(basePath: kotlin.String = defaultBasePath, client: Call.Factor
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun wallapopGetUserProfileRequestConfig(userId: kotlin.String, market: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun wallapopGetUserProfileRequestConfig(userId: kotlin.String, market: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -535,7 +535,7 @@ class WallapopApi(basePath: kotlin.String = defaultBasePath, client: Call.Factor
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun wallapopGetUserReviews(userId: kotlin.String, market: kotlin.String? = "es", nextPage: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun wallapopGetUserReviews(userId: kotlin.String, market: kotlin.String? = "es", nextPage: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = wallapopGetUserReviewsWithHttpInfo(userId = userId, market = market, nextPage = nextPage, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -572,7 +572,7 @@ class WallapopApi(basePath: kotlin.String = defaultBasePath, client: Call.Factor
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun wallapopGetUserReviewsWithHttpInfo(userId: kotlin.String, market: kotlin.String?, nextPage: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun wallapopGetUserReviewsWithHttpInfo(userId: kotlin.String, market: kotlin.String?, nextPage: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = wallapopGetUserReviewsRequestConfig(userId = userId, market = market, nextPage = nextPage, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -595,7 +595,7 @@ class WallapopApi(basePath: kotlin.String = defaultBasePath, client: Call.Factor
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun wallapopGetUserReviewsRequestConfig(userId: kotlin.String, market: kotlin.String?, nextPage: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun wallapopGetUserReviewsRequestConfig(userId: kotlin.String, market: kotlin.String?, nextPage: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -654,7 +654,7 @@ class WallapopApi(basePath: kotlin.String = defaultBasePath, client: Call.Factor
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun wallapopListCategories(market: kotlin.String? = "es", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun wallapopListCategories(market: kotlin.String? = "es", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = wallapopListCategoriesWithHttpInfo(market = market, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -689,7 +689,7 @@ class WallapopApi(basePath: kotlin.String = defaultBasePath, client: Call.Factor
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun wallapopListCategoriesWithHttpInfo(market: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun wallapopListCategoriesWithHttpInfo(market: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = wallapopListCategoriesRequestConfig(market = market, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -710,7 +710,7 @@ class WallapopApi(basePath: kotlin.String = defaultBasePath, client: Call.Factor
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun wallapopListCategoriesRequestConfig(market: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun wallapopListCategoriesRequestConfig(market: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -770,7 +770,7 @@ class WallapopApi(basePath: kotlin.String = defaultBasePath, client: Call.Factor
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun wallapopListFilterOptions(filterId: kotlin.String, categoryId: kotlin.Int? = null, subcategoryIds: kotlin.String? = null, query: kotlin.String? = null, market: kotlin.String? = "es", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun wallapopListFilterOptions(filterId: kotlin.String, categoryId: kotlin.Long? = null, subcategoryIds: kotlin.String? = null, query: kotlin.String? = null, market: kotlin.String? = "es", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = wallapopListFilterOptionsWithHttpInfo(filterId = filterId, categoryId = categoryId, subcategoryIds = subcategoryIds, query = query, market = market, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -809,7 +809,7 @@ class WallapopApi(basePath: kotlin.String = defaultBasePath, client: Call.Factor
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun wallapopListFilterOptionsWithHttpInfo(filterId: kotlin.String, categoryId: kotlin.Int?, subcategoryIds: kotlin.String?, query: kotlin.String?, market: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun wallapopListFilterOptionsWithHttpInfo(filterId: kotlin.String, categoryId: kotlin.Long?, subcategoryIds: kotlin.String?, query: kotlin.String?, market: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = wallapopListFilterOptionsRequestConfig(filterId = filterId, categoryId = categoryId, subcategoryIds = subcategoryIds, query = query, market = market, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -834,7 +834,7 @@ class WallapopApi(basePath: kotlin.String = defaultBasePath, client: Call.Factor
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun wallapopListFilterOptionsRequestConfig(filterId: kotlin.String, categoryId: kotlin.Int?, subcategoryIds: kotlin.String?, query: kotlin.String?, market: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun wallapopListFilterOptionsRequestConfig(filterId: kotlin.String, categoryId: kotlin.Long?, subcategoryIds: kotlin.String?, query: kotlin.String?, market: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -898,7 +898,7 @@ class WallapopApi(basePath: kotlin.String = defaultBasePath, client: Call.Factor
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun wallapopListMarkets(prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun wallapopListMarkets(prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = wallapopListMarketsWithHttpInfo(prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -932,7 +932,7 @@ class WallapopApi(basePath: kotlin.String = defaultBasePath, client: Call.Factor
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun wallapopListMarketsWithHttpInfo(prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun wallapopListMarketsWithHttpInfo(prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = wallapopListMarketsRequestConfig(prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -952,7 +952,7 @@ class WallapopApi(basePath: kotlin.String = defaultBasePath, client: Call.Factor
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun wallapopListMarketsRequestConfig(prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun wallapopListMarketsRequestConfig(prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -1008,7 +1008,7 @@ class WallapopApi(basePath: kotlin.String = defaultBasePath, client: Call.Factor
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun wallapopListSearchFilters(categoryId: kotlin.Int? = null, subcategoryIds: kotlin.String? = null, query: kotlin.String? = null, market: kotlin.String? = "es", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun wallapopListSearchFilters(categoryId: kotlin.Long? = null, subcategoryIds: kotlin.String? = null, query: kotlin.String? = null, market: kotlin.String? = "es", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = wallapopListSearchFiltersWithHttpInfo(categoryId = categoryId, subcategoryIds = subcategoryIds, query = query, market = market, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -1046,7 +1046,7 @@ class WallapopApi(basePath: kotlin.String = defaultBasePath, client: Call.Factor
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun wallapopListSearchFiltersWithHttpInfo(categoryId: kotlin.Int?, subcategoryIds: kotlin.String?, query: kotlin.String?, market: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun wallapopListSearchFiltersWithHttpInfo(categoryId: kotlin.Long?, subcategoryIds: kotlin.String?, query: kotlin.String?, market: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = wallapopListSearchFiltersRequestConfig(categoryId = categoryId, subcategoryIds = subcategoryIds, query = query, market = market, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -1070,7 +1070,7 @@ class WallapopApi(basePath: kotlin.String = defaultBasePath, client: Call.Factor
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun wallapopListSearchFiltersRequestConfig(categoryId: kotlin.Int?, subcategoryIds: kotlin.String?, query: kotlin.String?, market: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun wallapopListSearchFiltersRequestConfig(categoryId: kotlin.Long?, subcategoryIds: kotlin.String?, query: kotlin.String?, market: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -1215,7 +1215,7 @@ class WallapopApi(basePath: kotlin.String = defaultBasePath, client: Call.Factor
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun wallapopSearchListings(query: kotlin.String? = null, market: kotlin.String? = "es", latitude: java.math.BigDecimal? = null, longitude: java.math.BigDecimal? = null, distanceKm: kotlin.Int? = null, categoryId: kotlin.Int? = null, subcategoryIds: kotlin.String? = null, minPrice: java.math.BigDecimal? = null, maxPrice: java.math.BigDecimal? = null, condition: kotlin.String? = null, brand: kotlin.String? = null, model: kotlin.String? = null, color: kotlin.String? = null, timeFilter: TimeFilterWallapopSearchListings? = null, shippable: kotlin.Boolean? = false, hasWarranty: kotlin.Boolean? = false, refurbished: kotlin.Boolean? = false, minYear: kotlin.Int? = null, maxYear: kotlin.Int? = null, minKm: kotlin.Int? = null, maxKm: kotlin.Int? = null, gearbox: GearboxWallapopSearchListings? = null, minHorsepower: kotlin.Int? = null, maxHorsepower: kotlin.Int? = null, orderBy: OrderByWallapopSearchListings? = OrderByWallapopSearchListings.most_relevance, nextPage: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun wallapopSearchListings(query: kotlin.String? = null, market: kotlin.String? = "es", latitude: kotlin.Double? = null, longitude: kotlin.Double? = null, distanceKm: kotlin.Long? = null, categoryId: kotlin.Long? = null, subcategoryIds: kotlin.String? = null, minPrice: kotlin.Double? = null, maxPrice: kotlin.Double? = null, condition: kotlin.String? = null, brand: kotlin.String? = null, model: kotlin.String? = null, color: kotlin.String? = null, timeFilter: TimeFilterWallapopSearchListings? = null, shippable: kotlin.Boolean? = false, hasWarranty: kotlin.Boolean? = false, refurbished: kotlin.Boolean? = false, minYear: kotlin.Long? = null, maxYear: kotlin.Long? = null, minKm: kotlin.Long? = null, maxKm: kotlin.Long? = null, gearbox: GearboxWallapopSearchListings? = null, minHorsepower: kotlin.Long? = null, maxHorsepower: kotlin.Long? = null, orderBy: OrderByWallapopSearchListings? = OrderByWallapopSearchListings.most_relevance, nextPage: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = wallapopSearchListingsWithHttpInfo(query = query, market = market, latitude = latitude, longitude = longitude, distanceKm = distanceKm, categoryId = categoryId, subcategoryIds = subcategoryIds, minPrice = minPrice, maxPrice = maxPrice, condition = condition, brand = brand, model = model, color = color, timeFilter = timeFilter, shippable = shippable, hasWarranty = hasWarranty, refurbished = refurbished, minYear = minYear, maxYear = maxYear, minKm = minKm, maxKm = maxKm, gearbox = gearbox, minHorsepower = minHorsepower, maxHorsepower = maxHorsepower, orderBy = orderBy, nextPage = nextPage, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -1275,7 +1275,7 @@ class WallapopApi(basePath: kotlin.String = defaultBasePath, client: Call.Factor
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun wallapopSearchListingsWithHttpInfo(query: kotlin.String?, market: kotlin.String?, latitude: java.math.BigDecimal?, longitude: java.math.BigDecimal?, distanceKm: kotlin.Int?, categoryId: kotlin.Int?, subcategoryIds: kotlin.String?, minPrice: java.math.BigDecimal?, maxPrice: java.math.BigDecimal?, condition: kotlin.String?, brand: kotlin.String?, model: kotlin.String?, color: kotlin.String?, timeFilter: TimeFilterWallapopSearchListings?, shippable: kotlin.Boolean?, hasWarranty: kotlin.Boolean?, refurbished: kotlin.Boolean?, minYear: kotlin.Int?, maxYear: kotlin.Int?, minKm: kotlin.Int?, maxKm: kotlin.Int?, gearbox: GearboxWallapopSearchListings?, minHorsepower: kotlin.Int?, maxHorsepower: kotlin.Int?, orderBy: OrderByWallapopSearchListings?, nextPage: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun wallapopSearchListingsWithHttpInfo(query: kotlin.String?, market: kotlin.String?, latitude: kotlin.Double?, longitude: kotlin.Double?, distanceKm: kotlin.Long?, categoryId: kotlin.Long?, subcategoryIds: kotlin.String?, minPrice: kotlin.Double?, maxPrice: kotlin.Double?, condition: kotlin.String?, brand: kotlin.String?, model: kotlin.String?, color: kotlin.String?, timeFilter: TimeFilterWallapopSearchListings?, shippable: kotlin.Boolean?, hasWarranty: kotlin.Boolean?, refurbished: kotlin.Boolean?, minYear: kotlin.Long?, maxYear: kotlin.Long?, minKm: kotlin.Long?, maxKm: kotlin.Long?, gearbox: GearboxWallapopSearchListings?, minHorsepower: kotlin.Long?, maxHorsepower: kotlin.Long?, orderBy: OrderByWallapopSearchListings?, nextPage: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = wallapopSearchListingsRequestConfig(query = query, market = market, latitude = latitude, longitude = longitude, distanceKm = distanceKm, categoryId = categoryId, subcategoryIds = subcategoryIds, minPrice = minPrice, maxPrice = maxPrice, condition = condition, brand = brand, model = model, color = color, timeFilter = timeFilter, shippable = shippable, hasWarranty = hasWarranty, refurbished = refurbished, minYear = minYear, maxYear = maxYear, minKm = minKm, maxKm = maxKm, gearbox = gearbox, minHorsepower = minHorsepower, maxHorsepower = maxHorsepower, orderBy = orderBy, nextPage = nextPage, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -1321,7 +1321,7 @@ class WallapopApi(basePath: kotlin.String = defaultBasePath, client: Call.Factor
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun wallapopSearchListingsRequestConfig(query: kotlin.String?, market: kotlin.String?, latitude: java.math.BigDecimal?, longitude: java.math.BigDecimal?, distanceKm: kotlin.Int?, categoryId: kotlin.Int?, subcategoryIds: kotlin.String?, minPrice: java.math.BigDecimal?, maxPrice: java.math.BigDecimal?, condition: kotlin.String?, brand: kotlin.String?, model: kotlin.String?, color: kotlin.String?, timeFilter: TimeFilterWallapopSearchListings?, shippable: kotlin.Boolean?, hasWarranty: kotlin.Boolean?, refurbished: kotlin.Boolean?, minYear: kotlin.Int?, maxYear: kotlin.Int?, minKm: kotlin.Int?, maxKm: kotlin.Int?, gearbox: GearboxWallapopSearchListings?, minHorsepower: kotlin.Int?, maxHorsepower: kotlin.Int?, orderBy: OrderByWallapopSearchListings?, nextPage: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun wallapopSearchListingsRequestConfig(query: kotlin.String?, market: kotlin.String?, latitude: kotlin.Double?, longitude: kotlin.Double?, distanceKm: kotlin.Long?, categoryId: kotlin.Long?, subcategoryIds: kotlin.String?, minPrice: kotlin.Double?, maxPrice: kotlin.Double?, condition: kotlin.String?, brand: kotlin.String?, model: kotlin.String?, color: kotlin.String?, timeFilter: TimeFilterWallapopSearchListings?, shippable: kotlin.Boolean?, hasWarranty: kotlin.Boolean?, refurbished: kotlin.Boolean?, minYear: kotlin.Long?, maxYear: kotlin.Long?, minKm: kotlin.Long?, maxKm: kotlin.Long?, gearbox: GearboxWallapopSearchListings?, minHorsepower: kotlin.Long?, maxHorsepower: kotlin.Long?, orderBy: OrderByWallapopSearchListings?, nextPage: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {

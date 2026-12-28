@@ -255,7 +255,7 @@ class AccountApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
     /**
      * Webhook deliveries
      * This account&#39;s async-request webhook deliveries of the last 24 h, newest first. Free. Needs a full-access API key, like the webhook secret: a trial key gets &#x60;403 trial_not_allowed&#x60;, a key restricted to some APIs &#x60;403 full_access_required&#x60;.
-     * @param limit How many deliveries to return (1-200). (optional, default to 50)
+     * @param limit How many deliveries to return (1-200). (optional, default to 50L)
      * @return WebhookDeliveries
      * @throws IllegalStateException If the request is not correctly configured
      * @throws IOException Rethrows the OkHttp execute method exception
@@ -265,7 +265,7 @@ class AccountApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun accountWebhookDeliveries(limit: kotlin.Int? = 50) : WebhookDeliveries {
+    fun accountWebhookDeliveries(limit: kotlin.Long? = 50L) : WebhookDeliveries {
         val localVarResponse = accountWebhookDeliveriesWithHttpInfo(limit = limit)
 
         return when (localVarResponse.responseType) {
@@ -286,14 +286,14 @@ class AccountApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
     /**
      * Webhook deliveries
      * This account&#39;s async-request webhook deliveries of the last 24 h, newest first. Free. Needs a full-access API key, like the webhook secret: a trial key gets &#x60;403 trial_not_allowed&#x60;, a key restricted to some APIs &#x60;403 full_access_required&#x60;.
-     * @param limit How many deliveries to return (1-200). (optional, default to 50)
+     * @param limit How many deliveries to return (1-200). (optional, default to 50L)
      * @return ApiResponse<WebhookDeliveries?>
      * @throws IllegalStateException If the request is not correctly configured
      * @throws IOException Rethrows the OkHttp execute method exception
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun accountWebhookDeliveriesWithHttpInfo(limit: kotlin.Int?) : ApiResponse<WebhookDeliveries?> {
+    fun accountWebhookDeliveriesWithHttpInfo(limit: kotlin.Long?) : ApiResponse<WebhookDeliveries?> {
         val localVariableConfig = accountWebhookDeliveriesRequestConfig(limit = limit)
 
         return request<Unit, WebhookDeliveries>(
@@ -304,10 +304,10 @@ class AccountApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
     /**
      * To obtain the request config of the operation accountWebhookDeliveries
      *
-     * @param limit How many deliveries to return (1-200). (optional, default to 50)
+     * @param limit How many deliveries to return (1-200). (optional, default to 50L)
      * @return RequestConfig
      */
-    fun accountWebhookDeliveriesRequestConfig(limit: kotlin.Int?) : RequestConfig<Unit> {
+    fun accountWebhookDeliveriesRequestConfig(limit: kotlin.Long?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {

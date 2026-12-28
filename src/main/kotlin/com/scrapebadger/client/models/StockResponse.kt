@@ -38,7 +38,7 @@ data class StockResponse (
     val products: kotlin.collections.List<StockProduct>,
 
     @Json(name = "missing_product_ids")
-    val missingProductIds: kotlin.collections.List<kotlin.Int>? = null
+    val missingProductIds: kotlin.collections.List<kotlin.Long>? = null
 
 ) : kotlin.collections.HashMap<String, kotlin.Any>() {
 

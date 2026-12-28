@@ -53,7 +53,7 @@ class AccountApiTest : ShouldSpec() {
         // to test accountWebhookDeliveries
         should("test accountWebhookDeliveries") {
             // uncomment below to test accountWebhookDeliveries
-            //val limit : kotlin.Int = 56 // kotlin.Int | How many deliveries to return (1-200).
+            //val limit : kotlin.Long = 789 // kotlin.Long | How many deliveries to return (1-200).
             //val result : WebhookDeliveries = apiInstance.accountWebhookDeliveries(limit)
             //result shouldBe ("TODO")
         }

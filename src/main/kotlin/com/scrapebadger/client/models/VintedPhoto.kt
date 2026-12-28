@@ -35,7 +35,7 @@ import com.squareup.moshi.JsonClass
 data class VintedPhoto (
 
     @Json(name = "id")
-    val id: kotlin.Int,
+    val id: kotlin.Long,
 
     @Json(name = "url")
     val url: kotlin.String,
@@ -47,10 +47,10 @@ data class VintedPhoto (
     val isMain: kotlin.Boolean? = false,
 
     @Json(name = "width")
-    val width: kotlin.Int? = null,
+    val width: kotlin.Long? = null,
 
     @Json(name = "height")
-    val height: kotlin.Int? = null,
+    val height: kotlin.Long? = null,
 
     @Json(name = "full_size_url")
     val fullSizeUrl: kotlin.String? = null

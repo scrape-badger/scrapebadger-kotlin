@@ -48,23 +48,23 @@ data class WebhookDelivery (
     val state: WebhookDelivery.State,
 
     @Json(name = "attempts")
-    val attempts: kotlin.Int,
+    val attempts: kotlin.Long,
 
     /* Unix time the call was submitted. */
     @Json(name = "created_at")
-    val createdAt: kotlin.Int,
+    val createdAt: kotlin.Long,
 
     @Json(name = "callback_host")
     val callbackHost: kotlin.String,
 
     @Json(name = "last_status")
-    val lastStatus: kotlin.Int? = null,
+    val lastStatus: kotlin.Long? = null,
 
     @Json(name = "last_error")
     val lastError: kotlin.String? = null,
 
     @Json(name = "delivered_at")
-    val deliveredAt: kotlin.Int? = null
+    val deliveredAt: kotlin.Long? = null
 
 ) {
 

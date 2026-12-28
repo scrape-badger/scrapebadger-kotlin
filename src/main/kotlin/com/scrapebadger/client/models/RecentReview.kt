@@ -36,7 +36,7 @@ data class RecentReview (
     val id: kotlin.String,
 
     @Json(name = "rating")
-    val rating: kotlin.Int,
+    val rating: kotlin.Long,
 
     @Json(name = "text")
     val text: kotlin.String,

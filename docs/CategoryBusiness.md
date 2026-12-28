@@ -8,14 +8,14 @@
 | **name** | **kotlin.String** |  |  |
 | **domain** | **kotlin.String** |  |  |
 | **trustpilotUrl** | **kotlin.String** |  |  |
-| **reviewCount** | **kotlin.Int** |  |  |
+| **reviewCount** | **kotlin.Long** |  |  |
 | **location** | [**Location**](Location.md) |  |  |
 | **categories** | [**kotlin.collections.List&lt;Category&gt;**](Category.md) |  |  |
 | **recentReviews** | [**kotlin.collections.List&lt;RecentReview&gt;**](RecentReview.md) |  |  |
 | **websiteUrl** | **kotlin.String** |  |  [optional] |
 | **logoUrl** | **kotlin.String** |  |  [optional] |
-| **trustScore** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  [optional] |
-| **stars** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  [optional] |
+| **trustScore** | **kotlin.Double** |  |  [optional] |
+| **stars** | **kotlin.Double** |  |  [optional] |
 | **phone** | **kotlin.String** |  |  [optional] |
 | **email** | **kotlin.String** |  |  [optional] |
 

@@ -44,16 +44,16 @@ data class SimilarBusiness (
     val domain: kotlin.String,
 
     @Json(name = "review_count")
-    val reviewCount: kotlin.Int,
+    val reviewCount: kotlin.Long,
 
     @Json(name = "logo_url")
     val logoUrl: kotlin.String? = null,
 
     @Json(name = "trust_score")
-    val trustScore: java.math.BigDecimal? = null,
+    val trustScore: kotlin.Double? = null,
 
     @Json(name = "stars")
-    val stars: java.math.BigDecimal? = null
+    val stars: kotlin.Double? = null
 
 ) : kotlin.collections.HashMap<String, kotlin.Any>() {
 

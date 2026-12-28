@@ -35,7 +35,7 @@ import com.squareup.moshi.JsonClass
 data class VintedBrand (
 
     @Json(name = "id")
-    val id: kotlin.Int,
+    val id: kotlin.Long,
 
     @Json(name = "title")
     val title: kotlin.String,
@@ -44,10 +44,10 @@ data class VintedBrand (
     val slug: kotlin.String,
 
     @Json(name = "item_count")
-    val itemCount: kotlin.Int? = 0,
+    val itemCount: kotlin.Long? = 0L,
 
     @Json(name = "favourite_count")
-    val favouriteCount: kotlin.Int? = 0,
+    val favouriteCount: kotlin.Long? = 0L,
 
     @Json(name = "is_luxury")
     val isLuxury: kotlin.Boolean? = false,

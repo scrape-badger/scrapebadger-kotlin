@@ -40,10 +40,10 @@ data class FilterRuleCreate (
     val query: kotlin.String,
 
     @Json(name = "interval_seconds")
-    val intervalSeconds: java.math.BigDecimal,
+    val intervalSeconds: kotlin.Double,
 
     @Json(name = "max_results_per_poll")
-    val maxResultsPerPoll: kotlin.Int? = 20,
+    val maxResultsPerPoll: kotlin.Long? = 20L,
 
     @Json(name = "webhook_url")
     val webhookUrl: kotlin.String? = null,

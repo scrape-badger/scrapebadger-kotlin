@@ -7,7 +7,7 @@
 | **type** | **kotlin.String** |  |  |
 | **summary** | **kotlin.String** |  |  |
 | **rows** | [**kotlin.collections.List&lt;GitHubActivityRow&gt;**](GitHubActivityRow.md) |  |  |
-| **count** | **kotlin.Int** |  |  [optional] |
+| **count** | **kotlin.Long** |  |  [optional] |
 
 
 

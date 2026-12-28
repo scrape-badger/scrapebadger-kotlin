@@ -13,7 +13,7 @@
 | **url** | **kotlin.String** |  |  |
 | **completionText** | **kotlin.String** |  |  [optional] |
 | **imageSize** | **kotlin.String** |  |  [optional] |
-| **imageAspect** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  [optional] |
+| **imageAspect** | **kotlin.Double** |  |  [optional] |
 
 
 

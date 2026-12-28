@@ -6,9 +6,9 @@
 | ------------ | ------------- | ------------- | ------------- |
 | **query** | **kotlin.String** |  |  |
 | **country** | **kotlin.String** |  |  |
-| **page** | **kotlin.Int** |  |  |
-| **totalPages** | **kotlin.Int** |  |  |
-| **totalResults** | **kotlin.Int** |  |  |
+| **page** | **kotlin.Long** |  |  |
+| **totalPages** | **kotlin.Long** |  |  |
+| **totalResults** | **kotlin.Long** |  |  |
 | **hasMore** | **kotlin.Boolean** |  |  |
 | **businesses** | [**kotlin.collections.List&lt;SearchBusiness&gt;**](SearchBusiness.md) |  |  |
 

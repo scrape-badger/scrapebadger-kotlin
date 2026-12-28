@@ -41,7 +41,7 @@ data class GitHubRepositoryAccount (
     val link: kotlin.String? = null,
 
     @Json(name = "id")
-    val id: kotlin.Int? = null,
+    val id: kotlin.Long? = null,
 
     @Json(name = "avatar_url")
     val avatarUrl: kotlin.String? = null,

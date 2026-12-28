@@ -4,7 +4,7 @@
 ## Properties
 | Name | Type | Description | Notes |
 | ------------ | ------------- | ------------- | ------------- |
-| **loc** | [**kotlin.collections.List&lt;ValidationErrorLocInner&gt;**](ValidationErrorLocInner.md) |  |  |
+| **loc** | [**kotlin.collections.List&lt;kotlin.Any&gt;**](kotlin.Any.md) |  |  |
 | **msg** | **kotlin.String** |  |  |
 | **type** | **kotlin.String** |  |  |
 

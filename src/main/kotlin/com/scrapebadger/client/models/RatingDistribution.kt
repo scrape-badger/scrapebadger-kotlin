@@ -33,19 +33,19 @@ import com.squareup.moshi.JsonClass
 data class RatingDistribution (
 
     @Json(name = "one")
-    val one: kotlin.Int,
+    val one: kotlin.Long,
 
     @Json(name = "two")
-    val two: kotlin.Int,
+    val two: kotlin.Long,
 
     @Json(name = "three")
-    val three: kotlin.Int,
+    val three: kotlin.Long,
 
     @Json(name = "four")
-    val four: kotlin.Int,
+    val four: kotlin.Long,
 
     @Json(name = "five")
-    val five: kotlin.Int
+    val five: kotlin.Long
 
 ) : kotlin.collections.HashMap<String, kotlin.Any>() {
 

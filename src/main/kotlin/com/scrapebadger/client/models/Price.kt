@@ -54,7 +54,7 @@ data class Price (
     val isOutletPrice: kotlin.Boolean? = false,
 
     @Json(name = "discountPercentage")
-    val discountPercentage: java.math.BigDecimal? = null
+    val discountPercentage: kotlin.Double? = null
 
 ) : kotlin.collections.HashMap<String, kotlin.Any>() {
 

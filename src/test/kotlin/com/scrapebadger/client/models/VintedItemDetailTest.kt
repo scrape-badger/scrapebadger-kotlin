@@ -131,13 +131,13 @@ class VintedItemDetailTest : ShouldSpec() {
             //modelInstance.contentSource shouldBe ("TODO")
         }
 
-        // to test the property `sellerCountryCode`
+        // to test the property `sellerCountryCode` - Physical country of the seller, ISO-2 upper-case. Populated only when a search requests seller-country enrichment via the seller_country filter.
         should("test sellerCountryCode") {
             // uncomment below to test the property
             //modelInstance.sellerCountryCode shouldBe ("TODO")
         }
 
-        // to test the property `similarityScore`
+        // to test the property `similarityScore` - Visual similarity to the query image, on Vinted's own scale, which has no fixed range and can change without notice. Use it only to rank items within the same response, never against a fixed threshold or across responses. Set only by search_by_image, and only when Vinted ranks the call; null otherwise, which says nothing about the item.
         should("test similarityScore") {
             // uncomment below to test the property
             //modelInstance.similarityScore shouldBe ("TODO")
@@ -269,13 +269,13 @@ class VintedItemDetailTest : ShouldSpec() {
             //modelInstance.category shouldBe ("TODO")
         }
 
-        // to test the property `uploadDate`
+        // to test the property `uploadDate` - Vinted's own 'listed' wording, localised and relative ('9 uur geleden', 'Il y a 2 heures'). Some markets render it with no number at all ('godziny'), so it cannot be parsed into a date -- use uploaded_at.
         should("test uploadDate") {
             // uncomment below to test the property
             //modelInstance.uploadDate shouldBe ("TODO")
         }
 
-        // to test the property `uploadedAt`
+        // to test the property `uploadedAt` - Approximate absolute upload time, ISO 8601 UTC (e.g. '2026-09-23T11:28:44Z'), derived from the earliest photo Vinted timestamps, since the listing itself carries no creation time. It is approximate in both directions: replacing a photo after listing moves it later, and a photo uploaded before publishing can predate the listing by about 30 minutes. Null when Vinted stamps no photo. Item detail only -- search and image search responses carry no photo timestamps.
         should("test uploadedAt") {
             // uncomment below to test the property
             //modelInstance.uploadedAt shouldBe ("TODO")

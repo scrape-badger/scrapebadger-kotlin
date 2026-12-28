@@ -24,7 +24,7 @@ import com.squareup.moshi.JsonClass
  *
  * @param name 
  * @param link 
- * @param repositoryCount 
+ * @param repositoryCount Star lists only: how many repositories the list holds.
  */
 
 
@@ -36,8 +36,9 @@ data class GitHubNamedLink (
     @Json(name = "link")
     val link: kotlin.String,
 
+    /* Star lists only: how many repositories the list holds. */
     @Json(name = "repository_count")
-    val repositoryCount: kotlin.Int? = null
+    val repositoryCount: kotlin.Long? = null
 
 ) : kotlin.collections.HashMap<String, kotlin.Any>() {
 

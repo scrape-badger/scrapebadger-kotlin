@@ -42,7 +42,7 @@ data class GitHubActivityBlock (
     val rows: kotlin.collections.List<GitHubActivityRow>,
 
     @Json(name = "count")
-    val count: kotlin.Int? = null
+    val count: kotlin.Long? = null
 
 ) : kotlin.collections.HashMap<String, kotlin.Any>() {
 

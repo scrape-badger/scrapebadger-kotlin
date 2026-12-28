@@ -34,12 +34,12 @@ import com.squareup.moshi.JsonClass
  * @param title 
  * @param language 
  * @param publishedAt 
- * @param experiencedAt 
+ * @param experiencedAt Date of the experience.
  * @param updatedAt 
- * @param source 
+ * @param source How the review was collected, e.g. Organic, Invitation.
  * @param verificationLevel 
  * @param verificationSource 
- * @param reply 
+ * @param reply The business's public reply.
  */
 
 
@@ -55,10 +55,10 @@ data class Review (
     val text: kotlin.String,
 
     @Json(name = "rating")
-    val rating: kotlin.Int,
+    val rating: kotlin.Long,
 
     @Json(name = "likes")
-    val likes: kotlin.Int,
+    val likes: kotlin.Long,
 
     @Json(name = "is_verified")
     val isVerified: kotlin.Boolean,
@@ -75,12 +75,14 @@ data class Review (
     @Json(name = "published_at")
     val publishedAt: kotlin.String? = null,
 
+    /* Date of the experience. */
     @Json(name = "experienced_at")
     val experiencedAt: kotlin.String? = null,
 
     @Json(name = "updated_at")
     val updatedAt: kotlin.String? = null,
 
+    /* How the review was collected, e.g. Organic, Invitation. */
     @Json(name = "source")
     val source: kotlin.String? = null,
 
@@ -90,6 +92,7 @@ data class Review (
     @Json(name = "verification_source")
     val verificationSource: kotlin.String? = null,
 
+    /* The business's public reply. */
     @Json(name = "reply")
     val reply: Reply? = null
 

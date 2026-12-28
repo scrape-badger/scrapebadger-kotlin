@@ -67,7 +67,7 @@ class RedfinApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun redfinGetAgentProfileListings(url: kotlin.String? = null, agentId: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun redfinGetAgentProfileListings(url: kotlin.String? = null, agentId: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = redfinGetAgentProfileListingsWithHttpInfo(url = url, agentId = agentId, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -103,7 +103,7 @@ class RedfinApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun redfinGetAgentProfileListingsWithHttpInfo(url: kotlin.String?, agentId: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun redfinGetAgentProfileListingsWithHttpInfo(url: kotlin.String?, agentId: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = redfinGetAgentProfileListingsRequestConfig(url = url, agentId = agentId, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -125,7 +125,7 @@ class RedfinApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun redfinGetAgentProfileListingsRequestConfig(url: kotlin.String?, agentId: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun redfinGetAgentProfileListingsRequestConfig(url: kotlin.String?, agentId: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -184,7 +184,7 @@ class RedfinApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun redfinGetPropertyDetail(propertyId: kotlin.String, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun redfinGetPropertyDetail(propertyId: kotlin.String, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = redfinGetPropertyDetailWithHttpInfo(propertyId = propertyId, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -219,7 +219,7 @@ class RedfinApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun redfinGetPropertyDetailWithHttpInfo(propertyId: kotlin.String, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun redfinGetPropertyDetailWithHttpInfo(propertyId: kotlin.String, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = redfinGetPropertyDetailRequestConfig(propertyId = propertyId, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -240,7 +240,7 @@ class RedfinApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun redfinGetPropertyDetailRequestConfig(propertyId: kotlin.String, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun redfinGetPropertyDetailRequestConfig(propertyId: kotlin.String, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -293,7 +293,7 @@ class RedfinApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun redfinGetPropertyDetailByUrl(url: kotlin.String, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun redfinGetPropertyDetailByUrl(url: kotlin.String, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = redfinGetPropertyDetailByUrlWithHttpInfo(url = url, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -328,7 +328,7 @@ class RedfinApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun redfinGetPropertyDetailByUrlWithHttpInfo(url: kotlin.String, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun redfinGetPropertyDetailByUrlWithHttpInfo(url: kotlin.String, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = redfinGetPropertyDetailByUrlRequestConfig(url = url, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -349,7 +349,7 @@ class RedfinApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun redfinGetPropertyDetailByUrlRequestConfig(url: kotlin.String, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun redfinGetPropertyDetailByUrlRequestConfig(url: kotlin.String, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -402,7 +402,7 @@ class RedfinApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun redfinListCoverageMarkets(prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun redfinListCoverageMarkets(prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = redfinListCoverageMarketsWithHttpInfo(prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -436,7 +436,7 @@ class RedfinApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun redfinListCoverageMarketsWithHttpInfo(prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun redfinListCoverageMarketsWithHttpInfo(prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = redfinListCoverageMarketsRequestConfig(prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -456,7 +456,7 @@ class RedfinApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun redfinListCoverageMarketsRequestConfig(prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun redfinListCoverageMarketsRequestConfig(prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -645,7 +645,7 @@ class RedfinApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun redfinRegionAddressSuggestions(query: kotlin.String, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun redfinRegionAddressSuggestions(query: kotlin.String, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = redfinRegionAddressSuggestionsWithHttpInfo(query = query, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -680,7 +680,7 @@ class RedfinApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun redfinRegionAddressSuggestionsWithHttpInfo(query: kotlin.String, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun redfinRegionAddressSuggestionsWithHttpInfo(query: kotlin.String, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = redfinRegionAddressSuggestionsRequestConfig(query = query, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -701,7 +701,7 @@ class RedfinApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun redfinRegionAddressSuggestionsRequestConfig(query: kotlin.String, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun redfinRegionAddressSuggestionsRequestConfig(query: kotlin.String, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -739,7 +739,7 @@ class RedfinApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * Search properties
      * Search Redfin homes for sale: active and coming-soon listings.  There is no status filter: rentals and sold homes are not returned.
      * @param location City/state, ZIP, address or neighborhood
-     * @param page  (optional, default to 1)
+     * @param page  (optional, default to 1L)
      * @param sort relevant|newest|price_high_to_low|price_low_to_high|square_feet|lot_size|price_per_sqft|beds|baths (optional)
      * @param priceMin  (optional)
      * @param priceMax  (optional)
@@ -773,7 +773,7 @@ class RedfinApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun redfinSearchProperties(location: kotlin.String, page: kotlin.Int? = 1, sort: kotlin.String? = null, priceMin: kotlin.Int? = null, priceMax: kotlin.Int? = null, bedsMin: kotlin.Int? = null, bathsMin: java.math.BigDecimal? = null, homeType: kotlin.String? = null, sqftMin: kotlin.Int? = null, sqftMax: kotlin.Int? = null, lotMin: kotlin.Int? = null, lotMax: kotlin.Int? = null, yearBuiltMin: kotlin.Int? = null, yearBuiltMax: kotlin.Int? = null, maxDaysOnMarket: kotlin.Int? = null, north: java.math.BigDecimal? = null, south: java.math.BigDecimal? = null, east: java.math.BigDecimal? = null, west: java.math.BigDecimal? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun redfinSearchProperties(location: kotlin.String, page: kotlin.Long? = 1L, sort: kotlin.String? = null, priceMin: kotlin.Long? = null, priceMax: kotlin.Long? = null, bedsMin: kotlin.Long? = null, bathsMin: kotlin.Double? = null, homeType: kotlin.String? = null, sqftMin: kotlin.Long? = null, sqftMax: kotlin.Long? = null, lotMin: kotlin.Long? = null, lotMax: kotlin.Long? = null, yearBuiltMin: kotlin.Long? = null, yearBuiltMax: kotlin.Long? = null, maxDaysOnMarket: kotlin.Long? = null, north: kotlin.Double? = null, south: kotlin.Double? = null, east: kotlin.Double? = null, west: kotlin.Double? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = redfinSearchPropertiesWithHttpInfo(location = location, page = page, sort = sort, priceMin = priceMin, priceMax = priceMax, bedsMin = bedsMin, bathsMin = bathsMin, homeType = homeType, sqftMin = sqftMin, sqftMax = sqftMax, lotMin = lotMin, lotMax = lotMax, yearBuiltMin = yearBuiltMin, yearBuiltMax = yearBuiltMax, maxDaysOnMarket = maxDaysOnMarket, north = north, south = south, east = east, west = west, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -795,7 +795,7 @@ class RedfinApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * Search properties
      * Search Redfin homes for sale: active and coming-soon listings.  There is no status filter: rentals and sold homes are not returned.
      * @param location City/state, ZIP, address or neighborhood
-     * @param page  (optional, default to 1)
+     * @param page  (optional, default to 1L)
      * @param sort relevant|newest|price_high_to_low|price_low_to_high|square_feet|lot_size|price_per_sqft|beds|baths (optional)
      * @param priceMin  (optional)
      * @param priceMax  (optional)
@@ -826,7 +826,7 @@ class RedfinApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun redfinSearchPropertiesWithHttpInfo(location: kotlin.String, page: kotlin.Int?, sort: kotlin.String?, priceMin: kotlin.Int?, priceMax: kotlin.Int?, bedsMin: kotlin.Int?, bathsMin: java.math.BigDecimal?, homeType: kotlin.String?, sqftMin: kotlin.Int?, sqftMax: kotlin.Int?, lotMin: kotlin.Int?, lotMax: kotlin.Int?, yearBuiltMin: kotlin.Int?, yearBuiltMax: kotlin.Int?, maxDaysOnMarket: kotlin.Int?, north: java.math.BigDecimal?, south: java.math.BigDecimal?, east: java.math.BigDecimal?, west: java.math.BigDecimal?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun redfinSearchPropertiesWithHttpInfo(location: kotlin.String, page: kotlin.Long?, sort: kotlin.String?, priceMin: kotlin.Long?, priceMax: kotlin.Long?, bedsMin: kotlin.Long?, bathsMin: kotlin.Double?, homeType: kotlin.String?, sqftMin: kotlin.Long?, sqftMax: kotlin.Long?, lotMin: kotlin.Long?, lotMax: kotlin.Long?, yearBuiltMin: kotlin.Long?, yearBuiltMax: kotlin.Long?, maxDaysOnMarket: kotlin.Long?, north: kotlin.Double?, south: kotlin.Double?, east: kotlin.Double?, west: kotlin.Double?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = redfinSearchPropertiesRequestConfig(location = location, page = page, sort = sort, priceMin = priceMin, priceMax = priceMax, bedsMin = bedsMin, bathsMin = bathsMin, homeType = homeType, sqftMin = sqftMin, sqftMax = sqftMax, lotMin = lotMin, lotMax = lotMax, yearBuiltMin = yearBuiltMin, yearBuiltMax = yearBuiltMax, maxDaysOnMarket = maxDaysOnMarket, north = north, south = south, east = east, west = west, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -838,7 +838,7 @@ class RedfinApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * To obtain the request config of the operation redfinSearchProperties
      *
      * @param location City/state, ZIP, address or neighborhood
-     * @param page  (optional, default to 1)
+     * @param page  (optional, default to 1L)
      * @param sort relevant|newest|price_high_to_low|price_low_to_high|square_feet|lot_size|price_per_sqft|beds|baths (optional)
      * @param priceMin  (optional)
      * @param priceMax  (optional)
@@ -865,7 +865,7 @@ class RedfinApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun redfinSearchPropertiesRequestConfig(location: kotlin.String, page: kotlin.Int?, sort: kotlin.String?, priceMin: kotlin.Int?, priceMax: kotlin.Int?, bedsMin: kotlin.Int?, bathsMin: java.math.BigDecimal?, homeType: kotlin.String?, sqftMin: kotlin.Int?, sqftMax: kotlin.Int?, lotMin: kotlin.Int?, lotMax: kotlin.Int?, yearBuiltMin: kotlin.Int?, yearBuiltMax: kotlin.Int?, maxDaysOnMarket: kotlin.Int?, north: java.math.BigDecimal?, south: java.math.BigDecimal?, east: java.math.BigDecimal?, west: java.math.BigDecimal?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun redfinSearchPropertiesRequestConfig(location: kotlin.String, page: kotlin.Long?, sort: kotlin.String?, priceMin: kotlin.Long?, priceMax: kotlin.Long?, bedsMin: kotlin.Long?, bathsMin: kotlin.Double?, homeType: kotlin.String?, sqftMin: kotlin.Long?, sqftMax: kotlin.Long?, lotMin: kotlin.Long?, lotMax: kotlin.Long?, yearBuiltMin: kotlin.Long?, yearBuiltMax: kotlin.Long?, maxDaysOnMarket: kotlin.Long?, north: kotlin.Double?, south: kotlin.Double?, east: kotlin.Double?, west: kotlin.Double?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {

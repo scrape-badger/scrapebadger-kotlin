@@ -34,7 +34,7 @@ import com.squareup.moshi.JsonClass
 data class StockProduct (
 
     @Json(name = "productId")
-    val productId: kotlin.Int,
+    val productId: kotlin.Long,
 
     @Json(name = "isInStock")
     val isInStock: kotlin.Boolean,

@@ -24,7 +24,7 @@ import com.squareup.moshi.JsonClass
  * 
  *
  * @param results One row for each result sent, in the order sent.
- * @param retryAfterSeconds 
+ * @param retryAfterSeconds The smallest `retry_after_seconds` among the rows that are not ready. Null when every row is resolved or failed.
  */
 
 
@@ -34,8 +34,9 @@ data class GoogleResolveResponse (
     @Json(name = "results")
     val results: kotlin.collections.List<GoogleResolveRow>,
 
+    /* The smallest `retry_after_seconds` among the rows that are not ready. Null when every row is resolved or failed. */
     @Json(name = "retry_after_seconds")
-    val retryAfterSeconds: kotlin.Int? = null
+    val retryAfterSeconds: kotlin.Long? = null
 
 ) {
 

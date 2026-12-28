@@ -186,9 +186,9 @@ class AirbnbApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * Get availability calendar
      * Day-by-day availability for up to 12 months: bookable, check-in/out windows and min/max nights per date.
      * @param roomId 
-     * @param month Start month (1-12) (optional, default to 1)
+     * @param month Start month (1-12) (optional, default to 1L)
      * @param year Start year (current UTC year when omitted) (optional)
-     * @param months Number of months (max 12) (optional, default to 12)
+     * @param months Number of months (max 12) (optional, default to 12L)
      * @param currency  (optional)
      * @param locale  (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
@@ -207,7 +207,7 @@ class AirbnbApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun airbnbGetAvailabilityCalendar(roomId: kotlin.String, month: kotlin.Int? = 1, year: kotlin.Int? = null, months: kotlin.Int? = 12, currency: kotlin.String? = null, locale: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun airbnbGetAvailabilityCalendar(roomId: kotlin.String, month: kotlin.Long? = 1L, year: kotlin.Long? = null, months: kotlin.Long? = 12L, currency: kotlin.String? = null, locale: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = airbnbGetAvailabilityCalendarWithHttpInfo(roomId = roomId, month = month, year = year, months = months, currency = currency, locale = locale, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -229,9 +229,9 @@ class AirbnbApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * Get availability calendar
      * Day-by-day availability for up to 12 months: bookable, check-in/out windows and min/max nights per date.
      * @param roomId 
-     * @param month Start month (1-12) (optional, default to 1)
+     * @param month Start month (1-12) (optional, default to 1L)
      * @param year Start year (current UTC year when omitted) (optional)
-     * @param months Number of months (max 12) (optional, default to 12)
+     * @param months Number of months (max 12) (optional, default to 12L)
      * @param currency  (optional)
      * @param locale  (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
@@ -247,7 +247,7 @@ class AirbnbApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun airbnbGetAvailabilityCalendarWithHttpInfo(roomId: kotlin.String, month: kotlin.Int?, year: kotlin.Int?, months: kotlin.Int?, currency: kotlin.String?, locale: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun airbnbGetAvailabilityCalendarWithHttpInfo(roomId: kotlin.String, month: kotlin.Long?, year: kotlin.Long?, months: kotlin.Long?, currency: kotlin.String?, locale: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = airbnbGetAvailabilityCalendarRequestConfig(roomId = roomId, month = month, year = year, months = months, currency = currency, locale = locale, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -259,9 +259,9 @@ class AirbnbApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * To obtain the request config of the operation airbnbGetAvailabilityCalendar
      *
      * @param roomId 
-     * @param month Start month (1-12) (optional, default to 1)
+     * @param month Start month (1-12) (optional, default to 1L)
      * @param year Start year (current UTC year when omitted) (optional)
-     * @param months Number of months (max 12) (optional, default to 12)
+     * @param months Number of months (max 12) (optional, default to 12L)
      * @param currency  (optional)
      * @param locale  (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
@@ -273,7 +273,7 @@ class AirbnbApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun airbnbGetAvailabilityCalendarRequestConfig(roomId: kotlin.String, month: kotlin.Int?, year: kotlin.Int?, months: kotlin.Int?, currency: kotlin.String?, locale: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun airbnbGetAvailabilityCalendarRequestConfig(roomId: kotlin.String, month: kotlin.Long?, year: kotlin.Long?, months: kotlin.Long?, currency: kotlin.String?, locale: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -325,9 +325,9 @@ class AirbnbApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * Get experience detail
      * Full detail for one experience: description, rating, host, location and photos.
      * @param experienceId 
-     * @param adults  (optional, default to 1)
-     * @param children  (optional, default to 0)
-     * @param infants  (optional, default to 0)
+     * @param adults  (optional, default to 1L)
+     * @param children  (optional, default to 0L)
+     * @param infants  (optional, default to 0L)
      * @param currency  (optional)
      * @param locale  (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
@@ -346,7 +346,7 @@ class AirbnbApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun airbnbGetExperienceDetail(experienceId: kotlin.String, adults: kotlin.Int? = 1, children: kotlin.Int? = 0, infants: kotlin.Int? = 0, currency: kotlin.String? = null, locale: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun airbnbGetExperienceDetail(experienceId: kotlin.String, adults: kotlin.Long? = 1L, children: kotlin.Long? = 0L, infants: kotlin.Long? = 0L, currency: kotlin.String? = null, locale: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = airbnbGetExperienceDetailWithHttpInfo(experienceId = experienceId, adults = adults, children = children, infants = infants, currency = currency, locale = locale, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -368,9 +368,9 @@ class AirbnbApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * Get experience detail
      * Full detail for one experience: description, rating, host, location and photos.
      * @param experienceId 
-     * @param adults  (optional, default to 1)
-     * @param children  (optional, default to 0)
-     * @param infants  (optional, default to 0)
+     * @param adults  (optional, default to 1L)
+     * @param children  (optional, default to 0L)
+     * @param infants  (optional, default to 0L)
      * @param currency  (optional)
      * @param locale  (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
@@ -386,7 +386,7 @@ class AirbnbApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun airbnbGetExperienceDetailWithHttpInfo(experienceId: kotlin.String, adults: kotlin.Int?, children: kotlin.Int?, infants: kotlin.Int?, currency: kotlin.String?, locale: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun airbnbGetExperienceDetailWithHttpInfo(experienceId: kotlin.String, adults: kotlin.Long?, children: kotlin.Long?, infants: kotlin.Long?, currency: kotlin.String?, locale: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = airbnbGetExperienceDetailRequestConfig(experienceId = experienceId, adults = adults, children = children, infants = infants, currency = currency, locale = locale, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -398,9 +398,9 @@ class AirbnbApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * To obtain the request config of the operation airbnbGetExperienceDetail
      *
      * @param experienceId 
-     * @param adults  (optional, default to 1)
-     * @param children  (optional, default to 0)
-     * @param infants  (optional, default to 0)
+     * @param adults  (optional, default to 1L)
+     * @param children  (optional, default to 0L)
+     * @param infants  (optional, default to 0L)
      * @param currency  (optional)
      * @param locale  (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
@@ -412,7 +412,7 @@ class AirbnbApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun airbnbGetExperienceDetailRequestConfig(experienceId: kotlin.String, adults: kotlin.Int?, children: kotlin.Int?, infants: kotlin.Int?, currency: kotlin.String?, locale: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun airbnbGetExperienceDetailRequestConfig(experienceId: kotlin.String, adults: kotlin.Long?, children: kotlin.Long?, infants: kotlin.Long?, currency: kotlin.String?, locale: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -464,7 +464,7 @@ class AirbnbApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * Get listing detail
      * Full detail for one listing: amenities, house rules, host, ratings, coordinates and photos.
      * @param roomId 
-     * @param adults  (optional, default to 1)
+     * @param adults  (optional, default to 1L)
      * @param currency  (optional)
      * @param locale  (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
@@ -483,7 +483,7 @@ class AirbnbApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun airbnbGetListingDetail(roomId: kotlin.String, adults: kotlin.Int? = 1, currency: kotlin.String? = null, locale: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun airbnbGetListingDetail(roomId: kotlin.String, adults: kotlin.Long? = 1L, currency: kotlin.String? = null, locale: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = airbnbGetListingDetailWithHttpInfo(roomId = roomId, adults = adults, currency = currency, locale = locale, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -505,7 +505,7 @@ class AirbnbApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * Get listing detail
      * Full detail for one listing: amenities, house rules, host, ratings, coordinates and photos.
      * @param roomId 
-     * @param adults  (optional, default to 1)
+     * @param adults  (optional, default to 1L)
      * @param currency  (optional)
      * @param locale  (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
@@ -521,7 +521,7 @@ class AirbnbApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun airbnbGetListingDetailWithHttpInfo(roomId: kotlin.String, adults: kotlin.Int?, currency: kotlin.String?, locale: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun airbnbGetListingDetailWithHttpInfo(roomId: kotlin.String, adults: kotlin.Long?, currency: kotlin.String?, locale: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = airbnbGetListingDetailRequestConfig(roomId = roomId, adults = adults, currency = currency, locale = locale, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -533,7 +533,7 @@ class AirbnbApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * To obtain the request config of the operation airbnbGetListingDetail
      *
      * @param roomId 
-     * @param adults  (optional, default to 1)
+     * @param adults  (optional, default to 1L)
      * @param currency  (optional)
      * @param locale  (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
@@ -545,7 +545,7 @@ class AirbnbApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun airbnbGetListingDetailRequestConfig(roomId: kotlin.String, adults: kotlin.Int?, currency: kotlin.String?, locale: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun airbnbGetListingDetailRequestConfig(roomId: kotlin.String, adults: kotlin.Long?, currency: kotlin.String?, locale: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -591,8 +591,8 @@ class AirbnbApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * Get listing reviews
      * Paginated guest reviews with reviewer, rating, date, text and host response.
      * @param roomId 
-     * @param limit  (optional, default to 24)
-     * @param offset  (optional, default to 0)
+     * @param limit  (optional, default to 24L)
+     * @param offset  (optional, default to 0L)
      * @param sort MOST_RECENT | RATING_DESC | RATING_ASC (optional, default to "MOST_RECENT")
      * @param currency  (optional)
      * @param locale  (optional)
@@ -612,7 +612,7 @@ class AirbnbApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun airbnbGetListingReviews(roomId: kotlin.String, limit: kotlin.Int? = 24, offset: kotlin.Int? = 0, sort: kotlin.String? = "MOST_RECENT", currency: kotlin.String? = null, locale: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun airbnbGetListingReviews(roomId: kotlin.String, limit: kotlin.Long? = 24L, offset: kotlin.Long? = 0L, sort: kotlin.String? = "MOST_RECENT", currency: kotlin.String? = null, locale: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = airbnbGetListingReviewsWithHttpInfo(roomId = roomId, limit = limit, offset = offset, sort = sort, currency = currency, locale = locale, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -634,8 +634,8 @@ class AirbnbApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * Get listing reviews
      * Paginated guest reviews with reviewer, rating, date, text and host response.
      * @param roomId 
-     * @param limit  (optional, default to 24)
-     * @param offset  (optional, default to 0)
+     * @param limit  (optional, default to 24L)
+     * @param offset  (optional, default to 0L)
      * @param sort MOST_RECENT | RATING_DESC | RATING_ASC (optional, default to "MOST_RECENT")
      * @param currency  (optional)
      * @param locale  (optional)
@@ -652,7 +652,7 @@ class AirbnbApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun airbnbGetListingReviewsWithHttpInfo(roomId: kotlin.String, limit: kotlin.Int?, offset: kotlin.Int?, sort: kotlin.String?, currency: kotlin.String?, locale: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun airbnbGetListingReviewsWithHttpInfo(roomId: kotlin.String, limit: kotlin.Long?, offset: kotlin.Long?, sort: kotlin.String?, currency: kotlin.String?, locale: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = airbnbGetListingReviewsRequestConfig(roomId = roomId, limit = limit, offset = offset, sort = sort, currency = currency, locale = locale, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -664,8 +664,8 @@ class AirbnbApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * To obtain the request config of the operation airbnbGetListingReviews
      *
      * @param roomId 
-     * @param limit  (optional, default to 24)
-     * @param offset  (optional, default to 0)
+     * @param limit  (optional, default to 24L)
+     * @param offset  (optional, default to 0L)
      * @param sort MOST_RECENT | RATING_DESC | RATING_ASC (optional, default to "MOST_RECENT")
      * @param currency  (optional)
      * @param locale  (optional)
@@ -678,7 +678,7 @@ class AirbnbApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun airbnbGetListingReviewsRequestConfig(roomId: kotlin.String, limit: kotlin.Int?, offset: kotlin.Int?, sort: kotlin.String?, currency: kotlin.String?, locale: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun airbnbGetListingReviewsRequestConfig(roomId: kotlin.String, limit: kotlin.Long?, offset: kotlin.Long?, sort: kotlin.String?, currency: kotlin.String?, locale: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -749,7 +749,7 @@ class AirbnbApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun airbnbSearchExperiences(location: kotlin.String, cursor: kotlin.String? = null, currency: kotlin.String? = null, locale: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun airbnbSearchExperiences(location: kotlin.String, cursor: kotlin.String? = null, currency: kotlin.String? = null, locale: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = airbnbSearchExperiencesWithHttpInfo(location = location, cursor = cursor, currency = currency, locale = locale, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -787,7 +787,7 @@ class AirbnbApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun airbnbSearchExperiencesWithHttpInfo(location: kotlin.String, cursor: kotlin.String?, currency: kotlin.String?, locale: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun airbnbSearchExperiencesWithHttpInfo(location: kotlin.String, cursor: kotlin.String?, currency: kotlin.String?, locale: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = airbnbSearchExperiencesRequestConfig(location = location, cursor = cursor, currency = currency, locale = locale, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -811,7 +811,7 @@ class AirbnbApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun airbnbSearchExperiencesRequestConfig(location: kotlin.String, cursor: kotlin.String?, currency: kotlin.String?, locale: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun airbnbSearchExperiencesRequestConfig(location: kotlin.String, cursor: kotlin.String?, currency: kotlin.String?, locale: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -864,10 +864,10 @@ class AirbnbApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param swLng Map bounding-box SW longitude (optional)
      * @param checkIn Check-in date YYYY-MM-DD (optional)
      * @param checkOut Check-out date YYYY-MM-DD (optional)
-     * @param adults  (optional, default to 1)
-     * @param children  (optional, default to 0)
-     * @param infants  (optional, default to 0)
-     * @param pets  (optional, default to 0)
+     * @param adults  (optional, default to 1L)
+     * @param children  (optional, default to 0L)
+     * @param infants  (optional, default to 0L)
+     * @param pets  (optional, default to 0L)
      * @param priceMin  (optional)
      * @param priceMax  (optional)
      * @param minBedrooms  (optional)
@@ -875,7 +875,7 @@ class AirbnbApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param minBathrooms  (optional)
      * @param roomType e.g. &#39;Entire home/apt&#39;, &#39;Private room&#39; (optional)
      * @param cursor next_page_cursor from a prior response (optional)
-     * @param limit  (optional, default to 18)
+     * @param limit  (optional, default to 18L)
      * @param currency ISO currency, e.g. USD, EUR (optional)
      * @param locale Locale, e.g. en, fr (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
@@ -894,7 +894,7 @@ class AirbnbApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun airbnbSearchStays(location: kotlin.String? = null, neLat: java.math.BigDecimal? = null, neLng: java.math.BigDecimal? = null, swLat: java.math.BigDecimal? = null, swLng: java.math.BigDecimal? = null, checkIn: kotlin.String? = null, checkOut: kotlin.String? = null, adults: kotlin.Int? = 1, children: kotlin.Int? = 0, infants: kotlin.Int? = 0, pets: kotlin.Int? = 0, priceMin: kotlin.Int? = null, priceMax: kotlin.Int? = null, minBedrooms: kotlin.Int? = null, minBeds: kotlin.Int? = null, minBathrooms: kotlin.Int? = null, roomType: kotlin.String? = null, cursor: kotlin.String? = null, limit: kotlin.Int? = 18, currency: kotlin.String? = null, locale: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun airbnbSearchStays(location: kotlin.String? = null, neLat: kotlin.Double? = null, neLng: kotlin.Double? = null, swLat: kotlin.Double? = null, swLng: kotlin.Double? = null, checkIn: kotlin.String? = null, checkOut: kotlin.String? = null, adults: kotlin.Long? = 1L, children: kotlin.Long? = 0L, infants: kotlin.Long? = 0L, pets: kotlin.Long? = 0L, priceMin: kotlin.Long? = null, priceMax: kotlin.Long? = null, minBedrooms: kotlin.Long? = null, minBeds: kotlin.Long? = null, minBathrooms: kotlin.Long? = null, roomType: kotlin.String? = null, cursor: kotlin.String? = null, limit: kotlin.Long? = 18L, currency: kotlin.String? = null, locale: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = airbnbSearchStaysWithHttpInfo(location = location, neLat = neLat, neLng = neLng, swLat = swLat, swLng = swLng, checkIn = checkIn, checkOut = checkOut, adults = adults, children = children, infants = infants, pets = pets, priceMin = priceMin, priceMax = priceMax, minBedrooms = minBedrooms, minBeds = minBeds, minBathrooms = minBathrooms, roomType = roomType, cursor = cursor, limit = limit, currency = currency, locale = locale, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -922,10 +922,10 @@ class AirbnbApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param swLng Map bounding-box SW longitude (optional)
      * @param checkIn Check-in date YYYY-MM-DD (optional)
      * @param checkOut Check-out date YYYY-MM-DD (optional)
-     * @param adults  (optional, default to 1)
-     * @param children  (optional, default to 0)
-     * @param infants  (optional, default to 0)
-     * @param pets  (optional, default to 0)
+     * @param adults  (optional, default to 1L)
+     * @param children  (optional, default to 0L)
+     * @param infants  (optional, default to 0L)
+     * @param pets  (optional, default to 0L)
      * @param priceMin  (optional)
      * @param priceMax  (optional)
      * @param minBedrooms  (optional)
@@ -933,7 +933,7 @@ class AirbnbApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param minBathrooms  (optional)
      * @param roomType e.g. &#39;Entire home/apt&#39;, &#39;Private room&#39; (optional)
      * @param cursor next_page_cursor from a prior response (optional)
-     * @param limit  (optional, default to 18)
+     * @param limit  (optional, default to 18L)
      * @param currency ISO currency, e.g. USD, EUR (optional)
      * @param locale Locale, e.g. en, fr (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
@@ -949,7 +949,7 @@ class AirbnbApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun airbnbSearchStaysWithHttpInfo(location: kotlin.String?, neLat: java.math.BigDecimal?, neLng: java.math.BigDecimal?, swLat: java.math.BigDecimal?, swLng: java.math.BigDecimal?, checkIn: kotlin.String?, checkOut: kotlin.String?, adults: kotlin.Int?, children: kotlin.Int?, infants: kotlin.Int?, pets: kotlin.Int?, priceMin: kotlin.Int?, priceMax: kotlin.Int?, minBedrooms: kotlin.Int?, minBeds: kotlin.Int?, minBathrooms: kotlin.Int?, roomType: kotlin.String?, cursor: kotlin.String?, limit: kotlin.Int?, currency: kotlin.String?, locale: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun airbnbSearchStaysWithHttpInfo(location: kotlin.String?, neLat: kotlin.Double?, neLng: kotlin.Double?, swLat: kotlin.Double?, swLng: kotlin.Double?, checkIn: kotlin.String?, checkOut: kotlin.String?, adults: kotlin.Long?, children: kotlin.Long?, infants: kotlin.Long?, pets: kotlin.Long?, priceMin: kotlin.Long?, priceMax: kotlin.Long?, minBedrooms: kotlin.Long?, minBeds: kotlin.Long?, minBathrooms: kotlin.Long?, roomType: kotlin.String?, cursor: kotlin.String?, limit: kotlin.Long?, currency: kotlin.String?, locale: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = airbnbSearchStaysRequestConfig(location = location, neLat = neLat, neLng = neLng, swLat = swLat, swLng = swLng, checkIn = checkIn, checkOut = checkOut, adults = adults, children = children, infants = infants, pets = pets, priceMin = priceMin, priceMax = priceMax, minBedrooms = minBedrooms, minBeds = minBeds, minBathrooms = minBathrooms, roomType = roomType, cursor = cursor, limit = limit, currency = currency, locale = locale, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -967,10 +967,10 @@ class AirbnbApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param swLng Map bounding-box SW longitude (optional)
      * @param checkIn Check-in date YYYY-MM-DD (optional)
      * @param checkOut Check-out date YYYY-MM-DD (optional)
-     * @param adults  (optional, default to 1)
-     * @param children  (optional, default to 0)
-     * @param infants  (optional, default to 0)
-     * @param pets  (optional, default to 0)
+     * @param adults  (optional, default to 1L)
+     * @param children  (optional, default to 0L)
+     * @param infants  (optional, default to 0L)
+     * @param pets  (optional, default to 0L)
      * @param priceMin  (optional)
      * @param priceMax  (optional)
      * @param minBedrooms  (optional)
@@ -978,7 +978,7 @@ class AirbnbApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param minBathrooms  (optional)
      * @param roomType e.g. &#39;Entire home/apt&#39;, &#39;Private room&#39; (optional)
      * @param cursor next_page_cursor from a prior response (optional)
-     * @param limit  (optional, default to 18)
+     * @param limit  (optional, default to 18L)
      * @param currency ISO currency, e.g. USD, EUR (optional)
      * @param locale Locale, e.g. en, fr (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
@@ -990,7 +990,7 @@ class AirbnbApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun airbnbSearchStaysRequestConfig(location: kotlin.String?, neLat: java.math.BigDecimal?, neLng: java.math.BigDecimal?, swLat: java.math.BigDecimal?, swLng: java.math.BigDecimal?, checkIn: kotlin.String?, checkOut: kotlin.String?, adults: kotlin.Int?, children: kotlin.Int?, infants: kotlin.Int?, pets: kotlin.Int?, priceMin: kotlin.Int?, priceMax: kotlin.Int?, minBedrooms: kotlin.Int?, minBeds: kotlin.Int?, minBathrooms: kotlin.Int?, roomType: kotlin.String?, cursor: kotlin.String?, limit: kotlin.Int?, currency: kotlin.String?, locale: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun airbnbSearchStaysRequestConfig(location: kotlin.String?, neLat: kotlin.Double?, neLng: kotlin.Double?, swLat: kotlin.Double?, swLng: kotlin.Double?, checkIn: kotlin.String?, checkOut: kotlin.String?, adults: kotlin.Long?, children: kotlin.Long?, infants: kotlin.Long?, pets: kotlin.Long?, priceMin: kotlin.Long?, priceMax: kotlin.Long?, minBedrooms: kotlin.Long?, minBeds: kotlin.Long?, minBathrooms: kotlin.Long?, roomType: kotlin.String?, cursor: kotlin.String?, limit: kotlin.Long?, currency: kotlin.String?, locale: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {

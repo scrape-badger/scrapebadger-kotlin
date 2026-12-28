@@ -5,9 +5,9 @@
 | Name | Type | Description | Notes |
 | ------------ | ------------- | ------------- | ------------- |
 | **success** | **kotlin.Boolean** |  |  |
-| **responseTimeMs** | [**java.math.BigDecimal**](java.math.BigDecimal.md) | Round-trip time in milliseconds |  |
-| **statusCode** | **kotlin.Int** |  |  [optional] |
-| **error** | **kotlin.String** |  |  [optional] |
+| **responseTimeMs** | **kotlin.Double** | Round-trip time in milliseconds |  |
+| **statusCode** | **kotlin.Long** | HTTP status code from the webhook URL |  [optional] |
+| **error** | **kotlin.String** | Error message if delivery failed |  [optional] |
 
 
 

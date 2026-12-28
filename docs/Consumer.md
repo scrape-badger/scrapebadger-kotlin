@@ -9,7 +9,7 @@
 | **isVerified** | **kotlin.Boolean** |  |  |
 | **profileUrl** | **kotlin.String** |  |  |
 | **countryCode** | **kotlin.String** |  |  [optional] |
-| **reviewCount** | **kotlin.Int** |  |  [optional] |
+| **reviewCount** | **kotlin.Long** |  |  [optional] |
 | **imageUrl** | **kotlin.String** |  |  [optional] |
 
 

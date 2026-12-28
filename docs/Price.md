@@ -10,7 +10,7 @@
 | **currency** | **kotlin.String** |  |  [optional] |
 | **isMarkedDown** | **kotlin.Boolean** |  |  [optional] |
 | **isOutletPrice** | **kotlin.Boolean** |  |  [optional] |
-| **discountPercentage** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  [optional] |
+| **discountPercentage** | **kotlin.Double** |  |  [optional] |
 
 
 

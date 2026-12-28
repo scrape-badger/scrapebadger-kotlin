@@ -9,7 +9,7 @@
 | **translatedText** | **kotlin.String** |  |  |
 | **translationLanguage** | **kotlin.String** |  |  |
 | **createdAt** | **kotlin.String** |  |  |
-| **createdUtc** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  |
+| **createdUtc** | **kotlin.Double** |  |  |
 
 
 

@@ -33,19 +33,19 @@ import com.squareup.moshi.JsonClass
 data class VintedPagination (
 
     @Json(name = "current_page")
-    val currentPage: kotlin.Int,
+    val currentPage: kotlin.Long,
 
     @Json(name = "total_pages")
-    val totalPages: kotlin.Int,
+    val totalPages: kotlin.Long,
 
     @Json(name = "total_entries")
-    val totalEntries: kotlin.Int,
+    val totalEntries: kotlin.Long,
 
     @Json(name = "per_page")
-    val perPage: kotlin.Int,
+    val perPage: kotlin.Long,
 
     @Json(name = "time")
-    val time: kotlin.Int? = null
+    val time: kotlin.Long? = null
 
 ) {
 

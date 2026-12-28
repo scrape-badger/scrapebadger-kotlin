@@ -9,19 +9,19 @@
 | **login** | **kotlin.String** |  |  |
 | **company** | **kotlin.Boolean** |  |  |
 | **superSeller** | **kotlin.Boolean** |  |  |
-| **recommended** | **kotlin.Int** |  |  |
-| **notRecommended** | **kotlin.Int** |  |  |
-| **uniqueRecommended** | **kotlin.Int** |  |  |
-| **uniqueNotRecommended** | **kotlin.Int** |  |  |
-| **recommendedPercent** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  |
-| **received** | **kotlin.Int** |  |  |
-| **removed** | **kotlin.Int** |  |  |
-| **removedByAdmin** | **kotlin.Int** |  |  |
-| **removedByBuyer** | **kotlin.Int** |  |  |
-| **removedAfterCompensation** | **kotlin.Int** |  |  |
-| **excluded** | **kotlin.Int** |  |  |
+| **recommended** | **kotlin.Long** |  |  |
+| **notRecommended** | **kotlin.Long** |  |  |
+| **uniqueRecommended** | **kotlin.Long** |  |  |
+| **uniqueNotRecommended** | **kotlin.Long** |  |  |
+| **recommendedPercent** | **kotlin.Double** |  |  |
+| **received** | **kotlin.Long** |  |  |
+| **removed** | **kotlin.Long** |  |  |
+| **removedByAdmin** | **kotlin.Long** |  |  |
+| **removedByBuyer** | **kotlin.Long** |  |  |
+| **removedAfterCompensation** | **kotlin.Long** |  |  |
+| **excluded** | **kotlin.Long** |  |  |
 | **createdAt** | **kotlin.String** |  |  |
-| **createdUtc** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  |
+| **createdUtc** | **kotlin.Double** |  |  |
 
 
 

@@ -31,7 +31,7 @@ class ExtractRuleTest : ShouldSpec() {
             //modelInstance.selector shouldBe ("TODO")
         }
 
-        // to test the property `type`
+        // to test the property `type` - Selector language; inferred from the selector when unset.
         should("test type") {
             // uncomment below to test the property
             //modelInstance.type shouldBe ("TODO")

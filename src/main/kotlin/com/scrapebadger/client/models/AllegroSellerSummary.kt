@@ -61,43 +61,43 @@ data class AllegroSellerSummary (
     val superSeller: kotlin.Boolean?,
 
     @Json(name = "recommended")
-    val recommended: kotlin.Int,
+    val recommended: kotlin.Long,
 
     @Json(name = "not_recommended")
-    val notRecommended: kotlin.Int,
+    val notRecommended: kotlin.Long,
 
     @Json(name = "unique_recommended")
-    val uniqueRecommended: kotlin.Int,
+    val uniqueRecommended: kotlin.Long,
 
     @Json(name = "unique_not_recommended")
-    val uniqueNotRecommended: kotlin.Int,
+    val uniqueNotRecommended: kotlin.Long,
 
     @Json(name = "recommended_percent")
-    val recommendedPercent: java.math.BigDecimal?,
+    val recommendedPercent: kotlin.Double?,
 
     @Json(name = "received")
-    val received: kotlin.Int,
+    val received: kotlin.Long,
 
     @Json(name = "removed")
-    val removed: kotlin.Int,
+    val removed: kotlin.Long,
 
     @Json(name = "removed_by_admin")
-    val removedByAdmin: kotlin.Int?,
+    val removedByAdmin: kotlin.Long?,
 
     @Json(name = "removed_by_buyer")
-    val removedByBuyer: kotlin.Int?,
+    val removedByBuyer: kotlin.Long?,
 
     @Json(name = "removed_after_compensation")
-    val removedAfterCompensation: kotlin.Int?,
+    val removedAfterCompensation: kotlin.Long?,
 
     @Json(name = "excluded")
-    val excluded: kotlin.Int,
+    val excluded: kotlin.Long,
 
     @Json(name = "created_at")
     val createdAt: kotlin.String?,
 
     @Json(name = "created_utc")
-    val createdUtc: java.math.BigDecimal?
+    val createdUtc: kotlin.Double?
 
 ) {
 

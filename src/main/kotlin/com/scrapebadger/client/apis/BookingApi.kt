@@ -187,8 +187,8 @@ class BookingApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      * Full detail for one property: description, address and coordinates, star rating, review score with per-category breakdown, facilities, house rules, room types with occupancy and beds, photos and guest Q&amp;A.
      * @param countryCode Two-letter country code, e.g. &#39;it&#39;
      * @param slug Booking page name, e.g. &#39;hotel-artemide&#39;
-     * @param photos Gallery photos to return (optional, default to 40)
-     * @param questions Guest Q&amp;A pairs to return (optional, default to 10)
+     * @param photos Gallery photos to return (optional, default to 40L)
+     * @param questions Guest Q&amp;A pairs to return (optional, default to 10L)
      * @param language Locale, e.g. en-us, fr (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
@@ -206,7 +206,7 @@ class BookingApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun bookingGetPropertyDetail(countryCode: kotlin.String, slug: kotlin.String, photos: kotlin.Int? = 40, questions: kotlin.Int? = 10, language: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun bookingGetPropertyDetail(countryCode: kotlin.String, slug: kotlin.String, photos: kotlin.Long? = 40L, questions: kotlin.Long? = 10L, language: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = bookingGetPropertyDetailWithHttpInfo(countryCode = countryCode, slug = slug, photos = photos, questions = questions, language = language, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -229,8 +229,8 @@ class BookingApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      * Full detail for one property: description, address and coordinates, star rating, review score with per-category breakdown, facilities, house rules, room types with occupancy and beds, photos and guest Q&amp;A.
      * @param countryCode Two-letter country code, e.g. &#39;it&#39;
      * @param slug Booking page name, e.g. &#39;hotel-artemide&#39;
-     * @param photos Gallery photos to return (optional, default to 40)
-     * @param questions Guest Q&amp;A pairs to return (optional, default to 10)
+     * @param photos Gallery photos to return (optional, default to 40L)
+     * @param questions Guest Q&amp;A pairs to return (optional, default to 10L)
      * @param language Locale, e.g. en-us, fr (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
@@ -245,7 +245,7 @@ class BookingApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun bookingGetPropertyDetailWithHttpInfo(countryCode: kotlin.String, slug: kotlin.String, photos: kotlin.Int?, questions: kotlin.Int?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun bookingGetPropertyDetailWithHttpInfo(countryCode: kotlin.String, slug: kotlin.String, photos: kotlin.Long?, questions: kotlin.Long?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = bookingGetPropertyDetailRequestConfig(countryCode = countryCode, slug = slug, photos = photos, questions = questions, language = language, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -258,8 +258,8 @@ class BookingApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      *
      * @param countryCode Two-letter country code, e.g. &#39;it&#39;
      * @param slug Booking page name, e.g. &#39;hotel-artemide&#39;
-     * @param photos Gallery photos to return (optional, default to 40)
-     * @param questions Guest Q&amp;A pairs to return (optional, default to 10)
+     * @param photos Gallery photos to return (optional, default to 40L)
+     * @param questions Guest Q&amp;A pairs to return (optional, default to 10L)
      * @param language Locale, e.g. en-us, fr (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
@@ -270,7 +270,7 @@ class BookingApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun bookingGetPropertyDetailRequestConfig(countryCode: kotlin.String, slug: kotlin.String, photos: kotlin.Int?, questions: kotlin.Int?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun bookingGetPropertyDetailRequestConfig(countryCode: kotlin.String, slug: kotlin.String, photos: kotlin.Long?, questions: kotlin.Long?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -317,8 +317,8 @@ class BookingApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      * Paginated guest reviews with score, positive and negative text, stay dates, room type, guest country and type, photos and the partner&#39;s reply.
      * @param countryCode Two-letter country code, e.g. &#39;it&#39;
      * @param slug Booking page name, e.g. &#39;hotel-artemide&#39;
-     * @param limit  (optional, default to 25)
-     * @param offset  (optional, default to 0)
+     * @param limit  (optional, default to 25L)
+     * @param offset  (optional, default to 0L)
      * @param sort MOST_RELEVANT | NEWEST_FIRST | OLDEST_FIRST | SCORE_DESC | SCORE_ASC (optional, default to "MOST_RELEVANT")
      * @param reviewLanguage Only reviews written in this language, e.g. &#39;fr&#39; (optional)
      * @param guestType FAMILIES | COUPLES | GROUP_OF_FRIENDS | SOLO_TRAVELLERS | BUSINESS_TRAVELLERS (optional)
@@ -339,7 +339,7 @@ class BookingApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun bookingGetPropertyReviews(countryCode: kotlin.String, slug: kotlin.String, limit: kotlin.Int? = 25, offset: kotlin.Int? = 0, sort: kotlin.String? = "MOST_RELEVANT", reviewLanguage: kotlin.String? = null, guestType: kotlin.String? = null, language: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun bookingGetPropertyReviews(countryCode: kotlin.String, slug: kotlin.String, limit: kotlin.Long? = 25L, offset: kotlin.Long? = 0L, sort: kotlin.String? = "MOST_RELEVANT", reviewLanguage: kotlin.String? = null, guestType: kotlin.String? = null, language: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = bookingGetPropertyReviewsWithHttpInfo(countryCode = countryCode, slug = slug, limit = limit, offset = offset, sort = sort, reviewLanguage = reviewLanguage, guestType = guestType, language = language, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -362,8 +362,8 @@ class BookingApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      * Paginated guest reviews with score, positive and negative text, stay dates, room type, guest country and type, photos and the partner&#39;s reply.
      * @param countryCode Two-letter country code, e.g. &#39;it&#39;
      * @param slug Booking page name, e.g. &#39;hotel-artemide&#39;
-     * @param limit  (optional, default to 25)
-     * @param offset  (optional, default to 0)
+     * @param limit  (optional, default to 25L)
+     * @param offset  (optional, default to 0L)
      * @param sort MOST_RELEVANT | NEWEST_FIRST | OLDEST_FIRST | SCORE_DESC | SCORE_ASC (optional, default to "MOST_RELEVANT")
      * @param reviewLanguage Only reviews written in this language, e.g. &#39;fr&#39; (optional)
      * @param guestType FAMILIES | COUPLES | GROUP_OF_FRIENDS | SOLO_TRAVELLERS | BUSINESS_TRAVELLERS (optional)
@@ -381,7 +381,7 @@ class BookingApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun bookingGetPropertyReviewsWithHttpInfo(countryCode: kotlin.String, slug: kotlin.String, limit: kotlin.Int?, offset: kotlin.Int?, sort: kotlin.String?, reviewLanguage: kotlin.String?, guestType: kotlin.String?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun bookingGetPropertyReviewsWithHttpInfo(countryCode: kotlin.String, slug: kotlin.String, limit: kotlin.Long?, offset: kotlin.Long?, sort: kotlin.String?, reviewLanguage: kotlin.String?, guestType: kotlin.String?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = bookingGetPropertyReviewsRequestConfig(countryCode = countryCode, slug = slug, limit = limit, offset = offset, sort = sort, reviewLanguage = reviewLanguage, guestType = guestType, language = language, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -394,8 +394,8 @@ class BookingApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      *
      * @param countryCode Two-letter country code, e.g. &#39;it&#39;
      * @param slug Booking page name, e.g. &#39;hotel-artemide&#39;
-     * @param limit  (optional, default to 25)
-     * @param offset  (optional, default to 0)
+     * @param limit  (optional, default to 25L)
+     * @param offset  (optional, default to 0L)
      * @param sort MOST_RELEVANT | NEWEST_FIRST | OLDEST_FIRST | SCORE_DESC | SCORE_ASC (optional, default to "MOST_RELEVANT")
      * @param reviewLanguage Only reviews written in this language, e.g. &#39;fr&#39; (optional)
      * @param guestType FAMILIES | COUPLES | GROUP_OF_FRIENDS | SOLO_TRAVELLERS | BUSINESS_TRAVELLERS (optional)
@@ -409,7 +409,7 @@ class BookingApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun bookingGetPropertyReviewsRequestConfig(countryCode: kotlin.String, slug: kotlin.String, limit: kotlin.Int?, offset: kotlin.Int?, sort: kotlin.String?, reviewLanguage: kotlin.String?, guestType: kotlin.String?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun bookingGetPropertyReviewsRequestConfig(countryCode: kotlin.String, slug: kotlin.String, limit: kotlin.Long?, offset: kotlin.Long?, sort: kotlin.String?, reviewLanguage: kotlin.String?, guestType: kotlin.String?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -467,9 +467,9 @@ class BookingApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      * @param slug Booking page name, e.g. &#39;hotel-artemide&#39;
      * @param checkin Check-in date YYYY-MM-DD
      * @param checkout Check-out date YYYY-MM-DD
-     * @param adults  (optional, default to 2)
+     * @param adults  (optional, default to 2L)
      * @param children Comma-separated children ages, e.g. &#39;4,9&#39; (optional)
-     * @param rooms  (optional, default to 1)
+     * @param rooms  (optional, default to 1L)
      * @param currency ISO currency, e.g. EUR, USD, GBP (optional)
      * @param language Locale, e.g. en-us, fr, de (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
@@ -488,7 +488,7 @@ class BookingApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun bookingGetRoomTypesAndLiveRates(countryCode: kotlin.String, slug: kotlin.String, checkin: kotlin.String, checkout: kotlin.String, adults: kotlin.Int? = 2, children: kotlin.String? = null, rooms: kotlin.Int? = 1, currency: kotlin.String? = null, language: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun bookingGetRoomTypesAndLiveRates(countryCode: kotlin.String, slug: kotlin.String, checkin: kotlin.String, checkout: kotlin.String, adults: kotlin.Long? = 2L, children: kotlin.String? = null, rooms: kotlin.Long? = 1L, currency: kotlin.String? = null, language: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = bookingGetRoomTypesAndLiveRatesWithHttpInfo(countryCode = countryCode, slug = slug, checkin = checkin, checkout = checkout, adults = adults, children = children, rooms = rooms, currency = currency, language = language, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -513,9 +513,9 @@ class BookingApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      * @param slug Booking page name, e.g. &#39;hotel-artemide&#39;
      * @param checkin Check-in date YYYY-MM-DD
      * @param checkout Check-out date YYYY-MM-DD
-     * @param adults  (optional, default to 2)
+     * @param adults  (optional, default to 2L)
      * @param children Comma-separated children ages, e.g. &#39;4,9&#39; (optional)
-     * @param rooms  (optional, default to 1)
+     * @param rooms  (optional, default to 1L)
      * @param currency ISO currency, e.g. EUR, USD, GBP (optional)
      * @param language Locale, e.g. en-us, fr, de (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
@@ -531,7 +531,7 @@ class BookingApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun bookingGetRoomTypesAndLiveRatesWithHttpInfo(countryCode: kotlin.String, slug: kotlin.String, checkin: kotlin.String, checkout: kotlin.String, adults: kotlin.Int?, children: kotlin.String?, rooms: kotlin.Int?, currency: kotlin.String?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun bookingGetRoomTypesAndLiveRatesWithHttpInfo(countryCode: kotlin.String, slug: kotlin.String, checkin: kotlin.String, checkout: kotlin.String, adults: kotlin.Long?, children: kotlin.String?, rooms: kotlin.Long?, currency: kotlin.String?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = bookingGetRoomTypesAndLiveRatesRequestConfig(countryCode = countryCode, slug = slug, checkin = checkin, checkout = checkout, adults = adults, children = children, rooms = rooms, currency = currency, language = language, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -546,9 +546,9 @@ class BookingApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      * @param slug Booking page name, e.g. &#39;hotel-artemide&#39;
      * @param checkin Check-in date YYYY-MM-DD
      * @param checkout Check-out date YYYY-MM-DD
-     * @param adults  (optional, default to 2)
+     * @param adults  (optional, default to 2L)
      * @param children Comma-separated children ages, e.g. &#39;4,9&#39; (optional)
-     * @param rooms  (optional, default to 1)
+     * @param rooms  (optional, default to 1L)
      * @param currency ISO currency, e.g. EUR, USD, GBP (optional)
      * @param language Locale, e.g. en-us, fr, de (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
@@ -560,7 +560,7 @@ class BookingApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun bookingGetRoomTypesAndLiveRatesRequestConfig(countryCode: kotlin.String, slug: kotlin.String, checkin: kotlin.String, checkout: kotlin.String, adults: kotlin.Int?, children: kotlin.String?, rooms: kotlin.Int?, currency: kotlin.String?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun bookingGetRoomTypesAndLiveRatesRequestConfig(countryCode: kotlin.String, slug: kotlin.String, checkin: kotlin.String, checkout: kotlin.String, adults: kotlin.Long?, children: kotlin.String?, rooms: kotlin.Long?, currency: kotlin.String?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -614,7 +614,7 @@ class BookingApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      * Search destinations
      * Resolve a place name to Booking&#39;s &#x60;dest_id&#x60;/&#x60;dest_type&#x60;, with coordinates and country — feed the pair back into /search for an exact match.
      * @param query Free-text place, e.g. &#39;amsterd&#39;
-     * @param limit  (optional, default to 8)
+     * @param limit  (optional, default to 8L)
      * @param language Locale, e.g. en-us, fr (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
@@ -632,7 +632,7 @@ class BookingApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun bookingSearchDestinations(query: kotlin.String, limit: kotlin.Int? = 8, language: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun bookingSearchDestinations(query: kotlin.String, limit: kotlin.Long? = 8L, language: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = bookingSearchDestinationsWithHttpInfo(query = query, limit = limit, language = language, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -654,7 +654,7 @@ class BookingApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      * Search destinations
      * Resolve a place name to Booking&#39;s &#x60;dest_id&#x60;/&#x60;dest_type&#x60;, with coordinates and country — feed the pair back into /search for an exact match.
      * @param query Free-text place, e.g. &#39;amsterd&#39;
-     * @param limit  (optional, default to 8)
+     * @param limit  (optional, default to 8L)
      * @param language Locale, e.g. en-us, fr (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
@@ -669,7 +669,7 @@ class BookingApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun bookingSearchDestinationsWithHttpInfo(query: kotlin.String, limit: kotlin.Int?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun bookingSearchDestinationsWithHttpInfo(query: kotlin.String, limit: kotlin.Long?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = bookingSearchDestinationsRequestConfig(query = query, limit = limit, language = language, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -681,7 +681,7 @@ class BookingApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      * To obtain the request config of the operation bookingSearchDestinations
      *
      * @param query Free-text place, e.g. &#39;amsterd&#39;
-     * @param limit  (optional, default to 8)
+     * @param limit  (optional, default to 8L)
      * @param language Locale, e.g. en-us, fr (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
@@ -692,7 +692,7 @@ class BookingApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun bookingSearchDestinationsRequestConfig(query: kotlin.String, limit: kotlin.Int?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun bookingSearchDestinationsRequestConfig(query: kotlin.String, limit: kotlin.Long?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -740,11 +740,11 @@ class BookingApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      * @param destType Destination type, e.g. CITY (optional, default to "NO_DEST_TYPE")
      * @param checkin Check-in date YYYY-MM-DD (optional)
      * @param checkout Check-out date YYYY-MM-DD (optional)
-     * @param adults  (optional, default to 2)
+     * @param adults  (optional, default to 2L)
      * @param children Comma-separated children ages, e.g. &#39;4,9&#39; (optional)
-     * @param rooms  (optional, default to 1)
-     * @param offset Result offset for pagination, 0 to 1000. Booking serves a search&#39;s first 1,000 results plus one page; a larger offset is a 400 (optional, default to 0)
-     * @param limit  (optional, default to 25)
+     * @param rooms  (optional, default to 1L)
+     * @param offset Result offset for pagination, 0 to 1000. Booking serves a search&#39;s first 1,000 results plus one page; a larger offset is a 400 (optional, default to 0L)
+     * @param limit  (optional, default to 25L)
      * @param sort popularity | price | class_descending | class_ascending | distance_from_search | bayesian_review_score | review_score_and_price | upsort_bh (optional)
      * @param filters Semicolon-separated Booking filter ids, e.g. &#39;class&#x3D;4;mealplan&#x3D;1&#39;. A filter Booking does not apply is a 400, never an unfiltered result. class takes 1 to 5: Booking has no unrated filter (unrated properties have a null star_rating) (optional)
      * @param currency ISO currency, e.g. EUR, USD, GBP (optional)
@@ -765,7 +765,7 @@ class BookingApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun bookingSearchProperties(location: kotlin.String? = null, destId: kotlin.Int? = null, destType: kotlin.String? = "NO_DEST_TYPE", checkin: kotlin.String? = null, checkout: kotlin.String? = null, adults: kotlin.Int? = 2, children: kotlin.String? = null, rooms: kotlin.Int? = 1, offset: kotlin.Int? = 0, limit: kotlin.Int? = 25, sort: kotlin.String? = null, filters: kotlin.String? = null, currency: kotlin.String? = null, language: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun bookingSearchProperties(location: kotlin.String? = null, destId: kotlin.Long? = null, destType: kotlin.String? = "NO_DEST_TYPE", checkin: kotlin.String? = null, checkout: kotlin.String? = null, adults: kotlin.Long? = 2L, children: kotlin.String? = null, rooms: kotlin.Long? = 1L, offset: kotlin.Long? = 0L, limit: kotlin.Long? = 25L, sort: kotlin.String? = null, filters: kotlin.String? = null, currency: kotlin.String? = null, language: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = bookingSearchPropertiesWithHttpInfo(location = location, destId = destId, destType = destType, checkin = checkin, checkout = checkout, adults = adults, children = children, rooms = rooms, offset = offset, limit = limit, sort = sort, filters = filters, currency = currency, language = language, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -791,11 +791,11 @@ class BookingApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      * @param destType Destination type, e.g. CITY (optional, default to "NO_DEST_TYPE")
      * @param checkin Check-in date YYYY-MM-DD (optional)
      * @param checkout Check-out date YYYY-MM-DD (optional)
-     * @param adults  (optional, default to 2)
+     * @param adults  (optional, default to 2L)
      * @param children Comma-separated children ages, e.g. &#39;4,9&#39; (optional)
-     * @param rooms  (optional, default to 1)
-     * @param offset Result offset for pagination, 0 to 1000. Booking serves a search&#39;s first 1,000 results plus one page; a larger offset is a 400 (optional, default to 0)
-     * @param limit  (optional, default to 25)
+     * @param rooms  (optional, default to 1L)
+     * @param offset Result offset for pagination, 0 to 1000. Booking serves a search&#39;s first 1,000 results plus one page; a larger offset is a 400 (optional, default to 0L)
+     * @param limit  (optional, default to 25L)
      * @param sort popularity | price | class_descending | class_ascending | distance_from_search | bayesian_review_score | review_score_and_price | upsort_bh (optional)
      * @param filters Semicolon-separated Booking filter ids, e.g. &#39;class&#x3D;4;mealplan&#x3D;1&#39;. A filter Booking does not apply is a 400, never an unfiltered result. class takes 1 to 5: Booking has no unrated filter (unrated properties have a null star_rating) (optional)
      * @param currency ISO currency, e.g. EUR, USD, GBP (optional)
@@ -813,7 +813,7 @@ class BookingApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun bookingSearchPropertiesWithHttpInfo(location: kotlin.String?, destId: kotlin.Int?, destType: kotlin.String?, checkin: kotlin.String?, checkout: kotlin.String?, adults: kotlin.Int?, children: kotlin.String?, rooms: kotlin.Int?, offset: kotlin.Int?, limit: kotlin.Int?, sort: kotlin.String?, filters: kotlin.String?, currency: kotlin.String?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun bookingSearchPropertiesWithHttpInfo(location: kotlin.String?, destId: kotlin.Long?, destType: kotlin.String?, checkin: kotlin.String?, checkout: kotlin.String?, adults: kotlin.Long?, children: kotlin.String?, rooms: kotlin.Long?, offset: kotlin.Long?, limit: kotlin.Long?, sort: kotlin.String?, filters: kotlin.String?, currency: kotlin.String?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = bookingSearchPropertiesRequestConfig(location = location, destId = destId, destType = destType, checkin = checkin, checkout = checkout, adults = adults, children = children, rooms = rooms, offset = offset, limit = limit, sort = sort, filters = filters, currency = currency, language = language, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -829,11 +829,11 @@ class BookingApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      * @param destType Destination type, e.g. CITY (optional, default to "NO_DEST_TYPE")
      * @param checkin Check-in date YYYY-MM-DD (optional)
      * @param checkout Check-out date YYYY-MM-DD (optional)
-     * @param adults  (optional, default to 2)
+     * @param adults  (optional, default to 2L)
      * @param children Comma-separated children ages, e.g. &#39;4,9&#39; (optional)
-     * @param rooms  (optional, default to 1)
-     * @param offset Result offset for pagination, 0 to 1000. Booking serves a search&#39;s first 1,000 results plus one page; a larger offset is a 400 (optional, default to 0)
-     * @param limit  (optional, default to 25)
+     * @param rooms  (optional, default to 1L)
+     * @param offset Result offset for pagination, 0 to 1000. Booking serves a search&#39;s first 1,000 results plus one page; a larger offset is a 400 (optional, default to 0L)
+     * @param limit  (optional, default to 25L)
      * @param sort popularity | price | class_descending | class_ascending | distance_from_search | bayesian_review_score | review_score_and_price | upsort_bh (optional)
      * @param filters Semicolon-separated Booking filter ids, e.g. &#39;class&#x3D;4;mealplan&#x3D;1&#39;. A filter Booking does not apply is a 400, never an unfiltered result. class takes 1 to 5: Booking has no unrated filter (unrated properties have a null star_rating) (optional)
      * @param currency ISO currency, e.g. EUR, USD, GBP (optional)
@@ -847,7 +847,7 @@ class BookingApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun bookingSearchPropertiesRequestConfig(location: kotlin.String?, destId: kotlin.Int?, destType: kotlin.String?, checkin: kotlin.String?, checkout: kotlin.String?, adults: kotlin.Int?, children: kotlin.String?, rooms: kotlin.Int?, offset: kotlin.Int?, limit: kotlin.Int?, sort: kotlin.String?, filters: kotlin.String?, currency: kotlin.String?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun bookingSearchPropertiesRequestConfig(location: kotlin.String?, destId: kotlin.Long?, destType: kotlin.String?, checkin: kotlin.String?, checkout: kotlin.String?, adults: kotlin.Long?, children: kotlin.String?, rooms: kotlin.Long?, offset: kotlin.Long?, limit: kotlin.Long?, sort: kotlin.String?, filters: kotlin.String?, currency: kotlin.String?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {

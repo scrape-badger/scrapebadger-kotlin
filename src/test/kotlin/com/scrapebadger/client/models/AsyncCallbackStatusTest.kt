@@ -49,25 +49,25 @@ class AsyncCallbackStatusTest : ShouldSpec() {
             //modelInstance.callbackHost shouldBe ("TODO")
         }
 
-        // to test the property `lastStatus`
+        // to test the property `lastStatus` - HTTP status of the last attempt.
         should("test lastStatus") {
             // uncomment below to test the property
             //modelInstance.lastStatus shouldBe ("TODO")
         }
 
-        // to test the property `lastError`
+        // to test the property `lastError` - Short error class of the last attempt, e.g. `HTTP 503`, `timeout`.
         should("test lastError") {
             // uncomment below to test the property
             //modelInstance.lastError shouldBe ("TODO")
         }
 
-        // to test the property `nextAttemptAt`
+        // to test the property `nextAttemptAt` - Unix time of the next retry.
         should("test nextAttemptAt") {
             // uncomment below to test the property
             //modelInstance.nextAttemptAt shouldBe ("TODO")
         }
 
-        // to test the property `deliveredAt`
+        // to test the property `deliveredAt` - Unix time.
         should("test deliveredAt") {
             // uncomment below to test the property
             //modelInstance.deliveredAt shouldBe ("TODO")

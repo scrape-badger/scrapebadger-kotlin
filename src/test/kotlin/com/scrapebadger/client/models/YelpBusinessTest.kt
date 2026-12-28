@@ -75,7 +75,7 @@ class YelpBusinessTest : ShouldSpec() {
             //modelInstance.reviewCount shouldBe ("TODO")
         }
 
-        // to test the property `price`
+        // to test the property `price` - Price symbols as shown, e.g. $$.
         should("test price") {
             // uncomment below to test the property
             //modelInstance.price shouldBe ("TODO")
@@ -99,7 +99,7 @@ class YelpBusinessTest : ShouldSpec() {
             //modelInstance.neighborhoods shouldBe ("TODO")
         }
 
-        // to test the property `address`
+        // to test the property `address` - Street line as shown on the card.
         should("test address") {
             // uncomment below to test the property
             //modelInstance.address shouldBe ("TODO")
@@ -111,7 +111,7 @@ class YelpBusinessTest : ShouldSpec() {
             //modelInstance.city shouldBe ("TODO")
         }
 
-        // to test the property `phone`
+        // to test the property `phone` - Shown on sponsored cards only.
         should("test phone") {
             // uncomment below to test the property
             //modelInstance.phone shouldBe ("TODO")
@@ -129,7 +129,7 @@ class YelpBusinessTest : ShouldSpec() {
             //modelInstance.openingHours shouldBe ("TODO")
         }
 
-        // to test the property `snippet`
+        // to test the property `snippet` - Short excerpt, not a full review.
         should("test snippet") {
             // uncomment below to test the property
             //modelInstance.snippet shouldBe ("TODO")
@@ -183,7 +183,7 @@ class YelpBusinessTest : ShouldSpec() {
             //modelInstance.hasVerifiedLicense shouldBe ("TODO")
         }
 
-        // to test the property `adPlacement`
+        // to test the property `adPlacement` - Ads only: Yelp's ad slot.
         should("test adPlacement") {
             // uncomment below to test the property
             //modelInstance.adPlacement shouldBe ("TODO")

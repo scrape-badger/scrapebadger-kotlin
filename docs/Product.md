@@ -4,26 +4,26 @@
 ## Properties
 | Name | Type | Description | Notes |
 | ------------ | ------------- | ------------- | ------------- |
-| **id** | **kotlin.Int** |  |  |
+| **id** | **kotlin.Long** |  |  |
 | **name** | **kotlin.String** |  |  |
-| **productCode** | [**Productcode**](Productcode.md) |  |  [optional] |
-| **brandName** | [**Brandname**](Brandname.md) |  |  [optional] |
-| **brandId** | [**Brandid**](Brandid.md) |  |  [optional] |
-| **colour** | [**Colour**](Colour.md) |  |  [optional] |
-| **colourWayId** | [**Colourwayid**](Colourwayid.md) |  |  [optional] |
-| **price** | [**ProductPrice**](ProductPrice.md) |  |  [optional] |
-| **url** | [**Url**](Url.md) |  |  [optional] |
-| **imageUrl** | [**Imageurl**](Imageurl.md) |  |  [optional] |
+| **productCode** | [**kotlin.Any**](.md) |  |  [optional] |
+| **brandName** | **kotlin.String** |  |  [optional] |
+| **brandId** | **kotlin.Long** |  |  [optional] |
+| **colour** | **kotlin.String** |  |  [optional] |
+| **colourWayId** | **kotlin.Long** |  |  [optional] |
+| **price** | [**Price**](Price.md) |  |  [optional] |
+| **url** | **kotlin.String** |  |  [optional] |
+| **imageUrl** | **kotlin.String** |  |  [optional] |
 | **additionalImageUrls** | **kotlin.collections.List&lt;kotlin.String&gt;** |  |  [optional] |
-| **images** | **kotlin.collections.List&lt;kotlin.collections.Map&lt;kotlin.String, kotlin.Any&gt;?&gt;** |  |  [optional] |
+| **images** | **kotlin.collections.List&lt;kotlin.collections.Map&lt;kotlin.String, kotlin.Any&gt;&gt;** |  |  [optional] |
 | **variants** | [**kotlin.collections.List&lt;Variant&gt;**](Variant.md) |  |  [optional] |
-| **isSellingFast** | [**Issellingfast**](Issellingfast.md) |  |  [optional] |
-| **isRestockingSoon** | [**Isrestockingsoon**](Isrestockingsoon.md) |  |  [optional] |
-| **isInStock** | [**Isinstock**](Isinstock.md) |  |  [optional] |
-| **gender** | [**Gender**](Gender.md) |  |  [optional] |
-| **description** | [**Description1**](Description1.md) |  |  [optional] |
-| **ratings** | [**Ratings**](Ratings.md) |  |  [optional] |
-| **breadcrumbs** | **kotlin.collections.List&lt;kotlin.collections.Map&lt;kotlin.String, kotlin.Any&gt;?&gt;** |  |  [optional] |
+| **isSellingFast** | **kotlin.Boolean** |  |  [optional] |
+| **isRestockingSoon** | **kotlin.Boolean** |  |  [optional] |
+| **isInStock** | **kotlin.Boolean** |  |  [optional] |
+| **gender** | **kotlin.String** |  |  [optional] |
+| **description** | [**kotlin.collections.Map&lt;kotlin.String, kotlin.Any&gt;**](kotlin.Any.md) |  |  [optional] |
+| **ratings** | [**kotlin.collections.Map&lt;kotlin.String, kotlin.Any&gt;**](kotlin.Any.md) |  |  [optional] |
+| **breadcrumbs** | **kotlin.collections.List&lt;kotlin.collections.Map&lt;kotlin.String, kotlin.Any&gt;&gt;** |  |  [optional] |
 
 
 

@@ -34,7 +34,7 @@ data class WebhookDeliveries (
     val deliveries: kotlin.collections.List<WebhookDelivery>,
 
     @Json(name = "window_hours")
-    val windowHours: kotlin.Int
+    val windowHours: kotlin.Long
 
 ) {
 

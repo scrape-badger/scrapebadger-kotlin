@@ -4,10 +4,10 @@
 ## Properties
 | Name | Type | Description | Notes |
 | ------------ | ------------- | ------------- | ------------- |
-| **rating** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  |
+| **rating** | **kotlin.Double** |  |  |
 | **body** | **kotlin.String** |  |  |
 | **publishedAt** | **kotlin.String** |  |  |
-| **publishedUtc** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  |
+| **publishedUtc** | **kotlin.Double** |  |  |
 | **id** | **kotlin.String** |  |  |
 | **source** | **kotlin.String** |  |  |
 | **seller** | **kotlin.String** |  |  |
@@ -15,7 +15,7 @@
 | **pros** | **kotlin.String** |  |  |
 | **cons** | **kotlin.String** |  |  |
 | **flags** | **kotlin.collections.List&lt;kotlin.String&gt;** |  |  |
-| **helpful** | **kotlin.Int** |  |  |
+| **helpful** | **kotlin.Long** |  |  |
 
 
 

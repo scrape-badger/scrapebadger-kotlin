@@ -163,7 +163,7 @@ This account&#39;s async-request webhook deliveries of the last 24 h, newest fir
 //import com.scrapebadger.client.models.*
 
 val apiInstance = AccountApi()
-val limit : kotlin.Int = 56 // kotlin.Int | How many deliveries to return (1-200).
+val limit : kotlin.Long = 789 // kotlin.Long | How many deliveries to return (1-200).
 try {
     val result : WebhookDeliveries = apiInstance.accountWebhookDeliveries(limit)
     println(result)
@@ -179,7 +179,7 @@ try {
 ### Parameters
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **limit** | **kotlin.Int**| How many deliveries to return (1-200). | [optional] [default to 50] |
+| **limit** | **kotlin.Long**| How many deliveries to return (1-200). | [optional] [default to 50L] |
 
 ### Return type
 

@@ -48,16 +48,16 @@ data class BillingLogResponse (
     val billedAt: java.time.OffsetDateTime,
 
     @Json(name = "num_accounts")
-    val numAccounts: kotlin.Int,
+    val numAccounts: kotlin.Long,
 
     @Json(name = "credits_deducted")
-    val creditsDeducted: java.math.BigDecimal,
+    val creditsDeducted: kotlin.Double,
 
     @Json(name = "tier_label")
     val tierLabel: kotlin.String,
 
     @Json(name = "rate_applied")
-    val rateApplied: java.math.BigDecimal
+    val rateApplied: kotlin.Double
 
 ) {
 

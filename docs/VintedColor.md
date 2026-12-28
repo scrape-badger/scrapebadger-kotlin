@@ -4,7 +4,7 @@
 ## Properties
 | Name | Type | Description | Notes |
 | ------------ | ------------- | ------------- | ------------- |
-| **id** | **kotlin.Int** |  |  |
+| **id** | **kotlin.Long** |  |  |
 | **title** | **kotlin.String** |  |  |
 | **hex** | **kotlin.String** |  |  |
 | **code** | **kotlin.String** |  |  |

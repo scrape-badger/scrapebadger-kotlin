@@ -40,7 +40,7 @@ import com.squareup.moshi.JsonClass
 data class AllegroReview (
 
     @Json(name = "rating")
-    val rating: java.math.BigDecimal,
+    val rating: kotlin.Double,
 
     @Json(name = "body")
     val body: kotlin.String,
@@ -49,7 +49,7 @@ data class AllegroReview (
     val publishedAt: kotlin.String,
 
     @Json(name = "published_utc")
-    val publishedUtc: java.math.BigDecimal,
+    val publishedUtc: kotlin.Double,
 
     @Json(name = "id")
     val id: kotlin.String,
@@ -73,7 +73,7 @@ data class AllegroReview (
     val flags: kotlin.collections.List<kotlin.String>,
 
     @Json(name = "helpful")
-    val helpful: kotlin.Int?
+    val helpful: kotlin.Long?
 
 ) {
 

@@ -22,29 +22,31 @@ import com.squareup.moshi.JsonClass
 /**
  * Search by exactly one public image URL or base64-encoded image.
  *
- * @param imageUrl 
- * @param imageBase64 
+ * @param imageUrl Public HTTP(S) image URL. Supply exactly one of image_url or image_base64.
+ * @param imageBase64 JPEG, PNG or WebP, at most 5 MiB decoded. Bare base64 or a data:image/...;base64 URL.
  * @param market Vinted market code; uk aliases gb
  * @param page 
  * @param perPage 
  * @param priceFrom 
  * @param priceTo 
- * @param brandIds 
- * @param catalogIds 
- * @param colorIds 
- * @param sizeIds 
- * @param materialIds 
- * @param statusIds 
- * @param time 
- * @param searchSessionId 
+ * @param brandIds Comma-separated brand IDs
+ * @param catalogIds Comma-separated category IDs
+ * @param colorIds Comma-separated color IDs
+ * @param sizeIds Comma-separated size IDs
+ * @param materialIds Comma-separated material IDs
+ * @param statusIds Comma-separated condition IDs
+ * @param time Pagination time from the preceding page
+ * @param searchSessionId Reuse across pages of one search
  */
 
 
 data class VintedImageSearchRequest (
 
+    /* Public HTTP(S) image URL. Supply exactly one of image_url or image_base64. */
     @Json(name = "image_url")
     val imageUrl: kotlin.String? = null,
 
+    /* JPEG, PNG or WebP, at most 5 MiB decoded. Bare base64 or a data:image/...;base64 URL. */
     @Json(name = "image_base64")
     val imageBase64: kotlin.String? = null,
 
@@ -53,42 +55,50 @@ data class VintedImageSearchRequest (
     val market: kotlin.String? = "fr",
 
     @Json(name = "page")
-    val page: kotlin.Int? = 1,
+    val page: kotlin.Long? = 1L,
 
     @Json(name = "per_page")
-    val perPage: kotlin.Int? = 20,
+    val perPage: kotlin.Long? = 20L,
 
     @Json(name = "price_from")
-    val priceFrom: java.math.BigDecimal? = null,
+    val priceFrom: kotlin.Double? = null,
 
     @Json(name = "price_to")
-    val priceTo: java.math.BigDecimal? = null,
+    val priceTo: kotlin.Double? = null,
 
+    /* Comma-separated brand IDs */
     @Json(name = "brand_ids")
     val brandIds: kotlin.String? = null,
 
+    /* Comma-separated category IDs */
     @Json(name = "catalog_ids")
     val catalogIds: kotlin.String? = null,
 
+    /* Comma-separated color IDs */
     @Json(name = "color_ids")
     val colorIds: kotlin.String? = null,
 
+    /* Comma-separated size IDs */
     @Json(name = "size_ids")
     val sizeIds: kotlin.String? = null,
 
+    /* Comma-separated material IDs */
     @Json(name = "material_ids")
     val materialIds: kotlin.String? = null,
 
+    /* Comma-separated condition IDs */
     @Json(name = "status_ids")
     val statusIds: kotlin.String? = null,
 
+    /* Pagination time from the preceding page */
     @Json(name = "time")
-    val time: kotlin.Int? = null,
+    val time: kotlin.Long? = null,
 
+    /* Reuse across pages of one search */
     @Json(name = "search_session_id")
     val searchSessionId: kotlin.String? = null
 
-) : kotlin.collections.HashMap<String, kotlin.Any>() {
+) {
 
 
 }

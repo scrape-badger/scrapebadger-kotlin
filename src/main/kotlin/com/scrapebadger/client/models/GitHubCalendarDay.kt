@@ -34,10 +34,10 @@ data class GitHubCalendarDay (
     val date: java.time.LocalDate,
 
     @Json(name = "count")
-    val count: kotlin.Int,
+    val count: kotlin.Long,
 
     @Json(name = "level")
-    val level: kotlin.Int
+    val level: kotlin.Long
 
 ) : kotlin.collections.HashMap<String, kotlin.Any>() {
 

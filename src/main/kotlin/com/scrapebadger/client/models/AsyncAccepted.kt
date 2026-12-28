@@ -41,7 +41,7 @@ data class AsyncAccepted (
     val status: AsyncAccepted.Status,
 
     @Json(name = "retry_after_seconds")
-    val retryAfterSeconds: kotlin.Int,
+    val retryAfterSeconds: kotlin.Long,
 
     @Json(name = "next_action")
     val nextAction: AsyncAcceptedNextAction,

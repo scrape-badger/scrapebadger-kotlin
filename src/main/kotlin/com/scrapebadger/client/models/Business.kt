@@ -43,8 +43,8 @@ import com.squareup.moshi.JsonClass
  * @param contact 
  * @param websiteUrl 
  * @param logoUrl 
- * @param trustScore 
- * @param stars 
+ * @param trustScore TrustScore, 1.0-5.0.
+ * @param stars Star rating shown, in half stars.
  * @param reviewCountLast12Months 
  * @param ratingDistribution 
  * @param countryCode 
@@ -70,7 +70,7 @@ data class Business (
     val trustpilotUrl: kotlin.String,
 
     @Json(name = "review_count")
-    val reviewCount: kotlin.Int,
+    val reviewCount: kotlin.Long,
 
     @Json(name = "categories")
     val categories: kotlin.collections.List<Category>,
@@ -103,14 +103,16 @@ data class Business (
     @Json(name = "logo_url")
     val logoUrl: kotlin.String? = null,
 
+    /* TrustScore, 1.0-5.0. */
     @Json(name = "trust_score")
-    val trustScore: java.math.BigDecimal? = null,
+    val trustScore: kotlin.Double? = null,
 
+    /* Star rating shown, in half stars. */
     @Json(name = "stars")
-    val stars: java.math.BigDecimal? = null,
+    val stars: kotlin.Double? = null,
 
     @Json(name = "review_count_last_12_months")
-    val reviewCountLast12Months: kotlin.Int? = null,
+    val reviewCountLast12Months: kotlin.Long? = null,
 
     @Json(name = "rating_distribution")
     val ratingDistribution: RatingDistribution? = null,

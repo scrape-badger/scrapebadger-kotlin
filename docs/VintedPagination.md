@@ -4,11 +4,11 @@
 ## Properties
 | Name | Type | Description | Notes |
 | ------------ | ------------- | ------------- | ------------- |
-| **currentPage** | **kotlin.Int** |  |  |
-| **totalPages** | **kotlin.Int** |  |  |
-| **totalEntries** | **kotlin.Int** |  |  |
-| **perPage** | **kotlin.Int** |  |  |
-| **time** | **kotlin.Int** |  |  [optional] |
+| **currentPage** | **kotlin.Long** |  |  |
+| **totalPages** | **kotlin.Long** |  |  |
+| **totalEntries** | **kotlin.Long** |  |  |
+| **perPage** | **kotlin.Long** |  |  |
+| **time** | **kotlin.Long** |  |  [optional] |
 
 
 

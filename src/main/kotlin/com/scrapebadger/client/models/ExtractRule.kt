@@ -23,7 +23,7 @@ import com.squareup.moshi.JsonClass
  * 
  *
  * @param selector CSS or XPath selector.
- * @param type 
+ * @param type Selector language; inferred from the selector when unset.
  * @param all Return every match as a list, not just the first.
  * @param output An element's text content, or its outer HTML.
  */
@@ -35,6 +35,7 @@ data class ExtractRule (
     @Json(name = "selector")
     val selector: kotlin.String,
 
+    /* Selector language; inferred from the selector when unset. */
     @Json(name = "type")
     val type: ExtractRule.Type? = null,
 
@@ -46,10 +47,10 @@ data class ExtractRule (
     @Json(name = "output")
     val output: ExtractRule.Output? = Output.text
 
-) : kotlin.collections.HashMap<String, kotlin.Any>() {
+) {
 
     /**
-     * 
+     * Selector language; inferred from the selector when unset.
      *
      * Values: css,xpath
      */

@@ -13,8 +13,8 @@
 | **seller** | **kotlin.String** |  |  |
 | **sellerId** | **kotlin.String** |  |  |
 | **superSeller** | **kotlin.Boolean** |  |  |
-| **rating** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  |
-| **ratingCount** | **kotlin.Int** |  |  |
+| **rating** | **kotlin.Double** |  |  |
+| **ratingCount** | **kotlin.Long** |  |  |
 | **parameters** | **kotlin.collections.Map&lt;kotlin.String, kotlin.collections.List&lt;kotlin.String&gt;&gt;** |  |  |
 | **productName** | **kotlin.String** |  |  |
 | **representativeOfferId** | **kotlin.String** |  |  |
@@ -27,11 +27,11 @@
 | **unitPrices** | **kotlin.collections.List&lt;kotlin.String&gt;** |  |  |
 | **badges** | **kotlin.collections.Map&lt;kotlin.String, kotlin.collections.List&lt;kotlin.String&gt;&gt;** |  |  |
 | **popularityTooltip** | **kotlin.String** |  |  |
-| **position** | **kotlin.Int** |  |  |
+| **position** | **kotlin.Long** |  |  |
 | **images** | **kotlin.collections.List&lt;kotlin.String&gt;** |  |  |
 | **company** | **kotlin.Boolean** |  |  |
 | **sellerUrl** | **kotlin.String** |  |  |
-| **positiveFeedbackPercent** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  |
+| **positiveFeedbackPercent** | **kotlin.Double** |  |  |
 | **categoryId** | **kotlin.String** |  |  |
 | **categoryPath** | **kotlin.collections.List&lt;kotlin.String&gt;** |  |  |
 | **navigationCategoryId** | **kotlin.String** |  |  |
@@ -44,7 +44,7 @@
 | **priceWithDelivery** | **kotlin.String** |  |  |
 | **delivery** | **kotlin.String** |  |  |
 | **popularity** | **kotlin.String** |  |  |
-| **offerCount** | **kotlin.Int** |  |  |
+| **offerCount** | **kotlin.Long** |  |  |
 | **sponsored** | **kotlin.Boolean** |  |  |
 | **promoted** | **kotlin.Boolean** |  |  |
 | **largeImage** | **kotlin.String** |  |  [optional] |

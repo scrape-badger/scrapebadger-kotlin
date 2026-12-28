@@ -6,7 +6,7 @@
 | ------------ | ------------- | ------------- | ------------- |
 | **path** | **kotlin.String** |  |  |
 | **method** | [**inline**](#Method) |  |  [optional] |
-| **query** | [**kotlin.collections.Map&lt;kotlin.String, BatchItemQueryValue&gt;**](BatchItemQueryValue.md) |  |  [optional] |
+| **query** | [**kotlin.collections.Map&lt;kotlin.String, kotlin.Any&gt;**](kotlin.Any.md) |  |  [optional] |
 
 
 <a id="Method"></a>

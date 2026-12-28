@@ -45,16 +45,16 @@ class AirbnbApiTest : ShouldSpec() {
         should("test airbnbGetAvailabilityCalendar") {
             // uncomment below to test airbnbGetAvailabilityCalendar
             //val roomId : kotlin.String = roomId_example // kotlin.String | 
-            //val month : kotlin.Int = 56 // kotlin.Int | Start month (1-12)
-            //val year : kotlin.Int = 56 // kotlin.Int | Start year (current UTC year when omitted)
-            //val months : kotlin.Int = 56 // kotlin.Int | Number of months (max 12)
+            //val month : kotlin.Long = 789 // kotlin.Long | Start month (1-12)
+            //val year : kotlin.Long = 789 // kotlin.Long | Start year (current UTC year when omitted)
+            //val months : kotlin.Long = 789 // kotlin.Long | Number of months (max 12)
             //val currency : kotlin.String = currency_example // kotlin.String | 
             //val locale : kotlin.String = locale_example // kotlin.String | 
             //val prefer : kotlin.String = respond-async, wait=25 // kotlin.String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
             //val xCallbackURL : java.net.URI = xCallbackURL_example // java.net.URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.
             //val idempotencyKey : kotlin.String = idempotencyKey_example // kotlin.String | 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call's current state (`Idempotent-Replayed: true`) without running or billing it again; on a different call it is `409 idempotency_key_reused`. Applies to async calls only; on a synchronous call it is ignored. Wins over `idempotency_key`.
             //val async : kotlin.Boolean = true // kotlin.Boolean | Query form of `Prefer: respond-async`: `true` or `1` (also `yes`, `on`; `false`, `0`, `no`, `off` leave the call synchronous). Waits 25 s unless `async_wait` is given. Not sent to the scraper.
-            //val asyncWait : kotlin.Int = 56 // kotlin.Int | Seconds (0-120; values outside are clamped) to wait for the result before answering `202`. Implies async. Not sent to the scraper.
+            //val asyncWait : kotlin.Long = 789 // kotlin.Long | Seconds (0-120; values outside are clamped) to wait for the result before answering `202`. Implies async. Not sent to the scraper.
             //val callbackUrl : java.net.URI = callbackUrl_example // java.net.URI | Query form of `X-Callback-URL` (URL-encode it). Implies async; on its own the answer is an immediate `202` (wait 0). Not sent to the scraper.
             //val idempotencyKey2 : kotlin.String = idempotencyKey_example // kotlin.String | Query form of `Idempotency-Key`. Not sent to the scraper.
             //val result : kotlin.Any = apiInstance.airbnbGetAvailabilityCalendar(roomId, month, year, months, currency, locale, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2)
@@ -65,16 +65,16 @@ class AirbnbApiTest : ShouldSpec() {
         should("test airbnbGetExperienceDetail") {
             // uncomment below to test airbnbGetExperienceDetail
             //val experienceId : kotlin.String = experienceId_example // kotlin.String | 
-            //val adults : kotlin.Int = 56 // kotlin.Int | 
-            //val children : kotlin.Int = 56 // kotlin.Int | 
-            //val infants : kotlin.Int = 56 // kotlin.Int | 
+            //val adults : kotlin.Long = 789 // kotlin.Long | 
+            //val children : kotlin.Long = 789 // kotlin.Long | 
+            //val infants : kotlin.Long = 789 // kotlin.Long | 
             //val currency : kotlin.String = currency_example // kotlin.String | 
             //val locale : kotlin.String = locale_example // kotlin.String | 
             //val prefer : kotlin.String = respond-async, wait=25 // kotlin.String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
             //val xCallbackURL : java.net.URI = xCallbackURL_example // java.net.URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.
             //val idempotencyKey : kotlin.String = idempotencyKey_example // kotlin.String | 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call's current state (`Idempotent-Replayed: true`) without running or billing it again; on a different call it is `409 idempotency_key_reused`. Applies to async calls only; on a synchronous call it is ignored. Wins over `idempotency_key`.
             //val async : kotlin.Boolean = true // kotlin.Boolean | Query form of `Prefer: respond-async`: `true` or `1` (also `yes`, `on`; `false`, `0`, `no`, `off` leave the call synchronous). Waits 25 s unless `async_wait` is given. Not sent to the scraper.
-            //val asyncWait : kotlin.Int = 56 // kotlin.Int | Seconds (0-120; values outside are clamped) to wait for the result before answering `202`. Implies async. Not sent to the scraper.
+            //val asyncWait : kotlin.Long = 789 // kotlin.Long | Seconds (0-120; values outside are clamped) to wait for the result before answering `202`. Implies async. Not sent to the scraper.
             //val callbackUrl : java.net.URI = callbackUrl_example // java.net.URI | Query form of `X-Callback-URL` (URL-encode it). Implies async; on its own the answer is an immediate `202` (wait 0). Not sent to the scraper.
             //val idempotencyKey2 : kotlin.String = idempotencyKey_example // kotlin.String | Query form of `Idempotency-Key`. Not sent to the scraper.
             //val result : kotlin.Any = apiInstance.airbnbGetExperienceDetail(experienceId, adults, children, infants, currency, locale, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2)
@@ -85,14 +85,14 @@ class AirbnbApiTest : ShouldSpec() {
         should("test airbnbGetListingDetail") {
             // uncomment below to test airbnbGetListingDetail
             //val roomId : kotlin.String = roomId_example // kotlin.String | 
-            //val adults : kotlin.Int = 56 // kotlin.Int | 
+            //val adults : kotlin.Long = 789 // kotlin.Long | 
             //val currency : kotlin.String = currency_example // kotlin.String | 
             //val locale : kotlin.String = locale_example // kotlin.String | 
             //val prefer : kotlin.String = respond-async, wait=25 // kotlin.String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
             //val xCallbackURL : java.net.URI = xCallbackURL_example // java.net.URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.
             //val idempotencyKey : kotlin.String = idempotencyKey_example // kotlin.String | 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call's current state (`Idempotent-Replayed: true`) without running or billing it again; on a different call it is `409 idempotency_key_reused`. Applies to async calls only; on a synchronous call it is ignored. Wins over `idempotency_key`.
             //val async : kotlin.Boolean = true // kotlin.Boolean | Query form of `Prefer: respond-async`: `true` or `1` (also `yes`, `on`; `false`, `0`, `no`, `off` leave the call synchronous). Waits 25 s unless `async_wait` is given. Not sent to the scraper.
-            //val asyncWait : kotlin.Int = 56 // kotlin.Int | Seconds (0-120; values outside are clamped) to wait for the result before answering `202`. Implies async. Not sent to the scraper.
+            //val asyncWait : kotlin.Long = 789 // kotlin.Long | Seconds (0-120; values outside are clamped) to wait for the result before answering `202`. Implies async. Not sent to the scraper.
             //val callbackUrl : java.net.URI = callbackUrl_example // java.net.URI | Query form of `X-Callback-URL` (URL-encode it). Implies async; on its own the answer is an immediate `202` (wait 0). Not sent to the scraper.
             //val idempotencyKey2 : kotlin.String = idempotencyKey_example // kotlin.String | Query form of `Idempotency-Key`. Not sent to the scraper.
             //val result : kotlin.Any = apiInstance.airbnbGetListingDetail(roomId, adults, currency, locale, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2)
@@ -103,8 +103,8 @@ class AirbnbApiTest : ShouldSpec() {
         should("test airbnbGetListingReviews") {
             // uncomment below to test airbnbGetListingReviews
             //val roomId : kotlin.String = roomId_example // kotlin.String | 
-            //val limit : kotlin.Int = 56 // kotlin.Int | 
-            //val offset : kotlin.Int = 56 // kotlin.Int | 
+            //val limit : kotlin.Long = 789 // kotlin.Long | 
+            //val offset : kotlin.Long = 789 // kotlin.Long | 
             //val sort : kotlin.String = sort_example // kotlin.String | MOST_RECENT | RATING_DESC | RATING_ASC
             //val currency : kotlin.String = currency_example // kotlin.String | 
             //val locale : kotlin.String = locale_example // kotlin.String | 
@@ -112,7 +112,7 @@ class AirbnbApiTest : ShouldSpec() {
             //val xCallbackURL : java.net.URI = xCallbackURL_example // java.net.URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.
             //val idempotencyKey : kotlin.String = idempotencyKey_example // kotlin.String | 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call's current state (`Idempotent-Replayed: true`) without running or billing it again; on a different call it is `409 idempotency_key_reused`. Applies to async calls only; on a synchronous call it is ignored. Wins over `idempotency_key`.
             //val async : kotlin.Boolean = true // kotlin.Boolean | Query form of `Prefer: respond-async`: `true` or `1` (also `yes`, `on`; `false`, `0`, `no`, `off` leave the call synchronous). Waits 25 s unless `async_wait` is given. Not sent to the scraper.
-            //val asyncWait : kotlin.Int = 56 // kotlin.Int | Seconds (0-120; values outside are clamped) to wait for the result before answering `202`. Implies async. Not sent to the scraper.
+            //val asyncWait : kotlin.Long = 789 // kotlin.Long | Seconds (0-120; values outside are clamped) to wait for the result before answering `202`. Implies async. Not sent to the scraper.
             //val callbackUrl : java.net.URI = callbackUrl_example // java.net.URI | Query form of `X-Callback-URL` (URL-encode it). Implies async; on its own the answer is an immediate `202` (wait 0). Not sent to the scraper.
             //val idempotencyKey2 : kotlin.String = idempotencyKey_example // kotlin.String | Query form of `Idempotency-Key`. Not sent to the scraper.
             //val result : kotlin.Any = apiInstance.airbnbGetListingReviews(roomId, limit, offset, sort, currency, locale, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2)
@@ -130,7 +130,7 @@ class AirbnbApiTest : ShouldSpec() {
             //val xCallbackURL : java.net.URI = xCallbackURL_example // java.net.URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.
             //val idempotencyKey : kotlin.String = idempotencyKey_example // kotlin.String | 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call's current state (`Idempotent-Replayed: true`) without running or billing it again; on a different call it is `409 idempotency_key_reused`. Applies to async calls only; on a synchronous call it is ignored. Wins over `idempotency_key`.
             //val async : kotlin.Boolean = true // kotlin.Boolean | Query form of `Prefer: respond-async`: `true` or `1` (also `yes`, `on`; `false`, `0`, `no`, `off` leave the call synchronous). Waits 25 s unless `async_wait` is given. Not sent to the scraper.
-            //val asyncWait : kotlin.Int = 56 // kotlin.Int | Seconds (0-120; values outside are clamped) to wait for the result before answering `202`. Implies async. Not sent to the scraper.
+            //val asyncWait : kotlin.Long = 789 // kotlin.Long | Seconds (0-120; values outside are clamped) to wait for the result before answering `202`. Implies async. Not sent to the scraper.
             //val callbackUrl : java.net.URI = callbackUrl_example // java.net.URI | Query form of `X-Callback-URL` (URL-encode it). Implies async; on its own the answer is an immediate `202` (wait 0). Not sent to the scraper.
             //val idempotencyKey2 : kotlin.String = idempotencyKey_example // kotlin.String | Query form of `Idempotency-Key`. Not sent to the scraper.
             //val result : kotlin.Any = apiInstance.airbnbSearchExperiences(location, cursor, currency, locale, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2)
@@ -141,31 +141,31 @@ class AirbnbApiTest : ShouldSpec() {
         should("test airbnbSearchStays") {
             // uncomment below to test airbnbSearchStays
             //val location : kotlin.String = location_example // kotlin.String | Free-text place, e.g. 'Paris, France'
-            //val neLat : java.math.BigDecimal = 8.14 // java.math.BigDecimal | Map bounding-box NE latitude
-            //val neLng : java.math.BigDecimal = 8.14 // java.math.BigDecimal | Map bounding-box NE longitude
-            //val swLat : java.math.BigDecimal = 8.14 // java.math.BigDecimal | Map bounding-box SW latitude
-            //val swLng : java.math.BigDecimal = 8.14 // java.math.BigDecimal | Map bounding-box SW longitude
+            //val neLat : kotlin.Double = 1.2 // kotlin.Double | Map bounding-box NE latitude
+            //val neLng : kotlin.Double = 1.2 // kotlin.Double | Map bounding-box NE longitude
+            //val swLat : kotlin.Double = 1.2 // kotlin.Double | Map bounding-box SW latitude
+            //val swLng : kotlin.Double = 1.2 // kotlin.Double | Map bounding-box SW longitude
             //val checkIn : kotlin.String = checkIn_example // kotlin.String | Check-in date YYYY-MM-DD
             //val checkOut : kotlin.String = checkOut_example // kotlin.String | Check-out date YYYY-MM-DD
-            //val adults : kotlin.Int = 56 // kotlin.Int | 
-            //val children : kotlin.Int = 56 // kotlin.Int | 
-            //val infants : kotlin.Int = 56 // kotlin.Int | 
-            //val pets : kotlin.Int = 56 // kotlin.Int | 
-            //val priceMin : kotlin.Int = 56 // kotlin.Int | 
-            //val priceMax : kotlin.Int = 56 // kotlin.Int | 
-            //val minBedrooms : kotlin.Int = 56 // kotlin.Int | 
-            //val minBeds : kotlin.Int = 56 // kotlin.Int | 
-            //val minBathrooms : kotlin.Int = 56 // kotlin.Int | 
+            //val adults : kotlin.Long = 789 // kotlin.Long | 
+            //val children : kotlin.Long = 789 // kotlin.Long | 
+            //val infants : kotlin.Long = 789 // kotlin.Long | 
+            //val pets : kotlin.Long = 789 // kotlin.Long | 
+            //val priceMin : kotlin.Long = 789 // kotlin.Long | 
+            //val priceMax : kotlin.Long = 789 // kotlin.Long | 
+            //val minBedrooms : kotlin.Long = 789 // kotlin.Long | 
+            //val minBeds : kotlin.Long = 789 // kotlin.Long | 
+            //val minBathrooms : kotlin.Long = 789 // kotlin.Long | 
             //val roomType : kotlin.String = roomType_example // kotlin.String | e.g. 'Entire home/apt', 'Private room'
             //val cursor : kotlin.String = cursor_example // kotlin.String | next_page_cursor from a prior response
-            //val limit : kotlin.Int = 56 // kotlin.Int | 
+            //val limit : kotlin.Long = 789 // kotlin.Long | 
             //val currency : kotlin.String = currency_example // kotlin.String | ISO currency, e.g. USD, EUR
             //val locale : kotlin.String = locale_example // kotlin.String | Locale, e.g. en, fr
             //val prefer : kotlin.String = respond-async, wait=25 // kotlin.String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
             //val xCallbackURL : java.net.URI = xCallbackURL_example // java.net.URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.
             //val idempotencyKey : kotlin.String = idempotencyKey_example // kotlin.String | 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call's current state (`Idempotent-Replayed: true`) without running or billing it again; on a different call it is `409 idempotency_key_reused`. Applies to async calls only; on a synchronous call it is ignored. Wins over `idempotency_key`.
             //val async : kotlin.Boolean = true // kotlin.Boolean | Query form of `Prefer: respond-async`: `true` or `1` (also `yes`, `on`; `false`, `0`, `no`, `off` leave the call synchronous). Waits 25 s unless `async_wait` is given. Not sent to the scraper.
-            //val asyncWait : kotlin.Int = 56 // kotlin.Int | Seconds (0-120; values outside are clamped) to wait for the result before answering `202`. Implies async. Not sent to the scraper.
+            //val asyncWait : kotlin.Long = 789 // kotlin.Long | Seconds (0-120; values outside are clamped) to wait for the result before answering `202`. Implies async. Not sent to the scraper.
             //val callbackUrl : java.net.URI = callbackUrl_example // java.net.URI | Query form of `X-Callback-URL` (URL-encode it). Implies async; on its own the answer is an immediate `202` (wait 0). Not sent to the scraper.
             //val idempotencyKey2 : kotlin.String = idempotencyKey_example // kotlin.String | Query form of `Idempotency-Key`. Not sent to the scraper.
             //val result : kotlin.Any = apiInstance.airbnbSearchStays(location, neLat, neLng, swLat, swLng, checkIn, checkOut, adults, children, infants, pets, priceMin, priceMax, minBedrooms, minBeds, minBathrooms, roomType, cursor, limit, currency, locale, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2)

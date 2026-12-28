@@ -35,13 +35,13 @@ data class GitHubRepositoryLanguage (
     val name: kotlin.String,
 
     @Json(name = "percentage")
-    val percentage: java.math.BigDecimal? = null,
+    val percentage: kotlin.Double? = null,
 
     @Json(name = "color")
     val color: kotlin.String? = null,
 
     @Json(name = "bytes")
-    val bytes: kotlin.Int? = null
+    val bytes: kotlin.Long? = null
 
 ) : kotlin.collections.HashMap<String, kotlin.Any>() {
 

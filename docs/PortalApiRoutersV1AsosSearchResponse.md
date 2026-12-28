@@ -5,14 +5,14 @@
 | Name | Type | Description | Notes |
 | ------------ | ------------- | ------------- | ------------- |
 | **market** | **kotlin.String** |  |  |
-| **totalResults** | **kotlin.Int** |  |  |
-| **offset** | **kotlin.Int** |  |  |
-| **limit** | **kotlin.Int** |  |  |
+| **totalResults** | **kotlin.Long** |  |  |
+| **offset** | **kotlin.Long** |  |  |
+| **limit** | **kotlin.Long** |  |  |
 | **products** | [**kotlin.collections.List&lt;Product&gt;**](Product.md) |  |  |
-| **searchTerm** | [**Searchterm**](Searchterm.md) |  |  [optional] |
-| **categoryName** | [**Categoryname**](Categoryname.md) |  |  [optional] |
-| **nextOffset** | [**NextOffset**](NextOffset.md) |  |  [optional] |
-| **facets** | **kotlin.collections.List&lt;kotlin.collections.Map&lt;kotlin.String, kotlin.Any&gt;?&gt;** |  |  [optional] |
+| **searchTerm** | **kotlin.String** |  |  [optional] |
+| **categoryName** | **kotlin.String** |  |  [optional] |
+| **nextOffset** | **kotlin.Long** |  |  [optional] |
+| **facets** | **kotlin.collections.List&lt;kotlin.collections.Map&lt;kotlin.String, kotlin.Any&gt;&gt;** |  |  [optional] |
 
 
 

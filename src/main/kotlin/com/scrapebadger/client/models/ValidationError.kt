@@ -15,7 +15,6 @@
 
 package com.scrapebadger.client.models
 
-import com.scrapebadger.client.models.ValidationErrorLocInner
 
 import com.squareup.moshi.Json
 import com.squareup.moshi.JsonClass
@@ -32,7 +31,7 @@ import com.squareup.moshi.JsonClass
 data class ValidationError (
 
     @Json(name = "loc")
-    val loc: kotlin.collections.List<ValidationErrorLocInner>,
+    val loc: kotlin.collections.List<kotlin.Any>,
 
     @Json(name = "msg")
     val msg: kotlin.String,

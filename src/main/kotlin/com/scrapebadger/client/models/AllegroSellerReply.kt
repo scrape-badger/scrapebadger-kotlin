@@ -49,7 +49,7 @@ data class AllegroSellerReply (
     val createdAt: kotlin.String?,
 
     @Json(name = "created_utc")
-    val createdUtc: java.math.BigDecimal?
+    val createdUtc: kotlin.Double?
 
 ) {
 

@@ -50,13 +50,13 @@ data class AllegroPage (
     val order: kotlin.String,
 
     @Json(name = "available_count")
-    val availableCount: kotlin.Int?,
+    val availableCount: kotlin.Long?,
 
     @Json(name = "products_count")
-    val productsCount: kotlin.Int?,
+    val productsCount: kotlin.Long?,
 
     @Json(name = "applied_filters_count")
-    val appliedFiltersCount: kotlin.Int?,
+    val appliedFiltersCount: kotlin.Long?,
 
     @Json(name = "products_listing")
     val productsListing: kotlin.Boolean?,
@@ -68,16 +68,16 @@ data class AllegroPage (
     val market: kotlin.String,
 
     @Json(name = "page")
-    val page: kotlin.Int,
+    val page: kotlin.Long,
 
     @Json(name = "total_results")
-    val totalResults: kotlin.Int,
+    val totalResults: kotlin.Long,
 
     @Json(name = "total_pages")
-    val totalPages: kotlin.Int,
+    val totalPages: kotlin.Long,
 
     @Json(name = "next_page")
-    val nextPage: kotlin.Int?,
+    val nextPage: kotlin.Long?,
 
     @Json(name = "items")
     val items: kotlin.collections.List<AllegroItem>,

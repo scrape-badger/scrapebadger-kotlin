@@ -19,20 +19,7 @@ import io.kotlintest.shouldBe
 import io.kotlintest.specs.ShouldSpec
 
 import com.scrapebadger.client.models.Product
-import com.scrapebadger.client.models.Brandid
-import com.scrapebadger.client.models.Brandname
-import com.scrapebadger.client.models.Colour
-import com.scrapebadger.client.models.Colourwayid
-import com.scrapebadger.client.models.Description1
-import com.scrapebadger.client.models.Gender
-import com.scrapebadger.client.models.Imageurl
-import com.scrapebadger.client.models.Isinstock
-import com.scrapebadger.client.models.Isrestockingsoon
-import com.scrapebadger.client.models.Issellingfast
-import com.scrapebadger.client.models.ProductPrice
-import com.scrapebadger.client.models.Productcode
-import com.scrapebadger.client.models.Ratings
-import com.scrapebadger.client.models.Url
+import com.scrapebadger.client.models.Price
 import com.scrapebadger.client.models.Variant
 
 class ProductTest : ShouldSpec() {

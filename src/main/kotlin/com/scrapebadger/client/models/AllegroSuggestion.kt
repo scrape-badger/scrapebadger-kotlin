@@ -65,7 +65,7 @@ data class AllegroSuggestion (
     val imageSize: kotlin.String? = "",
 
     @Json(name = "image_aspect")
-    val imageAspect: java.math.BigDecimal? = null
+    val imageAspect: kotlin.Double? = null
 
 ) {
 

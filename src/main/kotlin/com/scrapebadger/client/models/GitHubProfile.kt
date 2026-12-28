@@ -38,7 +38,7 @@ import com.squareup.moshi.JsonClass
  * @param description 
  * @param pronouns 
  * @param localTime 
- * @param utcOffset 
+ * @param utcOffset Public profile UTC offset in hours.
  * @param company 
  * @param location 
  * @param email 
@@ -47,7 +47,7 @@ import com.squareup.moshi.JsonClass
  * @param hireable 
  * @param socialAccounts 
  * @param status 
- * @param followers 
+ * @param followers Exact when public metadata is available.
  * @param following 
  * @param repos 
  * @param publicRepos 
@@ -92,7 +92,7 @@ data class GitHubProfile (
     val isOrganization: kotlin.Boolean,
 
     @Json(name = "id")
-    val id: kotlin.Int? = null,
+    val id: kotlin.Long? = null,
 
     @Json(name = "node_id")
     val nodeId: kotlin.String? = null,
@@ -124,8 +124,9 @@ data class GitHubProfile (
     @Json(name = "local_time")
     val localTime: kotlin.String? = null,
 
+    /* Public profile UTC offset in hours. */
     @Json(name = "utc_offset")
-    val utcOffset: java.math.BigDecimal? = null,
+    val utcOffset: kotlin.Double? = null,
 
     @Json(name = "company")
     val company: kotlin.String? = null,
@@ -151,29 +152,30 @@ data class GitHubProfile (
     @Json(name = "status")
     val status: GitHubStatus? = null,
 
+    /* Exact when public metadata is available. */
     @Json(name = "followers")
-    val followers: kotlin.Int? = null,
+    val followers: kotlin.Long? = null,
 
     @Json(name = "following")
-    val following: kotlin.Int? = null,
+    val following: kotlin.Long? = null,
 
     @Json(name = "repos")
-    val repos: kotlin.Int? = null,
+    val repos: kotlin.Long? = null,
 
     @Json(name = "public_repos")
-    val publicRepos: kotlin.Int? = null,
+    val publicRepos: kotlin.Long? = null,
 
     @Json(name = "public_gists")
-    val publicGists: kotlin.Int? = null,
+    val publicGists: kotlin.Long? = null,
 
     @Json(name = "followers_display_count")
-    val followersDisplayCount: kotlin.Int? = null,
+    val followersDisplayCount: kotlin.Long? = null,
 
     @Json(name = "following_display_count")
-    val followingDisplayCount: kotlin.Int? = null,
+    val followingDisplayCount: kotlin.Long? = null,
 
     @Json(name = "repos_display_count")
-    val reposDisplayCount: kotlin.Int? = null,
+    val reposDisplayCount: kotlin.Long? = null,
 
     @Json(name = "followers_approximate")
     val followersApproximate: kotlin.Boolean? = null,
@@ -185,25 +187,25 @@ data class GitHubProfile (
     val reposApproximate: kotlin.Boolean? = null,
 
     @Json(name = "starred_count")
-    val starredCount: kotlin.Int? = null,
+    val starredCount: kotlin.Long? = null,
 
     @Json(name = "starred_count_approximate")
     val starredCountApproximate: kotlin.Boolean? = null,
 
     @Json(name = "projects_count")
-    val projectsCount: kotlin.Int? = null,
+    val projectsCount: kotlin.Long? = null,
 
     @Json(name = "projects_count_approximate")
     val projectsCountApproximate: kotlin.Boolean? = null,
 
     @Json(name = "packages_count")
-    val packagesCount: kotlin.Int? = null,
+    val packagesCount: kotlin.Long? = null,
 
     @Json(name = "packages_count_approximate")
     val packagesCountApproximate: kotlin.Boolean? = null,
 
     @Json(name = "sponsoring_count")
-    val sponsoringCount: kotlin.Int? = null,
+    val sponsoringCount: kotlin.Long? = null,
 
     @Json(name = "sponsoring_count_approximate")
     val sponsoringCountApproximate: kotlin.Boolean? = null,
@@ -224,22 +226,22 @@ data class GitHubProfile (
     val hasRepositoryProjects: kotlin.Boolean? = null,
 
     @Json(name = "created_at")
-    val createdAt: kotlin.String? = null,
+    val createdAt: java.time.OffsetDateTime? = null,
 
     @Json(name = "created_utc")
-    val createdUtc: java.math.BigDecimal? = null,
+    val createdUtc: kotlin.Double? = null,
 
     @Json(name = "updated_at")
-    val updatedAt: kotlin.String? = null,
+    val updatedAt: java.time.OffsetDateTime? = null,
 
     @Json(name = "updated_utc")
-    val updatedUtc: java.math.BigDecimal? = null,
+    val updatedUtc: kotlin.Double? = null,
 
     @Json(name = "archived_at")
-    val archivedAt: kotlin.String? = null,
+    val archivedAt: java.time.OffsetDateTime? = null,
 
     @Json(name = "archived_utc")
-    val archivedUtc: java.math.BigDecimal? = null
+    val archivedUtc: kotlin.Double? = null
 
 ) : kotlin.collections.HashMap<String, kotlin.Any>() {
 

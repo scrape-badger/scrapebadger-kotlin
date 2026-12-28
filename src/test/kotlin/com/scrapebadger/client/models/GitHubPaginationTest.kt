@@ -43,7 +43,7 @@ class GitHubPaginationTest : ShouldSpec() {
             //modelInstance.nextPage shouldBe ("TODO")
         }
 
-        // to test the property `nextPageToken`
+        // to test the property `nextPageToken` - Opaque cursor for the stars tab only.
         should("test nextPageToken") {
             // uncomment below to test the property
             //modelInstance.nextPageToken shouldBe ("TODO")

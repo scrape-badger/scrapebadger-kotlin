@@ -46,7 +46,7 @@ data class GitHubRepositoryReference (
     val link: kotlin.String,
 
     @Json(name = "id")
-    val id: kotlin.Int? = null,
+    val id: kotlin.Long? = null,
 
     @Json(name = "owner")
     val owner: GitHubRepositoryAccount? = null,

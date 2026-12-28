@@ -53,7 +53,7 @@ import com.squareup.moshi.JsonClass
  * @param fuelType 
  * @param transmission 
  * @param mileageKm 
- * @param firstRegistration 
+ * @param firstRegistration Month precision, YYYY-MM; no invented day.
  * @param registrationYear 
  * @param registrationMonth 
  * @param powerKw 
@@ -94,7 +94,7 @@ data class AutoScout24Listing (
     val id: kotlin.String,
 
     @Json(name = "position")
-    val position: kotlin.Int,
+    val position: kotlin.Long,
 
     @Json(name = "title")
     val title: kotlin.String,
@@ -112,7 +112,7 @@ data class AutoScout24Listing (
     val onlinePurchaseImages: kotlin.collections.List<kotlin.String>? = null,
 
     @Json(name = "price")
-    val price: java.math.BigDecimal? = null,
+    val price: kotlin.Double? = null,
 
     @Json(name = "currency")
     val currency: kotlin.String? = "EUR",
@@ -121,7 +121,7 @@ data class AutoScout24Listing (
     val priceFormatted: kotlin.String? = null,
 
     @Json(name = "price_evaluation")
-    val priceEvaluation: kotlin.Int? = null,
+    val priceEvaluation: kotlin.Long? = null,
 
     @Json(name = "price_evaluation_enabled")
     val priceEvaluationEnabled: kotlin.Boolean? = null,
@@ -148,7 +148,7 @@ data class AutoScout24Listing (
     val model: kotlin.String? = null,
 
     @Json(name = "model_id")
-    val modelId: kotlin.Int? = null,
+    val modelId: kotlin.Long? = null,
 
     @Json(name = "model_group")
     val modelGroup: kotlin.String? = null,
@@ -181,25 +181,26 @@ data class AutoScout24Listing (
     val transmission: kotlin.String? = null,
 
     @Json(name = "mileage_km")
-    val mileageKm: kotlin.Int? = null,
+    val mileageKm: kotlin.Long? = null,
 
+    /* Month precision, YYYY-MM; no invented day. */
     @Json(name = "first_registration")
     val firstRegistration: kotlin.String? = null,
 
     @Json(name = "registration_year")
-    val registrationYear: kotlin.Int? = null,
+    val registrationYear: kotlin.Long? = null,
 
     @Json(name = "registration_month")
-    val registrationMonth: kotlin.Int? = null,
+    val registrationMonth: kotlin.Long? = null,
 
     @Json(name = "power_kw")
-    val powerKw: java.math.BigDecimal? = null,
+    val powerKw: kotlin.Double? = null,
 
     @Json(name = "power_hp")
-    val powerHp: java.math.BigDecimal? = null,
+    val powerHp: kotlin.Double? = null,
 
     @Json(name = "displacement_cc")
-    val displacementCc: kotlin.Int? = null,
+    val displacementCc: kotlin.Long? = null,
 
     @Json(name = "is_damaged")
     val isDamaged: kotlin.Boolean? = null,
@@ -211,10 +212,10 @@ data class AutoScout24Listing (
     val availableAt: kotlin.String? = null,
 
     @Json(name = "available_utc")
-    val availableUtc: java.math.BigDecimal? = null,
+    val availableUtc: kotlin.Double? = null,
 
     @Json(name = "availability_in_days")
-    val availabilityInDays: kotlin.Int? = null,
+    val availabilityInDays: kotlin.Long? = null,
 
     @Json(name = "location")
     val location: kotlin.collections.Map<kotlin.String, kotlin.Any>? = null,
@@ -223,10 +224,10 @@ data class AutoScout24Listing (
     val seller: kotlin.collections.Map<kotlin.String, kotlin.Any>? = null,
 
     @Json(name = "rating")
-    val rating: java.math.BigDecimal? = null,
+    val rating: kotlin.Double? = null,
 
     @Json(name = "rating_count")
-    val ratingCount: kotlin.Int? = null,
+    val ratingCount: kotlin.Long? = null,
 
     @Json(name = "ratings_enabled")
     val ratingsEnabled: kotlin.Boolean? = null,

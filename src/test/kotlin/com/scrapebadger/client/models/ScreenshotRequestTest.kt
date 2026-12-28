@@ -31,13 +31,13 @@ class ScreenshotRequestTest : ShouldSpec() {
             //modelInstance.url shouldBe ("TODO")
         }
 
-        // to test the property `waitFor`
+        // to test the property `waitFor` - CSS selector to wait for before capturing (browser render).
         should("test waitFor") {
             // uncomment below to test the property
             //modelInstance.waitFor shouldBe ("TODO")
         }
 
-        // to test the property `country`
+        // to test the property `country` - Proxy exit country (ISO code).
         should("test country") {
             // uncomment below to test the property
             //modelInstance.country shouldBe ("TODO")
@@ -55,13 +55,13 @@ class ScreenshotRequestTest : ShouldSpec() {
             //modelInstance.fullPage shouldBe ("TODO")
         }
 
-        // to test the property `width`
+        // to test the property `width` - Viewport width in pixels.
         should("test width") {
             // uncomment below to test the property
             //modelInstance.width shouldBe ("TODO")
         }
 
-        // to test the property `height`
+        // to test the property `height` - Viewport height in pixels.
         should("test height") {
             // uncomment below to test the property
             //modelInstance.height shouldBe ("TODO")

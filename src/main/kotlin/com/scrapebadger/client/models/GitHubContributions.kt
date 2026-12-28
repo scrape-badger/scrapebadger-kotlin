@@ -42,7 +42,7 @@ import com.squareup.moshi.JsonClass
 data class GitHubContributions (
 
     @Json(name = "total")
-    val total: kotlin.Int,
+    val total: kotlin.Long,
 
     @Json(name = "calendar")
     val calendar: kotlin.collections.List<GitHubCalendarDay>,
@@ -60,7 +60,7 @@ data class GitHubContributions (
     val activity: kotlin.collections.List<GitHubActivityBlock>? = null,
 
     @Json(name = "private_contributions")
-    val privateContributions: kotlin.Int? = null,
+    val privateContributions: kotlin.Long? = null,
 
     @Json(name = "activity_from")
     val activityFrom: kotlin.String? = null,
@@ -72,7 +72,7 @@ data class GitHubContributions (
     val previousActivityUrl: kotlin.String? = null,
 
     @Json(name = "years")
-    val years: kotlin.collections.List<kotlin.Int>? = null
+    val years: kotlin.collections.List<kotlin.Long>? = null
 
 ) : kotlin.collections.HashMap<String, kotlin.Any>() {
 

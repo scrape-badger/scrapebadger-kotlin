@@ -7,7 +7,7 @@
 | **market** | **kotlin.String** |  |  |
 | **sourceUrl** | **kotlin.String** |  |  |
 | **filters** | [**kotlin.collections.Map&lt;kotlin.String, kotlin.Any&gt;**](kotlin.Any.md) |  |  |
-| **latencyMs** | **kotlin.Int** |  |  |
+| **latencyMs** | **kotlin.Long** |  |  |
 
 
 

@@ -23,12 +23,12 @@ import com.squareup.moshi.JsonClass
  * 
  *
  * @param url The page to fetch.
- * @param waitFor 
- * @param country 
+ * @param waitFor CSS selector to wait for before capturing (browser render).
+ * @param country Proxy exit country (ISO code).
  * @param proxyTier Proxy pool: simple, premium or ultra.
  * @param fullPage Capture the whole scrollable page instead of the viewport.
- * @param width 
- * @param height 
+ * @param width Viewport width in pixels.
+ * @param height Viewport height in pixels.
  */
 
 
@@ -38,9 +38,11 @@ data class ScreenshotRequest (
     @Json(name = "url")
     val url: kotlin.String,
 
+    /* CSS selector to wait for before capturing (browser render). */
     @Json(name = "wait_for")
     val waitFor: kotlin.String? = null,
 
+    /* Proxy exit country (ISO code). */
     @Json(name = "country")
     val country: kotlin.String? = null,
 
@@ -52,13 +54,15 @@ data class ScreenshotRequest (
     @Json(name = "full_page")
     val fullPage: kotlin.Boolean? = false,
 
+    /* Viewport width in pixels. */
     @Json(name = "width")
-    val width: kotlin.Int? = null,
+    val width: kotlin.Long? = null,
 
+    /* Viewport height in pixels. */
     @Json(name = "height")
-    val height: kotlin.Int? = null
+    val height: kotlin.Long? = null
 
-) : kotlin.collections.HashMap<String, kotlin.Any>() {
+) {
 
     /**
      * Proxy pool: simple, premium or ultra.

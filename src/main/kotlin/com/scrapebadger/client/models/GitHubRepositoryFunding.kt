@@ -40,7 +40,7 @@ data class GitHubRepositoryFunding (
     val links: kotlin.collections.List<GitHubFundingLink>? = null,
 
     @Json(name = "sponsorable_count")
-    val sponsorableCount: kotlin.Int? = null,
+    val sponsorableCount: kotlin.Long? = null,
 
     @Json(name = "sponsors_link")
     val sponsorsLink: kotlin.String? = null

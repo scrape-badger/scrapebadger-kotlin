@@ -47,7 +47,7 @@ import com.squareup.moshi.JsonClass
  * @param variant 
  * @param version 
  * @param mileageKm 
- * @param firstRegistration 
+ * @param firstRegistration Month precision, YYYY-MM; no invented day or timestamp.
  * @param registrationYear 
  * @param registrationMonth 
  * @param powerKw 
@@ -93,8 +93,8 @@ import com.squareup.moshi.JsonClass
  * @param warranty 
  * @param hasWarranty 
  * @param financingFlags 
- * @param financingAndInsurance 
- * @param onlinePurchase 
+ * @param financingAndInsurance Summary of the financing, insurance and leasing offers shown on the listing (no tracking links).
+ * @param onlinePurchase Online-purchase (smyle) details; null for ordinary dealer listings.
  * @param seals 
  * @param specialConditions 
  * @param searchResultType 
@@ -132,16 +132,16 @@ data class AutoScout24ListingDetail (
     val currency: kotlin.String? = "EUR",
 
     @Json(name = "price")
-    val price: java.math.BigDecimal? = null,
+    val price: kotlin.Double? = null,
 
     @Json(name = "price_formatted")
     val priceFormatted: kotlin.String? = null,
 
     @Json(name = "net_price")
-    val netPrice: java.math.BigDecimal? = null,
+    val netPrice: kotlin.Double? = null,
 
     @Json(name = "vat_rate")
-    val vatRate: java.math.BigDecimal? = null,
+    val vatRate: kotlin.Double? = null,
 
     @Json(name = "is_vat_deductible")
     val isVatDeductible: kotlin.Boolean? = null,
@@ -156,10 +156,10 @@ data class AutoScout24ListingDetail (
     val isFinalPrice: kotlin.Boolean? = null,
 
     @Json(name = "median_price")
-    val medianPrice: java.math.BigDecimal? = null,
+    val medianPrice: kotlin.Double? = null,
 
     @Json(name = "price_evaluation")
-    val priceEvaluation: kotlin.Int? = null,
+    val priceEvaluation: kotlin.Long? = null,
 
     @Json(name = "price_details")
     val priceDetails: kotlin.collections.Map<kotlin.String, kotlin.Any>? = null,
@@ -183,25 +183,26 @@ data class AutoScout24ListingDetail (
     val version: kotlin.String? = null,
 
     @Json(name = "mileage_km")
-    val mileageKm: kotlin.Int? = null,
+    val mileageKm: kotlin.Long? = null,
 
+    /* Month precision, YYYY-MM; no invented day or timestamp. */
     @Json(name = "first_registration")
     val firstRegistration: kotlin.String? = null,
 
     @Json(name = "registration_year")
-    val registrationYear: kotlin.Int? = null,
+    val registrationYear: kotlin.Long? = null,
 
     @Json(name = "registration_month")
-    val registrationMonth: kotlin.Int? = null,
+    val registrationMonth: kotlin.Long? = null,
 
     @Json(name = "power_kw")
-    val powerKw: java.math.BigDecimal? = null,
+    val powerKw: kotlin.Double? = null,
 
     @Json(name = "power_hp")
-    val powerHp: java.math.BigDecimal? = null,
+    val powerHp: kotlin.Double? = null,
 
     @Json(name = "displacement_cc")
-    val displacementCc: kotlin.Int? = null,
+    val displacementCc: kotlin.Long? = null,
 
     @Json(name = "transmission")
     val transmission: kotlin.String? = null,
@@ -216,10 +217,10 @@ data class AutoScout24ListingDetail (
     val fuelType: kotlin.String? = null,
 
     @Json(name = "seats")
-    val seats: kotlin.Int? = null,
+    val seats: kotlin.Long? = null,
 
     @Json(name = "doors")
-    val doors: kotlin.Int? = null,
+    val doors: kotlin.Long? = null,
 
     /* Complete useful native specifications, including rawData, energy and history. */
     @Json(name = "vehicle")
@@ -241,7 +242,7 @@ data class AutoScout24ListingDetail (
     val isCoverImagePlaceholder: kotlin.Boolean? = null,
 
     @Json(name = "cover_image_attractiveness")
-    val coverImageAttractiveness: java.math.BigDecimal? = null,
+    val coverImageAttractiveness: kotlin.Double? = null,
 
     @Json(name = "youtube_link")
     val youtubeLink: kotlin.String? = null,
@@ -271,13 +272,13 @@ data class AutoScout24ListingDetail (
     val ratings: kotlin.collections.Map<kotlin.String, kotlin.Any>? = null,
 
     @Json(name = "rating")
-    val rating: java.math.BigDecimal? = null,
+    val rating: kotlin.Double? = null,
 
     @Json(name = "rating_count")
-    val ratingCount: kotlin.Int? = null,
+    val ratingCount: kotlin.Long? = null,
 
     @Json(name = "recommend_percentage")
-    val recommendPercentage: java.math.BigDecimal? = null,
+    val recommendPercentage: kotlin.Double? = null,
 
     @Json(name = "whatsapp_number")
     val whatsappNumber: kotlin.String? = null,
@@ -304,13 +305,13 @@ data class AutoScout24ListingDetail (
     val availableAt: kotlin.String? = null,
 
     @Json(name = "available_utc")
-    val availableUtc: java.math.BigDecimal? = null,
+    val availableUtc: kotlin.Double? = null,
 
     @Json(name = "created_at")
     val createdAt: kotlin.String? = null,
 
     @Json(name = "created_utc")
-    val createdUtc: java.math.BigDecimal? = null,
+    val createdUtc: kotlin.Double? = null,
 
     @Json(name = "leasing_details")
     val leasingDetails: kotlin.Any? = null,
@@ -324,9 +325,11 @@ data class AutoScout24ListingDetail (
     @Json(name = "financing_flags")
     val financingFlags: kotlin.Any? = null,
 
+    /* Summary of the financing, insurance and leasing offers shown on the listing (no tracking links). */
     @Json(name = "financing_and_insurance")
     val financingAndInsurance: kotlin.Any? = null,
 
+    /* Online-purchase (smyle) details; null for ordinary dealer listings. */
     @Json(name = "online_purchase")
     val onlinePurchase: kotlin.Any? = null,
 

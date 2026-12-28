@@ -74,7 +74,7 @@ class ASOSApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory = 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun asosGetProductDetail(productId: kotlin.Int, market: kotlin.String? = "uk", store: kotlin.String? = null, country: kotlin.String? = null, currency: kotlin.String? = null, language: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : ProductResponse {
+    fun asosGetProductDetail(productId: kotlin.Long, market: kotlin.String? = "uk", store: kotlin.String? = null, country: kotlin.String? = null, currency: kotlin.String? = null, language: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : ProductResponse {
         val localVarResponse = asosGetProductDetailWithHttpInfo(productId = productId, market = market, store = store, country = country, currency = currency, language = language, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -114,7 +114,7 @@ class ASOSApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory = 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun asosGetProductDetailWithHttpInfo(productId: kotlin.Int, market: kotlin.String?, store: kotlin.String?, country: kotlin.String?, currency: kotlin.String?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<ProductResponse?> {
+    fun asosGetProductDetailWithHttpInfo(productId: kotlin.Long, market: kotlin.String?, store: kotlin.String?, country: kotlin.String?, currency: kotlin.String?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<ProductResponse?> {
         val localVariableConfig = asosGetProductDetailRequestConfig(productId = productId, market = market, store = store, country = country, currency = currency, language = language, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, ProductResponse>(
@@ -140,7 +140,7 @@ class ASOSApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory = 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun asosGetProductDetailRequestConfig(productId: kotlin.Int, market: kotlin.String?, store: kotlin.String?, country: kotlin.String?, currency: kotlin.String?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun asosGetProductDetailRequestConfig(productId: kotlin.Long, market: kotlin.String?, store: kotlin.String?, country: kotlin.String?, currency: kotlin.String?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -213,7 +213,7 @@ class ASOSApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory = 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun asosGetStockAndPrices(productIds: kotlin.String, market: kotlin.String? = "uk", store: kotlin.String? = null, country: kotlin.String? = null, currency: kotlin.String? = null, language: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : StockResponse {
+    fun asosGetStockAndPrices(productIds: kotlin.String, market: kotlin.String? = "uk", store: kotlin.String? = null, country: kotlin.String? = null, currency: kotlin.String? = null, language: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : StockResponse {
         val localVarResponse = asosGetStockAndPricesWithHttpInfo(productIds = productIds, market = market, store = store, country = country, currency = currency, language = language, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -253,7 +253,7 @@ class ASOSApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory = 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun asosGetStockAndPricesWithHttpInfo(productIds: kotlin.String, market: kotlin.String?, store: kotlin.String?, country: kotlin.String?, currency: kotlin.String?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<StockResponse?> {
+    fun asosGetStockAndPricesWithHttpInfo(productIds: kotlin.String, market: kotlin.String?, store: kotlin.String?, country: kotlin.String?, currency: kotlin.String?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<StockResponse?> {
         val localVariableConfig = asosGetStockAndPricesRequestConfig(productIds = productIds, market = market, store = store, country = country, currency = currency, language = language, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, StockResponse>(
@@ -279,7 +279,7 @@ class ASOSApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory = 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun asosGetStockAndPricesRequestConfig(productIds: kotlin.String, market: kotlin.String?, store: kotlin.String?, country: kotlin.String?, currency: kotlin.String?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun asosGetStockAndPricesRequestConfig(productIds: kotlin.String, market: kotlin.String?, store: kotlin.String?, country: kotlin.String?, currency: kotlin.String?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -370,7 +370,7 @@ class ASOSApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory = 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun asosListCategories(gender: GenderAsosListCategories? = GenderAsosListCategories.men, market: kotlin.String? = "uk", store: kotlin.String? = null, country: kotlin.String? = null, currency: kotlin.String? = null, language: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun asosListCategories(gender: GenderAsosListCategories? = GenderAsosListCategories.men, market: kotlin.String? = "uk", store: kotlin.String? = null, country: kotlin.String? = null, currency: kotlin.String? = null, language: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = asosListCategoriesWithHttpInfo(gender = gender, market = market, store = store, country = country, currency = currency, language = language, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -410,7 +410,7 @@ class ASOSApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory = 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun asosListCategoriesWithHttpInfo(gender: GenderAsosListCategories?, market: kotlin.String?, store: kotlin.String?, country: kotlin.String?, currency: kotlin.String?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun asosListCategoriesWithHttpInfo(gender: GenderAsosListCategories?, market: kotlin.String?, store: kotlin.String?, country: kotlin.String?, currency: kotlin.String?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = asosListCategoriesRequestConfig(gender = gender, market = market, store = store, country = country, currency = currency, language = language, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -436,7 +436,7 @@ class ASOSApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory = 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun asosListCategoriesRequestConfig(gender: GenderAsosListCategories?, market: kotlin.String?, store: kotlin.String?, country: kotlin.String?, currency: kotlin.String?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun asosListCategoriesRequestConfig(gender: GenderAsosListCategories?, market: kotlin.String?, store: kotlin.String?, country: kotlin.String?, currency: kotlin.String?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -506,7 +506,7 @@ class ASOSApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory = 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun asosListMarkets(prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun asosListMarkets(prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = asosListMarketsWithHttpInfo(prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -540,7 +540,7 @@ class ASOSApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory = 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun asosListMarketsWithHttpInfo(prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun asosListMarketsWithHttpInfo(prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = asosListMarketsRequestConfig(prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -560,7 +560,7 @@ class ASOSApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory = 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun asosListMarketsRequestConfig(prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun asosListMarketsRequestConfig(prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -619,7 +619,7 @@ class ASOSApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory = 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun asosListSearchFilters(query: kotlin.String? = null, categoryId: kotlin.Int? = null, market: kotlin.String? = "uk", store: kotlin.String? = null, country: kotlin.String? = null, currency: kotlin.String? = null, language: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun asosListSearchFilters(query: kotlin.String? = null, categoryId: kotlin.Long? = null, market: kotlin.String? = "uk", store: kotlin.String? = null, country: kotlin.String? = null, currency: kotlin.String? = null, language: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = asosListSearchFiltersWithHttpInfo(query = query, categoryId = categoryId, market = market, store = store, country = country, currency = currency, language = language, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -660,7 +660,7 @@ class ASOSApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory = 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun asosListSearchFiltersWithHttpInfo(query: kotlin.String?, categoryId: kotlin.Int?, market: kotlin.String?, store: kotlin.String?, country: kotlin.String?, currency: kotlin.String?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun asosListSearchFiltersWithHttpInfo(query: kotlin.String?, categoryId: kotlin.Long?, market: kotlin.String?, store: kotlin.String?, country: kotlin.String?, currency: kotlin.String?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = asosListSearchFiltersRequestConfig(query = query, categoryId = categoryId, market = market, store = store, country = country, currency = currency, language = language, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -687,7 +687,7 @@ class ASOSApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory = 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun asosListSearchFiltersRequestConfig(query: kotlin.String?, categoryId: kotlin.Int?, market: kotlin.String?, store: kotlin.String?, country: kotlin.String?, currency: kotlin.String?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun asosListSearchFiltersRequestConfig(query: kotlin.String?, categoryId: kotlin.Long?, market: kotlin.String?, store: kotlin.String?, country: kotlin.String?, currency: kotlin.String?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -765,8 +765,8 @@ class ASOSApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory = 
      * Search by query, category_id, or both. Includes price, images and filter facets.
      * @param query Keyword, e.g. shoes (optional)
      * @param categoryId Category id from navigation (optional)
-     * @param offset  (optional, default to 0)
-     * @param limit  (optional, default to 48)
+     * @param offset  (optional, default to 0L)
+     * @param limit  (optional, default to 48L)
      * @param sort  (optional, default to recommended)
      * @param brand Comma-separated brand facet ids (optional)
      * @param colour Comma-separated colour facet ids (optional)
@@ -794,7 +794,7 @@ class ASOSApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory = 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun asosSearchProducts(query: kotlin.String? = null, categoryId: kotlin.Int? = null, offset: kotlin.Int? = 0, limit: kotlin.Int? = 48, sort: SortAsosSearchProducts? = SortAsosSearchProducts.recommended, brand: kotlin.String? = null, colour: kotlin.String? = null, size: kotlin.String? = null, minPrice: java.math.BigDecimal? = null, maxPrice: java.math.BigDecimal? = null, market: kotlin.String? = "uk", store: kotlin.String? = null, country: kotlin.String? = null, currency: kotlin.String? = null, language: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : PortalApiRoutersV1AsosSearchResponse {
+    fun asosSearchProducts(query: kotlin.String? = null, categoryId: kotlin.Long? = null, offset: kotlin.Long? = 0L, limit: kotlin.Long? = 48L, sort: SortAsosSearchProducts? = SortAsosSearchProducts.recommended, brand: kotlin.String? = null, colour: kotlin.String? = null, size: kotlin.String? = null, minPrice: kotlin.Double? = null, maxPrice: kotlin.Double? = null, market: kotlin.String? = "uk", store: kotlin.String? = null, country: kotlin.String? = null, currency: kotlin.String? = null, language: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : PortalApiRoutersV1AsosSearchResponse {
         val localVarResponse = asosSearchProductsWithHttpInfo(query = query, categoryId = categoryId, offset = offset, limit = limit, sort = sort, brand = brand, colour = colour, size = size, minPrice = minPrice, maxPrice = maxPrice, market = market, store = store, country = country, currency = currency, language = language, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -817,8 +817,8 @@ class ASOSApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory = 
      * Search by query, category_id, or both. Includes price, images and filter facets.
      * @param query Keyword, e.g. shoes (optional)
      * @param categoryId Category id from navigation (optional)
-     * @param offset  (optional, default to 0)
-     * @param limit  (optional, default to 48)
+     * @param offset  (optional, default to 0L)
+     * @param limit  (optional, default to 48L)
      * @param sort  (optional, default to recommended)
      * @param brand Comma-separated brand facet ids (optional)
      * @param colour Comma-separated colour facet ids (optional)
@@ -843,7 +843,7 @@ class ASOSApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory = 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun asosSearchProductsWithHttpInfo(query: kotlin.String?, categoryId: kotlin.Int?, offset: kotlin.Int?, limit: kotlin.Int?, sort: SortAsosSearchProducts?, brand: kotlin.String?, colour: kotlin.String?, size: kotlin.String?, minPrice: java.math.BigDecimal?, maxPrice: java.math.BigDecimal?, market: kotlin.String?, store: kotlin.String?, country: kotlin.String?, currency: kotlin.String?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<PortalApiRoutersV1AsosSearchResponse?> {
+    fun asosSearchProductsWithHttpInfo(query: kotlin.String?, categoryId: kotlin.Long?, offset: kotlin.Long?, limit: kotlin.Long?, sort: SortAsosSearchProducts?, brand: kotlin.String?, colour: kotlin.String?, size: kotlin.String?, minPrice: kotlin.Double?, maxPrice: kotlin.Double?, market: kotlin.String?, store: kotlin.String?, country: kotlin.String?, currency: kotlin.String?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<PortalApiRoutersV1AsosSearchResponse?> {
         val localVariableConfig = asosSearchProductsRequestConfig(query = query, categoryId = categoryId, offset = offset, limit = limit, sort = sort, brand = brand, colour = colour, size = size, minPrice = minPrice, maxPrice = maxPrice, market = market, store = store, country = country, currency = currency, language = language, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, PortalApiRoutersV1AsosSearchResponse>(
@@ -856,8 +856,8 @@ class ASOSApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory = 
      *
      * @param query Keyword, e.g. shoes (optional)
      * @param categoryId Category id from navigation (optional)
-     * @param offset  (optional, default to 0)
-     * @param limit  (optional, default to 48)
+     * @param offset  (optional, default to 0L)
+     * @param limit  (optional, default to 48L)
      * @param sort  (optional, default to recommended)
      * @param brand Comma-separated brand facet ids (optional)
      * @param colour Comma-separated colour facet ids (optional)
@@ -878,7 +878,7 @@ class ASOSApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory = 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun asosSearchProductsRequestConfig(query: kotlin.String?, categoryId: kotlin.Int?, offset: kotlin.Int?, limit: kotlin.Int?, sort: SortAsosSearchProducts?, brand: kotlin.String?, colour: kotlin.String?, size: kotlin.String?, minPrice: java.math.BigDecimal?, maxPrice: java.math.BigDecimal?, market: kotlin.String?, store: kotlin.String?, country: kotlin.String?, currency: kotlin.String?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun asosSearchProductsRequestConfig(query: kotlin.String?, categoryId: kotlin.Long?, offset: kotlin.Long?, limit: kotlin.Long?, sort: SortAsosSearchProducts?, brand: kotlin.String?, colour: kotlin.String?, size: kotlin.String?, minPrice: kotlin.Double?, maxPrice: kotlin.Double?, market: kotlin.String?, store: kotlin.String?, country: kotlin.String?, currency: kotlin.String?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -981,7 +981,7 @@ class ASOSApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory = 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun asosSearchSuggestions(query: kotlin.String, market: kotlin.String? = "uk", store: kotlin.String? = null, country: kotlin.String? = null, currency: kotlin.String? = null, language: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun asosSearchSuggestions(query: kotlin.String, market: kotlin.String? = "uk", store: kotlin.String? = null, country: kotlin.String? = null, currency: kotlin.String? = null, language: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = asosSearchSuggestionsWithHttpInfo(query = query, market = market, store = store, country = country, currency = currency, language = language, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -1021,7 +1021,7 @@ class ASOSApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory = 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun asosSearchSuggestionsWithHttpInfo(query: kotlin.String, market: kotlin.String?, store: kotlin.String?, country: kotlin.String?, currency: kotlin.String?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun asosSearchSuggestionsWithHttpInfo(query: kotlin.String, market: kotlin.String?, store: kotlin.String?, country: kotlin.String?, currency: kotlin.String?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = asosSearchSuggestionsRequestConfig(query = query, market = market, store = store, country = country, currency = currency, language = language, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -1047,7 +1047,7 @@ class ASOSApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory = 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun asosSearchSuggestionsRequestConfig(query: kotlin.String, market: kotlin.String?, store: kotlin.String?, country: kotlin.String?, currency: kotlin.String?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun asosSearchSuggestionsRequestConfig(query: kotlin.String, market: kotlin.String?, store: kotlin.String?, country: kotlin.String?, currency: kotlin.String?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {

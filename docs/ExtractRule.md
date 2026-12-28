@@ -5,7 +5,7 @@
 | Name | Type | Description | Notes |
 | ------------ | ------------- | ------------- | ------------- |
 | **selector** | **kotlin.String** | CSS or XPath selector. |  |
-| **type** | [**inline**](#Type) |  |  [optional] |
+| **type** | [**inline**](#Type) | Selector language; inferred from the selector when unset. |  [optional] |
 | **all** | **kotlin.Boolean** | Return every match as a list, not just the first. |  [optional] |
 | **output** | [**inline**](#Output) | An element&#39;s text content, or its outer HTML. |  [optional] |
 

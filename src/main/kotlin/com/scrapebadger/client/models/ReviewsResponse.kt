@@ -31,7 +31,7 @@ import com.squareup.moshi.JsonClass
  * @param totalPages Pages reachable, at most 10.
  * @param totalReviews Reviews matching the filters.
  * @param hasMore 
- * @param filters The filters Trustpilot applied.
+ * @param filters 
  */
 
 
@@ -44,20 +44,19 @@ data class ReviewsResponse (
     val reviews: kotlin.collections.List<Review>,
 
     @Json(name = "page")
-    val page: kotlin.Int,
+    val page: kotlin.Long,
 
     /* Pages reachable, at most 10. */
     @Json(name = "total_pages")
-    val totalPages: kotlin.Int,
+    val totalPages: kotlin.Long,
 
     /* Reviews matching the filters. */
     @Json(name = "total_reviews")
-    val totalReviews: kotlin.Int,
+    val totalReviews: kotlin.Long,
 
     @Json(name = "has_more")
     val hasMore: kotlin.Boolean,
 
-    /* The filters Trustpilot applied. */
     @Json(name = "filters")
     val filters: AppliedFilters
 

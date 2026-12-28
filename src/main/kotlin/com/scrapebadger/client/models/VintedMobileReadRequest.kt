@@ -37,7 +37,7 @@ data class VintedMobileReadRequest (
     @Json(name = "parameters")
     val parameters: kotlin.collections.Map<kotlin.String, kotlin.Any>? = null
 
-) : kotlin.collections.HashMap<String, kotlin.Any>() {
+) {
 
 
 }

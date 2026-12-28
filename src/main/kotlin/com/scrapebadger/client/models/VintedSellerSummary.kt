@@ -38,7 +38,7 @@ import com.squareup.moshi.JsonClass
 data class VintedSellerSummary (
 
     @Json(name = "id")
-    val id: kotlin.Int,
+    val id: kotlin.Long,
 
     @Json(name = "login")
     val login: kotlin.String? = "",
@@ -50,13 +50,13 @@ data class VintedSellerSummary (
     val business: kotlin.Boolean? = false,
 
     @Json(name = "feedback_count")
-    val feedbackCount: kotlin.Int? = 0,
+    val feedbackCount: kotlin.Long? = 0L,
 
     @Json(name = "feedback_reputation")
-    val feedbackReputation: java.math.BigDecimal? = java.math.BigDecimal("0.0"),
+    val feedbackReputation: kotlin.Double? = 0.0,
 
     @Json(name = "item_count")
-    val itemCount: kotlin.Int? = 0,
+    val itemCount: kotlin.Long? = 0L,
 
     @Json(name = "location")
     val location: kotlin.String? = null,

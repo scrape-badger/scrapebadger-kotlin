@@ -5,7 +5,7 @@
 | Name | Type | Description | Notes |
 | ------------ | ------------- | ------------- | ------------- |
 | **id** | **kotlin.String** |  |  |
-| **rating** | **kotlin.Int** |  |  |
+| **rating** | **kotlin.Long** |  |  |
 | **text** | **kotlin.String** |  |  |
 | **consumerName** | **kotlin.String** |  |  |
 | **publishedAt** | **kotlin.String** |  |  [optional] |

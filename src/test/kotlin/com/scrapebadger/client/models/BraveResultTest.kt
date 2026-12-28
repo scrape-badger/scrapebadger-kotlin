@@ -19,44 +19,6 @@ import io.kotlintest.shouldBe
 import io.kotlintest.specs.ShouldSpec
 
 import com.scrapebadger.client.models.BraveResult
-import com.scrapebadger.client.models.Age
-import com.scrapebadger.client.models.Article
-import com.scrapebadger.client.models.Book
-import com.scrapebadger.client.models.Cluster
-import com.scrapebadger.client.models.Confidence
-import com.scrapebadger.client.models.Data
-import com.scrapebadger.client.models.DeepResults
-import com.scrapebadger.client.models.Description
-import com.scrapebadger.client.models.DisplayUrl
-import com.scrapebadger.client.models.FamilyFriendly
-import com.scrapebadger.client.models.Faq
-import com.scrapebadger.client.models.IsLive
-import com.scrapebadger.client.models.Language1
-import com.scrapebadger.client.models.Location1
-import com.scrapebadger.client.models.MetaUrl
-import com.scrapebadger.client.models.Organization
-import com.scrapebadger.client.models.PageAge
-import com.scrapebadger.client.models.PageFetched
-import com.scrapebadger.client.models.PageFetchedAt
-import com.scrapebadger.client.models.PageFetchedUtc
-import com.scrapebadger.client.models.Product1
-import com.scrapebadger.client.models.ProductCluster
-import com.scrapebadger.client.models.Profile
-import com.scrapebadger.client.models.Properties
-import com.scrapebadger.client.models.PublishedAt
-import com.scrapebadger.client.models.PublishedUtc
-import com.scrapebadger.client.models.Qa
-import com.scrapebadger.client.models.Rating
-import com.scrapebadger.client.models.Recipe
-import com.scrapebadger.client.models.Review1
-import com.scrapebadger.client.models.SiteName
-import com.scrapebadger.client.models.Snippet
-import com.scrapebadger.client.models.Software
-import com.scrapebadger.client.models.Source
-import com.scrapebadger.client.models.Subtype
-import com.scrapebadger.client.models.Thumbnail
-import com.scrapebadger.client.models.Type
-import com.scrapebadger.client.models.Video
 
 class BraveResultTest : ShouldSpec() {
     init {

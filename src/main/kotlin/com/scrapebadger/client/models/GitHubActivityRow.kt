@@ -41,7 +41,7 @@ data class GitHubActivityRow (
     val text: kotlin.String,
 
     @Json(name = "count")
-    val count: kotlin.Int? = null,
+    val count: kotlin.Long? = null,
 
     @Json(name = "title")
     val title: kotlin.String? = null,
@@ -59,10 +59,10 @@ data class GitHubActivityRow (
     val links: kotlin.collections.List<GitHubTextLink>? = null,
 
     @Json(name = "created_at")
-    val createdAt: kotlin.String? = null,
+    val createdAt: java.time.OffsetDateTime? = null,
 
     @Json(name = "created_utc")
-    val createdUtc: java.math.BigDecimal? = null
+    val createdUtc: kotlin.Double? = null
 
 ) : kotlin.collections.HashMap<String, kotlin.Any>() {
 

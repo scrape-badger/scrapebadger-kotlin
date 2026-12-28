@@ -31,7 +31,7 @@ import com.squareup.moshi.JsonClass
 data class AgentTrialInfo (
 
     @Json(name = "credits_remaining")
-    val creditsRemaining: kotlin.Int,
+    val creditsRemaining: kotlin.Long,
 
     @Json(name = "claim_url")
     val claimUrl: kotlin.String,

@@ -41,10 +41,10 @@ data class FilterRuleUpdate (
     val query: kotlin.String? = null,
 
     @Json(name = "interval_seconds")
-    val intervalSeconds: java.math.BigDecimal? = null,
+    val intervalSeconds: kotlin.Double? = null,
 
     @Json(name = "max_results_per_poll")
-    val maxResultsPerPoll: kotlin.Int? = null,
+    val maxResultsPerPoll: kotlin.Long? = null,
 
     @Json(name = "status")
     val status: kotlin.String? = null,

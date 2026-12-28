@@ -4,11 +4,11 @@
 ## Properties
 | Name | Type | Description | Notes |
 | ------------ | ------------- | ------------- | ------------- |
-| **creditsBalance** | **kotlin.Int** |  |  |
-| **subscriptionCreditsBalance** | **kotlin.Int** |  |  |
-| **totalCreditsBalance** | **kotlin.Int** |  |  |
-| **maxConcurrency** | **kotlin.Int** |  |  |
-| **concurrentRequests** | **kotlin.Int** |  |  |
+| **creditsBalance** | **kotlin.Long** |  |  |
+| **subscriptionCreditsBalance** | **kotlin.Long** |  |  |
+| **totalCreditsBalance** | **kotlin.Long** |  |  |
+| **maxConcurrency** | **kotlin.Long** |  |  |
+| **concurrentRequests** | **kotlin.Long** |  |  |
 | **subscription** | [**SubscriptionInfo**](SubscriptionInfo.md) |  |  [optional] |
 | **agentTrial** | [**AgentTrialInfo**](AgentTrialInfo.md) |  |  [optional] |
 

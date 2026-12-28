@@ -24,8 +24,8 @@ import com.squareup.moshi.JsonClass
  *
  * @param success 
  * @param responseTimeMs Round-trip time in milliseconds
- * @param statusCode 
- * @param error 
+ * @param statusCode HTTP status code from the webhook URL
+ * @param error Error message if delivery failed
  */
 
 
@@ -36,11 +36,13 @@ data class WebhookTestResponse (
 
     /* Round-trip time in milliseconds */
     @Json(name = "response_time_ms")
-    val responseTimeMs: java.math.BigDecimal,
+    val responseTimeMs: kotlin.Double,
 
+    /* HTTP status code from the webhook URL */
     @Json(name = "status_code")
-    val statusCode: kotlin.Int? = null,
+    val statusCode: kotlin.Long? = null,
 
+    /* Error message if delivery failed */
     @Json(name = "error")
     val error: kotlin.String? = null
 

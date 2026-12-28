@@ -7,10 +7,10 @@
 | **id** | **kotlin.String** |  |  |
 | **name** | **kotlin.String** |  |  |
 | **domain** | **kotlin.String** |  |  |
-| **reviewCount** | **kotlin.Int** |  |  |
+| **reviewCount** | **kotlin.Long** |  |  |
 | **logoUrl** | **kotlin.String** |  |  [optional] |
-| **trustScore** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  [optional] |
-| **stars** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  [optional] |
+| **trustScore** | **kotlin.Double** |  |  [optional] |
+| **stars** | **kotlin.Double** |  |  [optional] |
 
 
 

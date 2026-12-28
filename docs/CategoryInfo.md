@@ -8,7 +8,7 @@
 | **name** | **kotlin.String** |  |  |
 | **subcategories** | [**kotlin.collections.List&lt;CategoryLevel&gt;**](CategoryLevel.md) |  |  |
 | **parentId** | **kotlin.String** |  |  [optional] |
-| **businessCount** | **kotlin.Int** |  |  [optional] |
+| **businessCount** | **kotlin.Long** |  |  [optional] |
 
 
 

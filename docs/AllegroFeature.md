@@ -7,10 +7,10 @@
 | **id** | **kotlin.String** |  |  |
 | **label** | **kotlin.String** |  |  |
 | **sentiment** | **kotlin.String** |  |  |
-| **mentions** | **kotlin.Int** |  |  |
-| **positive** | **kotlin.Int** |  |  |
-| **negative** | **kotlin.Int** |  |  |
-| **neutral** | **kotlin.Int** |  |  |
+| **mentions** | **kotlin.Long** |  |  |
+| **positive** | **kotlin.Long** |  |  |
+| **negative** | **kotlin.Long** |  |  |
+| **neutral** | **kotlin.Long** |  |  |
 
 
 

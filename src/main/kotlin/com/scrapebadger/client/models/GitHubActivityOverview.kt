@@ -45,16 +45,16 @@ data class GitHubActivityOverview (
     val repositories: kotlin.collections.List<GitHubNamedLink>? = null,
 
     @Json(name = "commits_percentage")
-    val commitsPercentage: kotlin.Int? = null,
+    val commitsPercentage: kotlin.Long? = null,
 
     @Json(name = "code_review_percentage")
-    val codeReviewPercentage: kotlin.Int? = null,
+    val codeReviewPercentage: kotlin.Long? = null,
 
     @Json(name = "pull_requests_percentage")
-    val pullRequestsPercentage: kotlin.Int? = null,
+    val pullRequestsPercentage: kotlin.Long? = null,
 
     @Json(name = "issues_percentage")
-    val issuesPercentage: kotlin.Int? = null
+    val issuesPercentage: kotlin.Long? = null
 
 ) : kotlin.collections.HashMap<String, kotlin.Any>() {
 

@@ -30,10 +30,10 @@ import com.squareup.moshi.JsonClass
 data class AccountWebhookDeliveries403Response (
 
     @Json(name = "error")
-    val error: kotlin.String?,
+    val error: kotlin.String,
 
     @Json(name = "detail")
-    val detail: kotlin.String?
+    val detail: kotlin.String
 
 ) {
 

@@ -126,7 +126,7 @@ class BraveApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun braveAutocomplete(query: kotlin.String, country: CountryBraveAutocomplete? = CountryBraveAutocomplete.us, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : BraveAutocompleteResponse {
+    fun braveAutocomplete(query: kotlin.String, country: CountryBraveAutocomplete? = CountryBraveAutocomplete.us, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : BraveAutocompleteResponse {
         val localVarResponse = braveAutocompleteWithHttpInfo(query = query, country = country, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -162,7 +162,7 @@ class BraveApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun braveAutocompleteWithHttpInfo(query: kotlin.String, country: CountryBraveAutocomplete?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<BraveAutocompleteResponse?> {
+    fun braveAutocompleteWithHttpInfo(query: kotlin.String, country: CountryBraveAutocomplete?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<BraveAutocompleteResponse?> {
         val localVariableConfig = braveAutocompleteRequestConfig(query = query, country = country, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, BraveAutocompleteResponse>(
@@ -184,7 +184,7 @@ class BraveApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun braveAutocompleteRequestConfig(query: kotlin.String, country: CountryBraveAutocomplete?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun braveAutocompleteRequestConfig(query: kotlin.String, country: CountryBraveAutocomplete?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -364,7 +364,7 @@ class BraveApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
      * @param country Native result region; see /locales (optional, default to us)
      * @param uiLanguage UI labels/date language; does not restrict result language (optional, default to en-us)
      * @param safeSearch  (optional, default to moderate)
-     * @param count Slice the initial native image batch (optional, default to 50)
+     * @param count Slice the initial native image batch (optional, default to 50L)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -381,7 +381,7 @@ class BraveApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun braveImageSearch(query: kotlin.String, country: CountryBraveImageSearch? = CountryBraveImageSearch.us, uiLanguage: UiLanguageBraveImageSearch? = UiLanguageBraveImageSearch.enMinusUs, safeSearch: SafeSearchBraveImageSearch? = SafeSearchBraveImageSearch.moderate, count: kotlin.Int? = 50, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : BraveResponse {
+    fun braveImageSearch(query: kotlin.String, country: CountryBraveImageSearch? = CountryBraveImageSearch.us, uiLanguage: UiLanguageBraveImageSearch? = UiLanguageBraveImageSearch.enMinusUs, safeSearch: SafeSearchBraveImageSearch? = SafeSearchBraveImageSearch.moderate, count: kotlin.Long? = 50L, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : BraveResponse {
         val localVarResponse = braveImageSearchWithHttpInfo(query = query, country = country, uiLanguage = uiLanguage, safeSearch = safeSearch, count = count, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -406,7 +406,7 @@ class BraveApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
      * @param country Native result region; see /locales (optional, default to us)
      * @param uiLanguage UI labels/date language; does not restrict result language (optional, default to en-us)
      * @param safeSearch  (optional, default to moderate)
-     * @param count Slice the initial native image batch (optional, default to 50)
+     * @param count Slice the initial native image batch (optional, default to 50L)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -420,7 +420,7 @@ class BraveApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun braveImageSearchWithHttpInfo(query: kotlin.String, country: CountryBraveImageSearch?, uiLanguage: UiLanguageBraveImageSearch?, safeSearch: SafeSearchBraveImageSearch?, count: kotlin.Int?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<BraveResponse?> {
+    fun braveImageSearchWithHttpInfo(query: kotlin.String, country: CountryBraveImageSearch?, uiLanguage: UiLanguageBraveImageSearch?, safeSearch: SafeSearchBraveImageSearch?, count: kotlin.Long?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<BraveResponse?> {
         val localVariableConfig = braveImageSearchRequestConfig(query = query, country = country, uiLanguage = uiLanguage, safeSearch = safeSearch, count = count, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, BraveResponse>(
@@ -435,7 +435,7 @@ class BraveApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
      * @param country Native result region; see /locales (optional, default to us)
      * @param uiLanguage UI labels/date language; does not restrict result language (optional, default to en-us)
      * @param safeSearch  (optional, default to moderate)
-     * @param count Slice the initial native image batch (optional, default to 50)
+     * @param count Slice the initial native image batch (optional, default to 50L)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -445,7 +445,7 @@ class BraveApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun braveImageSearchRequestConfig(query: kotlin.String, country: CountryBraveImageSearch?, uiLanguage: UiLanguageBraveImageSearch?, safeSearch: SafeSearchBraveImageSearch?, count: kotlin.Int?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun braveImageSearchRequestConfig(query: kotlin.String, country: CountryBraveImageSearch?, uiLanguage: UiLanguageBraveImageSearch?, safeSearch: SafeSearchBraveImageSearch?, count: kotlin.Long?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -510,7 +510,7 @@ class BraveApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun braveListSupportedLocales(prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : BraveLocalesResponse {
+    fun braveListSupportedLocales(prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : BraveLocalesResponse {
         val localVarResponse = braveListSupportedLocalesWithHttpInfo(prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -544,7 +544,7 @@ class BraveApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun braveListSupportedLocalesWithHttpInfo(prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<BraveLocalesResponse?> {
+    fun braveListSupportedLocalesWithHttpInfo(prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<BraveLocalesResponse?> {
         val localVariableConfig = braveListSupportedLocalesRequestConfig(prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, BraveLocalesResponse>(
@@ -564,7 +564,7 @@ class BraveApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun braveListSupportedLocalesRequestConfig(prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun braveListSupportedLocalesRequestConfig(prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -740,7 +740,7 @@ class BraveApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
      * @param country Native result region; see /locales (optional, default to us)
      * @param uiLanguage UI labels/date language; does not restrict result language (optional, default to en-us)
      * @param safeSearch  (optional, default to moderate)
-     * @param count Slice the initial native news batch (optional, default to 35)
+     * @param count Slice the initial native news batch (optional, default to 35L)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -757,7 +757,7 @@ class BraveApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun braveNewsSearch(query: kotlin.String, country: CountryBraveNewsSearch? = CountryBraveNewsSearch.us, uiLanguage: UiLanguageBraveNewsSearch? = UiLanguageBraveNewsSearch.enMinusUs, safeSearch: SafeSearchBraveNewsSearch? = SafeSearchBraveNewsSearch.moderate, count: kotlin.Int? = 35, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : BraveResponse {
+    fun braveNewsSearch(query: kotlin.String, country: CountryBraveNewsSearch? = CountryBraveNewsSearch.us, uiLanguage: UiLanguageBraveNewsSearch? = UiLanguageBraveNewsSearch.enMinusUs, safeSearch: SafeSearchBraveNewsSearch? = SafeSearchBraveNewsSearch.moderate, count: kotlin.Long? = 35L, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : BraveResponse {
         val localVarResponse = braveNewsSearchWithHttpInfo(query = query, country = country, uiLanguage = uiLanguage, safeSearch = safeSearch, count = count, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -782,7 +782,7 @@ class BraveApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
      * @param country Native result region; see /locales (optional, default to us)
      * @param uiLanguage UI labels/date language; does not restrict result language (optional, default to en-us)
      * @param safeSearch  (optional, default to moderate)
-     * @param count Slice the initial native news batch (optional, default to 35)
+     * @param count Slice the initial native news batch (optional, default to 35L)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -796,7 +796,7 @@ class BraveApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun braveNewsSearchWithHttpInfo(query: kotlin.String, country: CountryBraveNewsSearch?, uiLanguage: UiLanguageBraveNewsSearch?, safeSearch: SafeSearchBraveNewsSearch?, count: kotlin.Int?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<BraveResponse?> {
+    fun braveNewsSearchWithHttpInfo(query: kotlin.String, country: CountryBraveNewsSearch?, uiLanguage: UiLanguageBraveNewsSearch?, safeSearch: SafeSearchBraveNewsSearch?, count: kotlin.Long?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<BraveResponse?> {
         val localVariableConfig = braveNewsSearchRequestConfig(query = query, country = country, uiLanguage = uiLanguage, safeSearch = safeSearch, count = count, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, BraveResponse>(
@@ -811,7 +811,7 @@ class BraveApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
      * @param country Native result region; see /locales (optional, default to us)
      * @param uiLanguage UI labels/date language; does not restrict result language (optional, default to en-us)
      * @param safeSearch  (optional, default to moderate)
-     * @param count Slice the initial native news batch (optional, default to 35)
+     * @param count Slice the initial native news batch (optional, default to 35L)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -821,7 +821,7 @@ class BraveApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun braveNewsSearchRequestConfig(query: kotlin.String, country: CountryBraveNewsSearch?, uiLanguage: UiLanguageBraveNewsSearch?, safeSearch: SafeSearchBraveNewsSearch?, count: kotlin.Int?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun braveNewsSearchRequestConfig(query: kotlin.String, country: CountryBraveNewsSearch?, uiLanguage: UiLanguageBraveNewsSearch?, safeSearch: SafeSearchBraveNewsSearch?, count: kotlin.Long?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -1010,8 +1010,8 @@ class BraveApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
      * @param country Native result region; see /locales (optional, default to us)
      * @param uiLanguage UI labels/date language; does not restrict result language (optional, default to en-us)
      * @param safeSearch  (optional, default to moderate)
-     * @param page 1-based native page ordinal (optional, default to 1)
-     * @param count  (optional, default to 50)
+     * @param page 1-based native page ordinal (optional, default to 1L)
+     * @param count  (optional, default to 50L)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -1028,7 +1028,7 @@ class BraveApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun braveVideoSearch(query: kotlin.String, country: CountryBraveVideoSearch? = CountryBraveVideoSearch.us, uiLanguage: UiLanguageBraveVideoSearch? = UiLanguageBraveVideoSearch.enMinusUs, safeSearch: SafeSearchBraveVideoSearch? = SafeSearchBraveVideoSearch.moderate, page: kotlin.Int? = 1, count: kotlin.Int? = 50, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : BravePagedResponse {
+    fun braveVideoSearch(query: kotlin.String, country: CountryBraveVideoSearch? = CountryBraveVideoSearch.us, uiLanguage: UiLanguageBraveVideoSearch? = UiLanguageBraveVideoSearch.enMinusUs, safeSearch: SafeSearchBraveVideoSearch? = SafeSearchBraveVideoSearch.moderate, page: kotlin.Long? = 1L, count: kotlin.Long? = 50L, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : BravePagedResponse {
         val localVarResponse = braveVideoSearchWithHttpInfo(query = query, country = country, uiLanguage = uiLanguage, safeSearch = safeSearch, page = page, count = count, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -1053,8 +1053,8 @@ class BraveApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
      * @param country Native result region; see /locales (optional, default to us)
      * @param uiLanguage UI labels/date language; does not restrict result language (optional, default to en-us)
      * @param safeSearch  (optional, default to moderate)
-     * @param page 1-based native page ordinal (optional, default to 1)
-     * @param count  (optional, default to 50)
+     * @param page 1-based native page ordinal (optional, default to 1L)
+     * @param count  (optional, default to 50L)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -1068,7 +1068,7 @@ class BraveApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun braveVideoSearchWithHttpInfo(query: kotlin.String, country: CountryBraveVideoSearch?, uiLanguage: UiLanguageBraveVideoSearch?, safeSearch: SafeSearchBraveVideoSearch?, page: kotlin.Int?, count: kotlin.Int?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<BravePagedResponse?> {
+    fun braveVideoSearchWithHttpInfo(query: kotlin.String, country: CountryBraveVideoSearch?, uiLanguage: UiLanguageBraveVideoSearch?, safeSearch: SafeSearchBraveVideoSearch?, page: kotlin.Long?, count: kotlin.Long?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<BravePagedResponse?> {
         val localVariableConfig = braveVideoSearchRequestConfig(query = query, country = country, uiLanguage = uiLanguage, safeSearch = safeSearch, page = page, count = count, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, BravePagedResponse>(
@@ -1083,8 +1083,8 @@ class BraveApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
      * @param country Native result region; see /locales (optional, default to us)
      * @param uiLanguage UI labels/date language; does not restrict result language (optional, default to en-us)
      * @param safeSearch  (optional, default to moderate)
-     * @param page 1-based native page ordinal (optional, default to 1)
-     * @param count  (optional, default to 50)
+     * @param page 1-based native page ordinal (optional, default to 1L)
+     * @param count  (optional, default to 50L)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -1094,7 +1094,7 @@ class BraveApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun braveVideoSearchRequestConfig(query: kotlin.String, country: CountryBraveVideoSearch?, uiLanguage: UiLanguageBraveVideoSearch?, safeSearch: SafeSearchBraveVideoSearch?, page: kotlin.Int?, count: kotlin.Int?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun braveVideoSearchRequestConfig(query: kotlin.String, country: CountryBraveVideoSearch?, uiLanguage: UiLanguageBraveVideoSearch?, safeSearch: SafeSearchBraveVideoSearch?, page: kotlin.Long?, count: kotlin.Long?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -1306,8 +1306,8 @@ class BraveApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
      * @param country Native result region; see /locales (optional, default to us)
      * @param uiLanguage UI labels/date language; does not restrict result language (optional, default to en-us)
      * @param safeSearch  (optional, default to moderate)
-     * @param page 1-based native page ordinal (optional, default to 1)
-     * @param count Slice one native page; does not change native page boundaries (optional, default to 20)
+     * @param page 1-based native page ordinal (optional, default to 1L)
+     * @param count Slice one native page; does not change native page boundaries (optional, default to 20L)
      * @param freshness  (optional, default to any)
      * @param spellcheck Allow native spelling correction (optional, default to false)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
@@ -1326,7 +1326,7 @@ class BraveApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun braveWebSearch(query: kotlin.String, country: CountryBraveWebSearch? = CountryBraveWebSearch.us, uiLanguage: UiLanguageBraveWebSearch? = UiLanguageBraveWebSearch.enMinusUs, safeSearch: SafeSearchBraveWebSearch? = SafeSearchBraveWebSearch.moderate, page: kotlin.Int? = 1, count: kotlin.Int? = 20, freshness: FreshnessBraveWebSearch? = FreshnessBraveWebSearch.any, spellcheck: kotlin.Boolean? = false, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : BraveSearchResponse {
+    fun braveWebSearch(query: kotlin.String, country: CountryBraveWebSearch? = CountryBraveWebSearch.us, uiLanguage: UiLanguageBraveWebSearch? = UiLanguageBraveWebSearch.enMinusUs, safeSearch: SafeSearchBraveWebSearch? = SafeSearchBraveWebSearch.moderate, page: kotlin.Long? = 1L, count: kotlin.Long? = 20L, freshness: FreshnessBraveWebSearch? = FreshnessBraveWebSearch.any, spellcheck: kotlin.Boolean? = false, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : BraveSearchResponse {
         val localVarResponse = braveWebSearchWithHttpInfo(query = query, country = country, uiLanguage = uiLanguage, safeSearch = safeSearch, page = page, count = count, freshness = freshness, spellcheck = spellcheck, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -1351,8 +1351,8 @@ class BraveApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
      * @param country Native result region; see /locales (optional, default to us)
      * @param uiLanguage UI labels/date language; does not restrict result language (optional, default to en-us)
      * @param safeSearch  (optional, default to moderate)
-     * @param page 1-based native page ordinal (optional, default to 1)
-     * @param count Slice one native page; does not change native page boundaries (optional, default to 20)
+     * @param page 1-based native page ordinal (optional, default to 1L)
+     * @param count Slice one native page; does not change native page boundaries (optional, default to 20L)
      * @param freshness  (optional, default to any)
      * @param spellcheck Allow native spelling correction (optional, default to false)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
@@ -1368,7 +1368,7 @@ class BraveApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun braveWebSearchWithHttpInfo(query: kotlin.String, country: CountryBraveWebSearch?, uiLanguage: UiLanguageBraveWebSearch?, safeSearch: SafeSearchBraveWebSearch?, page: kotlin.Int?, count: kotlin.Int?, freshness: FreshnessBraveWebSearch?, spellcheck: kotlin.Boolean?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<BraveSearchResponse?> {
+    fun braveWebSearchWithHttpInfo(query: kotlin.String, country: CountryBraveWebSearch?, uiLanguage: UiLanguageBraveWebSearch?, safeSearch: SafeSearchBraveWebSearch?, page: kotlin.Long?, count: kotlin.Long?, freshness: FreshnessBraveWebSearch?, spellcheck: kotlin.Boolean?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<BraveSearchResponse?> {
         val localVariableConfig = braveWebSearchRequestConfig(query = query, country = country, uiLanguage = uiLanguage, safeSearch = safeSearch, page = page, count = count, freshness = freshness, spellcheck = spellcheck, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, BraveSearchResponse>(
@@ -1383,8 +1383,8 @@ class BraveApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
      * @param country Native result region; see /locales (optional, default to us)
      * @param uiLanguage UI labels/date language; does not restrict result language (optional, default to en-us)
      * @param safeSearch  (optional, default to moderate)
-     * @param page 1-based native page ordinal (optional, default to 1)
-     * @param count Slice one native page; does not change native page boundaries (optional, default to 20)
+     * @param page 1-based native page ordinal (optional, default to 1L)
+     * @param count Slice one native page; does not change native page boundaries (optional, default to 20L)
      * @param freshness  (optional, default to any)
      * @param spellcheck Allow native spelling correction (optional, default to false)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
@@ -1396,7 +1396,7 @@ class BraveApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun braveWebSearchRequestConfig(query: kotlin.String, country: CountryBraveWebSearch?, uiLanguage: UiLanguageBraveWebSearch?, safeSearch: SafeSearchBraveWebSearch?, page: kotlin.Int?, count: kotlin.Int?, freshness: FreshnessBraveWebSearch?, spellcheck: kotlin.Boolean?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun braveWebSearchRequestConfig(query: kotlin.String, country: CountryBraveWebSearch?, uiLanguage: UiLanguageBraveWebSearch?, safeSearch: SafeSearchBraveWebSearch?, page: kotlin.Long?, count: kotlin.Long?, freshness: FreshnessBraveWebSearch?, spellcheck: kotlin.Boolean?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {

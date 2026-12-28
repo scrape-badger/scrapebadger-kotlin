@@ -4,11 +4,11 @@
 ## Properties
 | Name | Type | Description | Notes |
 | ------------ | ------------- | ------------- | ------------- |
-| **one** | **kotlin.Int** |  |  |
-| **two** | **kotlin.Int** |  |  |
-| **three** | **kotlin.Int** |  |  |
-| **four** | **kotlin.Int** |  |  |
-| **five** | **kotlin.Int** |  |  |
+| **one** | **kotlin.Long** |  |  |
+| **two** | **kotlin.Long** |  |  |
+| **three** | **kotlin.Long** |  |  |
+| **four** | **kotlin.Long** |  |  |
+| **five** | **kotlin.Long** |  |  |
 
 
 

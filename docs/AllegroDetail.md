@@ -13,8 +13,8 @@
 | **seller** | **kotlin.String** |  |  |
 | **sellerId** | **kotlin.String** |  |  |
 | **superSeller** | **kotlin.Boolean** |  |  |
-| **rating** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  |
-| **ratingCount** | **kotlin.Int** |  |  |
+| **rating** | **kotlin.Double** |  |  |
+| **ratingCount** | **kotlin.Long** |  |  |
 | **parameters** | **kotlin.collections.Map&lt;kotlin.String, kotlin.collections.List&lt;kotlin.String&gt;&gt;** |  |  |
 | **shippingOptions** | [**kotlin.collections.List&lt;AllegroShippingOption&gt;**](AllegroShippingOption.md) |  |  |
 | **returnPolicyUrl** | **kotlin.String** |  |  |
@@ -25,11 +25,11 @@
 | **stockLabel** | **kotlin.String** |  |  |
 | **stockType** | **kotlin.String** |  |  |
 | **stockHidden** | **kotlin.Boolean** |  |  |
-| **purchaseLimit** | **kotlin.Int** |  |  |
+| **purchaseLimit** | **kotlin.Long** |  |  |
 | **verifiedInternationalSeller** | **kotlin.Boolean** |  |  |
 | **ratingLabel** | **kotlin.String** |  |  |
-| **reviewCount** | **kotlin.Int** |  |  |
-| **deletedRatingCount** | **kotlin.Int** |  |  |
+| **reviewCount** | **kotlin.Long** |  |  |
+| **deletedRatingCount** | **kotlin.Long** |  |  |
 | **ratingDistribution** | [**kotlin.collections.Map&lt;kotlin.String, AllegroRatingBucket&gt;**](AllegroRatingBucket.md) |  |  |
 | **features** | [**kotlin.collections.List&lt;AllegroFeature&gt;**](AllegroFeature.md) |  |  |
 | **breadcrumbs** | [**kotlin.collections.List&lt;AllegroBreadcrumb&gt;**](AllegroBreadcrumb.md) |  |  |
@@ -43,15 +43,15 @@
 | **images** | **kotlin.collections.List&lt;kotlin.String&gt;** |  |  |
 | **condition** | **kotlin.String** |  |  |
 | **availability** | **kotlin.String** |  |  |
-| **stock** | **kotlin.Int** |  |  |
-| **returnDays** | **kotlin.Int** |  |  |
+| **stock** | **kotlin.Long** |  |  |
+| **returnDays** | **kotlin.Long** |  |  |
 | **sellerRating** | **kotlin.String** |  |  |
 | **reviews** | [**kotlin.collections.List&lt;AllegroReview&gt;**](AllegroReview.md) |  |  |
 | **offerStatus** | **kotlin.String** |  |  [optional] |
 | **originalTitle** | **kotlin.String** |  |  [optional] |
 | **buyNow** | **kotlin.Boolean** |  |  [optional] |
-| **buyerCount** | **kotlin.Int** |  |  [optional] |
-| **offerCount** | **kotlin.Int** |  |  [optional] |
+| **buyerCount** | **kotlin.Long** |  |  [optional] |
+| **offerCount** | **kotlin.Long** |  |  [optional] |
 | **productOffersUrl** | **kotlin.String** |  |  [optional] |
 | **dispatchCountry** | **kotlin.String** |  |  [optional] |
 | **dispatchCountryName** | **kotlin.String** |  |  [optional] |
@@ -66,16 +66,16 @@
 | **withdrawalPeriodLabel** | **kotlin.String** |  |  [optional] |
 | **returnCostLabel** | **kotlin.String** |  |  [optional] |
 | **sellerCompanyVerified** | **kotlin.Boolean** |  |  [optional] |
-| **sellerPositiveCountLastYear** | **kotlin.Int** |  |  [optional] |
-| **sellerNegativeCountLastYear** | **kotlin.Int** |  |  [optional] |
-| **sellerPositivePercentLastYear** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  [optional] |
-| **sellerNegativePercentLastYear** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  [optional] |
+| **sellerPositiveCountLastYear** | **kotlin.Long** |  |  [optional] |
+| **sellerNegativeCountLastYear** | **kotlin.Long** |  |  [optional] |
+| **sellerPositivePercentLastYear** | **kotlin.Double** |  |  [optional] |
+| **sellerNegativePercentLastYear** | **kotlin.Double** |  |  [optional] |
 | **startedAt** | **kotlin.String** |  |  [optional] |
-| **startedUtc** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  [optional] |
+| **startedUtc** | **kotlin.Double** |  |  [optional] |
 | **endingAt** | **kotlin.String** |  |  [optional] |
-| **endingUtc** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  [optional] |
+| **endingUtc** | **kotlin.Double** |  |  [optional] |
 | **endedAt** | **kotlin.String** |  |  [optional] |
-| **endedUtc** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  [optional] |
+| **endedUtc** | **kotlin.Double** |  |  [optional] |
 | **productName** | **kotlin.String** |  |  [optional] |
 | **sellerLogo** | **kotlin.String** |  |  [optional] |
 | **pharmacy** | **kotlin.Boolean** |  |  [optional] |

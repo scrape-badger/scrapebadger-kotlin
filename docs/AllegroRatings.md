@@ -5,10 +5,10 @@
 | Name | Type | Description | Notes |
 | ------------ | ------------- | ------------- | ------------- |
 | **market** | **kotlin.String** |  |  |
-| **totalResults** | **kotlin.Int** |  |  |
-| **totalPages** | **kotlin.Int** |  |  |
-| **page** | **kotlin.Int** |  |  |
-| **nextPage** | **kotlin.Int** |  |  |
+| **totalResults** | **kotlin.Long** |  |  |
+| **totalPages** | **kotlin.Long** |  |  |
+| **page** | **kotlin.Long** |  |  |
+| **nextPage** | **kotlin.Long** |  |  |
 | **sellerId** | **kotlin.String** |  |  |
 | **ratings** | [**kotlin.collections.List&lt;AllegroRating&gt;**](AllegroRating.md) |  |  |
 

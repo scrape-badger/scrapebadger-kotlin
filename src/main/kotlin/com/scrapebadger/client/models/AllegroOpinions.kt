@@ -41,16 +41,16 @@ data class AllegroOpinions (
     val market: kotlin.String,
 
     @Json(name = "total_results")
-    val totalResults: kotlin.Int,
+    val totalResults: kotlin.Long,
 
     @Json(name = "total_pages")
-    val totalPages: kotlin.Int,
+    val totalPages: kotlin.Long,
 
     @Json(name = "page")
-    val page: kotlin.Int,
+    val page: kotlin.Long,
 
     @Json(name = "next_page")
-    val nextPage: kotlin.Int?,
+    val nextPage: kotlin.Long?,
 
     @Json(name = "product_id")
     val productId: kotlin.String,

@@ -19,7 +19,6 @@ import io.kotlintest.shouldBe
 import io.kotlintest.specs.ShouldSpec
 
 import com.scrapebadger.client.models.BatchItem
-import com.scrapebadger.client.models.BatchItemQueryValue
 
 class BatchItemTest : ShouldSpec() {
     init {

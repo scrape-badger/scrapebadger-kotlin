@@ -37,7 +37,7 @@ class GitHubNamedLinkTest : ShouldSpec() {
             //modelInstance.link shouldBe ("TODO")
         }
 
-        // to test the property `repositoryCount`
+        // to test the property `repositoryCount` - Star lists only: how many repositories the list holds.
         should("test repositoryCount") {
             // uncomment below to test the property
             //modelInstance.repositoryCount shouldBe ("TODO")

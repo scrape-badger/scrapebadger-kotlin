@@ -6,8 +6,8 @@
 | ------------ | ------------- | ------------- | ------------- |
 | **tag** | **kotlin.String** |  |  |
 | **query** | **kotlin.String** |  |  |
-| **intervalSeconds** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  |
-| **maxResultsPerPoll** | **kotlin.Int** |  |  [optional] |
+| **intervalSeconds** | **kotlin.Double** |  |  |
+| **maxResultsPerPoll** | **kotlin.Long** |  |  [optional] |
 | **webhookUrl** | **kotlin.String** |  |  [optional] |
 | **webhookSecret** | **kotlin.String** |  |  [optional] |
 

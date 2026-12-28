@@ -51,7 +51,7 @@ data class BraveResponse (
     val safeSearch: kotlin.String,
 
     @Json(name = "result_count")
-    val resultCount: kotlin.Int,
+    val resultCount: kotlin.Long,
 
     @Json(name = "results")
     val results: kotlin.collections.List<BraveResult>,
@@ -68,7 +68,7 @@ data class BraveResponse (
     val fetchedAt: kotlin.String,
 
     @Json(name = "fetched_utc")
-    val fetchedUtc: java.math.BigDecimal
+    val fetchedUtc: kotlin.Double
 
 ) : kotlin.collections.HashMap<String, kotlin.Any>() {
 

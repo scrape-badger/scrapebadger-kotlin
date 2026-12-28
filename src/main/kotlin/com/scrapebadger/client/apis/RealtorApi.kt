@@ -67,7 +67,7 @@ class RealtorApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun realtorGetFullPropertyDetail(propertyId: kotlin.String, market: kotlin.String? = "us", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun realtorGetFullPropertyDetail(propertyId: kotlin.String, market: kotlin.String? = "us", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = realtorGetFullPropertyDetailWithHttpInfo(propertyId = propertyId, market = market, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -103,7 +103,7 @@ class RealtorApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun realtorGetFullPropertyDetailWithHttpInfo(propertyId: kotlin.String, market: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun realtorGetFullPropertyDetailWithHttpInfo(propertyId: kotlin.String, market: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = realtorGetFullPropertyDetailRequestConfig(propertyId = propertyId, market = market, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -125,7 +125,7 @@ class RealtorApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun realtorGetFullPropertyDetailRequestConfig(propertyId: kotlin.String, market: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun realtorGetFullPropertyDetailRequestConfig(propertyId: kotlin.String, market: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -180,7 +180,7 @@ class RealtorApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun realtorListMarkets(prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun realtorListMarkets(prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = realtorListMarketsWithHttpInfo(prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -214,7 +214,7 @@ class RealtorApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun realtorListMarketsWithHttpInfo(prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun realtorListMarketsWithHttpInfo(prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = realtorListMarketsRequestConfig(prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -234,7 +234,7 @@ class RealtorApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun realtorListMarketsRequestConfig(prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun realtorListMarketsRequestConfig(prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -272,7 +272,7 @@ class RealtorApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      * Resolve a location query into candidate places to feed /search.
      * @param query Freetext location (city, ZIP/postal, address…)
      * @param market us (realtor.com) | ca (realtor.ca) (optional, default to "us")
-     * @param limit  (optional, default to 10)
+     * @param limit  (optional, default to 10L)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -289,7 +289,7 @@ class RealtorApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun realtorLocationAutocomplete(query: kotlin.String, market: kotlin.String? = "us", limit: kotlin.Int? = 10, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun realtorLocationAutocomplete(query: kotlin.String, market: kotlin.String? = "us", limit: kotlin.Long? = 10L, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = realtorLocationAutocompleteWithHttpInfo(query = query, market = market, limit = limit, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -312,7 +312,7 @@ class RealtorApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      * Resolve a location query into candidate places to feed /search.
      * @param query Freetext location (city, ZIP/postal, address…)
      * @param market us (realtor.com) | ca (realtor.ca) (optional, default to "us")
-     * @param limit  (optional, default to 10)
+     * @param limit  (optional, default to 10L)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -326,7 +326,7 @@ class RealtorApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun realtorLocationAutocompleteWithHttpInfo(query: kotlin.String, market: kotlin.String?, limit: kotlin.Int?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun realtorLocationAutocompleteWithHttpInfo(query: kotlin.String, market: kotlin.String?, limit: kotlin.Long?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = realtorLocationAutocompleteRequestConfig(query = query, market = market, limit = limit, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -339,7 +339,7 @@ class RealtorApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      *
      * @param query Freetext location (city, ZIP/postal, address…)
      * @param market us (realtor.com) | ca (realtor.ca) (optional, default to "us")
-     * @param limit  (optional, default to 10)
+     * @param limit  (optional, default to 10L)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -349,7 +349,7 @@ class RealtorApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun realtorLocationAutocompleteRequestConfig(query: kotlin.String, market: kotlin.String?, limit: kotlin.Int?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun realtorLocationAutocompleteRequestConfig(query: kotlin.String, market: kotlin.String?, limit: kotlin.Long?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -539,7 +539,7 @@ class RealtorApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      * @param sqftMax US only (optional)
      * @param propertyType US only, CSV of property types (optional)
      * @param sort relevant | newest | price_low | price_high | photo_count | open_house. US sold searches default to (and &#x60;newest&#x60; means) most recently sold first. (optional, default to "relevant")
-     * @param page  (optional, default to 1)
+     * @param page  (optional, default to 1L)
      * @param limit  (optional)
      * @param latMin CA bbox south (optional)
      * @param latMax CA bbox north (optional)
@@ -561,7 +561,7 @@ class RealtorApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun realtorSearchPropertyListings(location: kotlin.String? = null, market: kotlin.String? = "us", status: kotlin.String? = "for_sale", priceMin: java.math.BigDecimal? = null, priceMax: java.math.BigDecimal? = null, bedsMin: kotlin.Int? = null, bathsMin: kotlin.Int? = null, sqftMin: kotlin.Int? = null, sqftMax: kotlin.Int? = null, propertyType: kotlin.String? = null, sort: kotlin.String? = "relevant", page: kotlin.Int? = 1, limit: kotlin.Int? = null, latMin: java.math.BigDecimal? = null, latMax: java.math.BigDecimal? = null, lngMin: java.math.BigDecimal? = null, lngMax: java.math.BigDecimal? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun realtorSearchPropertyListings(location: kotlin.String? = null, market: kotlin.String? = "us", status: kotlin.String? = "for_sale", priceMin: kotlin.Double? = null, priceMax: kotlin.Double? = null, bedsMin: kotlin.Long? = null, bathsMin: kotlin.Long? = null, sqftMin: kotlin.Long? = null, sqftMax: kotlin.Long? = null, propertyType: kotlin.String? = null, sort: kotlin.String? = "relevant", page: kotlin.Long? = 1L, limit: kotlin.Long? = null, latMin: kotlin.Double? = null, latMax: kotlin.Double? = null, lngMin: kotlin.Double? = null, lngMax: kotlin.Double? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = realtorSearchPropertyListingsWithHttpInfo(location = location, market = market, status = status, priceMin = priceMin, priceMax = priceMax, bedsMin = bedsMin, bathsMin = bathsMin, sqftMin = sqftMin, sqftMax = sqftMax, propertyType = propertyType, sort = sort, page = page, limit = limit, latMin = latMin, latMax = latMax, lngMin = lngMin, lngMax = lngMax, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -593,7 +593,7 @@ class RealtorApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      * @param sqftMax US only (optional)
      * @param propertyType US only, CSV of property types (optional)
      * @param sort relevant | newest | price_low | price_high | photo_count | open_house. US sold searches default to (and &#x60;newest&#x60; means) most recently sold first. (optional, default to "relevant")
-     * @param page  (optional, default to 1)
+     * @param page  (optional, default to 1L)
      * @param limit  (optional)
      * @param latMin CA bbox south (optional)
      * @param latMax CA bbox north (optional)
@@ -612,7 +612,7 @@ class RealtorApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun realtorSearchPropertyListingsWithHttpInfo(location: kotlin.String?, market: kotlin.String?, status: kotlin.String?, priceMin: java.math.BigDecimal?, priceMax: java.math.BigDecimal?, bedsMin: kotlin.Int?, bathsMin: kotlin.Int?, sqftMin: kotlin.Int?, sqftMax: kotlin.Int?, propertyType: kotlin.String?, sort: kotlin.String?, page: kotlin.Int?, limit: kotlin.Int?, latMin: java.math.BigDecimal?, latMax: java.math.BigDecimal?, lngMin: java.math.BigDecimal?, lngMax: java.math.BigDecimal?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun realtorSearchPropertyListingsWithHttpInfo(location: kotlin.String?, market: kotlin.String?, status: kotlin.String?, priceMin: kotlin.Double?, priceMax: kotlin.Double?, bedsMin: kotlin.Long?, bathsMin: kotlin.Long?, sqftMin: kotlin.Long?, sqftMax: kotlin.Long?, propertyType: kotlin.String?, sort: kotlin.String?, page: kotlin.Long?, limit: kotlin.Long?, latMin: kotlin.Double?, latMax: kotlin.Double?, lngMin: kotlin.Double?, lngMax: kotlin.Double?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = realtorSearchPropertyListingsRequestConfig(location = location, market = market, status = status, priceMin = priceMin, priceMax = priceMax, bedsMin = bedsMin, bathsMin = bathsMin, sqftMin = sqftMin, sqftMax = sqftMax, propertyType = propertyType, sort = sort, page = page, limit = limit, latMin = latMin, latMax = latMax, lngMin = lngMin, lngMax = lngMax, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -634,7 +634,7 @@ class RealtorApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      * @param sqftMax US only (optional)
      * @param propertyType US only, CSV of property types (optional)
      * @param sort relevant | newest | price_low | price_high | photo_count | open_house. US sold searches default to (and &#x60;newest&#x60; means) most recently sold first. (optional, default to "relevant")
-     * @param page  (optional, default to 1)
+     * @param page  (optional, default to 1L)
      * @param limit  (optional)
      * @param latMin CA bbox south (optional)
      * @param latMax CA bbox north (optional)
@@ -649,7 +649,7 @@ class RealtorApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun realtorSearchPropertyListingsRequestConfig(location: kotlin.String?, market: kotlin.String?, status: kotlin.String?, priceMin: java.math.BigDecimal?, priceMax: java.math.BigDecimal?, bedsMin: kotlin.Int?, bathsMin: kotlin.Int?, sqftMin: kotlin.Int?, sqftMax: kotlin.Int?, propertyType: kotlin.String?, sort: kotlin.String?, page: kotlin.Int?, limit: kotlin.Int?, latMin: java.math.BigDecimal?, latMax: java.math.BigDecimal?, lngMin: java.math.BigDecimal?, lngMax: java.math.BigDecimal?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun realtorSearchPropertyListingsRequestConfig(location: kotlin.String?, market: kotlin.String?, status: kotlin.String?, priceMin: kotlin.Double?, priceMax: kotlin.Double?, bedsMin: kotlin.Long?, bathsMin: kotlin.Long?, sqftMin: kotlin.Long?, sqftMax: kotlin.Long?, propertyType: kotlin.String?, sort: kotlin.String?, page: kotlin.Long?, limit: kotlin.Long?, latMin: kotlin.Double?, latMax: kotlin.Double?, lngMin: kotlin.Double?, lngMax: kotlin.Double?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {

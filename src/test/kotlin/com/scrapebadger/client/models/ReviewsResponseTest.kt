@@ -64,7 +64,7 @@ class ReviewsResponseTest : ShouldSpec() {
             //modelInstance.hasMore shouldBe ("TODO")
         }
 
-        // to test the property `filters` - The filters Trustpilot applied.
+        // to test the property `filters`
         should("test filters") {
             // uncomment below to test the property
             //modelInstance.filters shouldBe ("TODO")

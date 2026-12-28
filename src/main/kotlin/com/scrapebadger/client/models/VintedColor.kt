@@ -32,7 +32,7 @@ import com.squareup.moshi.JsonClass
 data class VintedColor (
 
     @Json(name = "id")
-    val id: kotlin.Int,
+    val id: kotlin.Long,
 
     @Json(name = "title")
     val title: kotlin.String,

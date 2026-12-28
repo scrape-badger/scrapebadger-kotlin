@@ -7,8 +7,8 @@
 | **name** | **kotlin.String** |  |  |
 | **link** | **kotlin.String** |  |  |
 | **tag** | **kotlin.String** |  |  [optional] |
-| **publishedAt** | **kotlin.String** |  |  [optional] |
-| **publishedUtc** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  [optional] |
+| **publishedAt** | [**java.time.OffsetDateTime**](java.time.OffsetDateTime.md) |  |  [optional] |
+| **publishedUtc** | **kotlin.Double** |  |  [optional] |
 
 
 

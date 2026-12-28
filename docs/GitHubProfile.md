@@ -7,7 +7,7 @@
 | **login** | **kotlin.String** |  |  |
 | **link** | **kotlin.String** |  |  |
 | **isOrganization** | **kotlin.Boolean** |  |  |
-| **id** | **kotlin.Int** |  |  [optional] |
+| **id** | **kotlin.Long** |  |  [optional] |
 | **nodeId** | **kotlin.String** |  |  [optional] |
 | **type** | **kotlin.String** |  |  [optional] |
 | **userViewType** | **kotlin.String** |  |  [optional] |
@@ -18,7 +18,7 @@
 | **description** | **kotlin.String** |  |  [optional] |
 | **pronouns** | **kotlin.String** |  |  [optional] |
 | **localTime** | **kotlin.String** |  |  [optional] |
-| **utcOffset** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  [optional] |
+| **utcOffset** | **kotlin.Double** | Public profile UTC offset in hours. |  [optional] |
 | **company** | **kotlin.String** |  |  [optional] |
 | **location** | **kotlin.String** |  |  [optional] |
 | **email** | **kotlin.String** |  |  [optional] |
@@ -27,36 +27,36 @@
 | **hireable** | **kotlin.Boolean** |  |  [optional] |
 | **socialAccounts** | [**kotlin.collections.List&lt;GitHubSocialAccount&gt;**](GitHubSocialAccount.md) |  |  [optional] |
 | **status** | [**GitHubStatus**](GitHubStatus.md) |  |  [optional] |
-| **followers** | **kotlin.Int** |  |  [optional] |
-| **following** | **kotlin.Int** |  |  [optional] |
-| **repos** | **kotlin.Int** |  |  [optional] |
-| **publicRepos** | **kotlin.Int** |  |  [optional] |
-| **publicGists** | **kotlin.Int** |  |  [optional] |
-| **followersDisplayCount** | **kotlin.Int** |  |  [optional] |
-| **followingDisplayCount** | **kotlin.Int** |  |  [optional] |
-| **reposDisplayCount** | **kotlin.Int** |  |  [optional] |
+| **followers** | **kotlin.Long** | Exact when public metadata is available. |  [optional] |
+| **following** | **kotlin.Long** |  |  [optional] |
+| **repos** | **kotlin.Long** |  |  [optional] |
+| **publicRepos** | **kotlin.Long** |  |  [optional] |
+| **publicGists** | **kotlin.Long** |  |  [optional] |
+| **followersDisplayCount** | **kotlin.Long** |  |  [optional] |
+| **followingDisplayCount** | **kotlin.Long** |  |  [optional] |
+| **reposDisplayCount** | **kotlin.Long** |  |  [optional] |
 | **followersApproximate** | **kotlin.Boolean** |  |  [optional] |
 | **followingApproximate** | **kotlin.Boolean** |  |  [optional] |
 | **reposApproximate** | **kotlin.Boolean** |  |  [optional] |
-| **starredCount** | **kotlin.Int** |  |  [optional] |
+| **starredCount** | **kotlin.Long** |  |  [optional] |
 | **starredCountApproximate** | **kotlin.Boolean** |  |  [optional] |
-| **projectsCount** | **kotlin.Int** |  |  [optional] |
+| **projectsCount** | **kotlin.Long** |  |  [optional] |
 | **projectsCountApproximate** | **kotlin.Boolean** |  |  [optional] |
-| **packagesCount** | **kotlin.Int** |  |  [optional] |
+| **packagesCount** | **kotlin.Long** |  |  [optional] |
 | **packagesCountApproximate** | **kotlin.Boolean** |  |  [optional] |
-| **sponsoringCount** | **kotlin.Int** |  |  [optional] |
+| **sponsoringCount** | **kotlin.Long** |  |  [optional] |
 | **sponsoringCountApproximate** | **kotlin.Boolean** |  |  [optional] |
 | **isSponsorable** | **kotlin.Boolean** |  |  [optional] |
 | **sponsorsLink** | **kotlin.String** |  |  [optional] |
 | **isVerified** | **kotlin.Boolean** |  |  [optional] |
 | **hasOrganizationProjects** | **kotlin.Boolean** |  |  [optional] |
 | **hasRepositoryProjects** | **kotlin.Boolean** |  |  [optional] |
-| **createdAt** | **kotlin.String** |  |  [optional] |
-| **createdUtc** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  [optional] |
-| **updatedAt** | **kotlin.String** |  |  [optional] |
-| **updatedUtc** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  [optional] |
-| **archivedAt** | **kotlin.String** |  |  [optional] |
-| **archivedUtc** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  [optional] |
+| **createdAt** | [**java.time.OffsetDateTime**](java.time.OffsetDateTime.md) |  |  [optional] |
+| **createdUtc** | **kotlin.Double** |  |  [optional] |
+| **updatedAt** | [**java.time.OffsetDateTime**](java.time.OffsetDateTime.md) |  |  [optional] |
+| **updatedUtc** | **kotlin.Double** |  |  [optional] |
+| **archivedAt** | [**java.time.OffsetDateTime**](java.time.OffsetDateTime.md) |  |  [optional] |
+| **archivedUtc** | **kotlin.Double** |  |  [optional] |
 
 
 

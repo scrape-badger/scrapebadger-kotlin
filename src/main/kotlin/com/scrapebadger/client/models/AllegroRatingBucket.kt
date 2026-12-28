@@ -30,10 +30,10 @@ import com.squareup.moshi.JsonClass
 data class AllegroRatingBucket (
 
     @Json(name = "count")
-    val count: kotlin.Int,
+    val count: kotlin.Long,
 
     @Json(name = "percent")
-    val percent: kotlin.Int
+    val percent: kotlin.Long
 
 ) {
 

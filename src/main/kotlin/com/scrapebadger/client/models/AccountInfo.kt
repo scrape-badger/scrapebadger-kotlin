@@ -37,19 +37,19 @@ import com.squareup.moshi.JsonClass
 data class AccountInfo (
 
     @Json(name = "credits_balance")
-    val creditsBalance: kotlin.Int,
+    val creditsBalance: kotlin.Long,
 
     @Json(name = "subscription_credits_balance")
-    val subscriptionCreditsBalance: kotlin.Int,
+    val subscriptionCreditsBalance: kotlin.Long,
 
     @Json(name = "total_credits_balance")
-    val totalCreditsBalance: kotlin.Int,
+    val totalCreditsBalance: kotlin.Long,
 
     @Json(name = "max_concurrency")
-    val maxConcurrency: kotlin.Int,
+    val maxConcurrency: kotlin.Long,
 
     @Json(name = "concurrent_requests")
-    val concurrentRequests: kotlin.Int,
+    val concurrentRequests: kotlin.Long,
 
     @Json(name = "subscription")
     val subscription: SubscriptionInfo? = null,

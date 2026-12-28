@@ -24,7 +24,7 @@ import com.squareup.moshi.JsonClass
  * 
  *
  * @param requests 
- * @param callbackUrl 
+ * @param callbackUrl Webhook for every item.
  */
 
 
@@ -33,6 +33,7 @@ data class BatchRequest (
     @Json(name = "requests")
     val requests: kotlin.collections.List<BatchItem>,
 
+    /* Webhook for every item. */
     @Json(name = "callback_url")
     val callbackUrl: kotlin.String? = null
 

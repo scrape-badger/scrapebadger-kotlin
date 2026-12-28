@@ -15,44 +15,6 @@
 
 package com.scrapebadger.client.models
 
-import com.scrapebadger.client.models.Age
-import com.scrapebadger.client.models.Article
-import com.scrapebadger.client.models.Book
-import com.scrapebadger.client.models.Cluster
-import com.scrapebadger.client.models.Confidence
-import com.scrapebadger.client.models.Data
-import com.scrapebadger.client.models.DeepResults
-import com.scrapebadger.client.models.Description
-import com.scrapebadger.client.models.DisplayUrl
-import com.scrapebadger.client.models.FamilyFriendly
-import com.scrapebadger.client.models.Faq
-import com.scrapebadger.client.models.IsLive
-import com.scrapebadger.client.models.Language1
-import com.scrapebadger.client.models.Location1
-import com.scrapebadger.client.models.MetaUrl
-import com.scrapebadger.client.models.Organization
-import com.scrapebadger.client.models.PageAge
-import com.scrapebadger.client.models.PageFetched
-import com.scrapebadger.client.models.PageFetchedAt
-import com.scrapebadger.client.models.PageFetchedUtc
-import com.scrapebadger.client.models.Product1
-import com.scrapebadger.client.models.ProductCluster
-import com.scrapebadger.client.models.Profile
-import com.scrapebadger.client.models.Properties
-import com.scrapebadger.client.models.PublishedAt
-import com.scrapebadger.client.models.PublishedUtc
-import com.scrapebadger.client.models.Qa
-import com.scrapebadger.client.models.Rating
-import com.scrapebadger.client.models.Recipe
-import com.scrapebadger.client.models.Review1
-import com.scrapebadger.client.models.SiteName
-import com.scrapebadger.client.models.Snippet
-import com.scrapebadger.client.models.Software
-import com.scrapebadger.client.models.Source
-import com.scrapebadger.client.models.Subtype
-import com.scrapebadger.client.models.Thumbnail
-import com.scrapebadger.client.models.Type
-import com.scrapebadger.client.models.Video
 
 import com.squareup.moshi.Json
 import com.squareup.moshi.JsonClass
@@ -108,7 +70,7 @@ import com.squareup.moshi.JsonClass
 data class BraveResult (
 
     @Json(name = "position")
-    val position: kotlin.Int,
+    val position: kotlin.Long,
 
     @Json(name = "title")
     val title: kotlin.String,
@@ -117,121 +79,121 @@ data class BraveResult (
     val url: kotlin.String,
 
     @Json(name = "snippet")
-    val snippet: Snippet? = null,
+    val snippet: kotlin.String? = null,
 
     @Json(name = "description")
-    val description: Description? = null,
+    val description: kotlin.String? = null,
 
     @Json(name = "display_url")
-    val displayUrl: DisplayUrl? = null,
+    val displayUrl: kotlin.String? = null,
 
     @Json(name = "site_name")
-    val siteName: SiteName? = null,
+    val siteName: kotlin.String? = null,
 
     @Json(name = "language")
-    val language: Language1? = null,
+    val language: kotlin.String? = null,
 
     @Json(name = "type")
-    val type: Type? = null,
+    val type: kotlin.String? = null,
 
     @Json(name = "subtype")
-    val subtype: Subtype? = null,
+    val subtype: kotlin.String? = null,
 
     @Json(name = "is_live")
-    val isLive: IsLive? = null,
+    val isLive: kotlin.Boolean? = null,
 
     @Json(name = "profile")
-    val profile: Profile? = null,
+    val profile: kotlin.collections.Map<kotlin.String, kotlin.Any>? = null,
 
     @Json(name = "meta_url")
-    val metaUrl: MetaUrl? = null,
+    val metaUrl: kotlin.collections.Map<kotlin.String, kotlin.Any>? = null,
 
     @Json(name = "thumbnail")
-    val thumbnail: Thumbnail? = null,
+    val thumbnail: kotlin.collections.Map<kotlin.String, kotlin.Any>? = null,
 
     @Json(name = "age")
-    val age: Age? = null,
+    val age: kotlin.String? = null,
 
     @Json(name = "page_age")
-    val pageAge: PageAge? = null,
+    val pageAge: kotlin.String? = null,
 
     @Json(name = "published_at")
-    val publishedAt: PublishedAt? = null,
+    val publishedAt: kotlin.String? = null,
 
     @Json(name = "published_utc")
-    val publishedUtc: PublishedUtc? = null,
+    val publishedUtc: kotlin.Double? = null,
 
     @Json(name = "page_fetched")
-    val pageFetched: PageFetched? = null,
+    val pageFetched: kotlin.String? = null,
 
     @Json(name = "page_fetched_at")
-    val pageFetchedAt: PageFetchedAt? = null,
+    val pageFetchedAt: kotlin.String? = null,
 
     @Json(name = "page_fetched_utc")
-    val pageFetchedUtc: PageFetchedUtc? = null,
+    val pageFetchedUtc: kotlin.Double? = null,
 
     @Json(name = "sitelinks")
     val sitelinks: kotlin.collections.List<kotlin.collections.Map<kotlin.String, kotlin.Any>>? = null,
 
     @Json(name = "article")
-    val article: Article? = null,
+    val article: kotlin.collections.Map<kotlin.String, kotlin.Any>? = null,
 
     @Json(name = "book")
-    val book: Book? = null,
+    val book: kotlin.collections.Map<kotlin.String, kotlin.Any>? = null,
 
     @Json(name = "organization")
-    val organization: Organization? = null,
+    val organization: kotlin.collections.Map<kotlin.String, kotlin.Any>? = null,
 
     @Json(name = "location")
-    val location: Location1? = null,
+    val location: kotlin.collections.Map<kotlin.String, kotlin.Any>? = null,
 
     @Json(name = "product")
-    val product: Product1? = null,
+    val product: kotlin.collections.Map<kotlin.String, kotlin.Any>? = null,
 
     @Json(name = "product_cluster")
-    val productCluster: ProductCluster? = null,
+    val productCluster: kotlin.collections.List<kotlin.collections.Map<kotlin.String, kotlin.Any>>? = null,
 
     @Json(name = "rating")
-    val rating: Rating? = null,
+    val rating: kotlin.collections.Map<kotlin.String, kotlin.Any>? = null,
 
     @Json(name = "recipe")
-    val recipe: Recipe? = null,
+    val recipe: kotlin.collections.Map<kotlin.String, kotlin.Any>? = null,
 
     @Json(name = "review")
-    val review: Review1? = null,
+    val review: kotlin.collections.Map<kotlin.String, kotlin.Any>? = null,
 
     @Json(name = "software")
-    val software: Software? = null,
+    val software: kotlin.collections.Map<kotlin.String, kotlin.Any>? = null,
 
     @Json(name = "faq")
-    val faq: Faq? = null,
+    val faq: kotlin.Any? = null,
 
     @Json(name = "qa")
-    val qa: Qa? = null,
+    val qa: kotlin.collections.Map<kotlin.String, kotlin.Any>? = null,
 
     @Json(name = "deep_results")
-    val deepResults: DeepResults? = null,
+    val deepResults: kotlin.collections.Map<kotlin.String, kotlin.Any>? = null,
 
     @Json(name = "cluster")
-    val cluster: Cluster? = null,
+    val cluster: kotlin.collections.List<kotlin.collections.Map<kotlin.String, kotlin.Any>>? = null,
 
     @Json(name = "video")
-    val video: Video? = null,
+    val video: kotlin.collections.Map<kotlin.String, kotlin.Any>? = null,
 
     @Json(name = "properties")
-    val properties: Properties? = null,
+    val properties: kotlin.collections.Map<kotlin.String, kotlin.Any>? = null,
 
     @Json(name = "data")
-    val `data`: Data? = null,
+    val `data`: kotlin.collections.Map<kotlin.String, kotlin.Any>? = null,
 
     @Json(name = "family_friendly")
-    val familyFriendly: FamilyFriendly? = null,
+    val familyFriendly: kotlin.Boolean? = null,
 
     @Json(name = "confidence")
-    val confidence: Confidence? = null,
+    val confidence: kotlin.String? = null,
 
     @Json(name = "source")
-    val source: Source? = null
+    val source: kotlin.String? = null
 
 ) : kotlin.collections.HashMap<String, kotlin.Any>() {
 

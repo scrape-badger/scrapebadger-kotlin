@@ -42,8 +42,8 @@ import com.squareup.moshi.JsonClass
  * @param serviceFee 
  * @param totalItemPrice 
  * @param contentSource 
- * @param sellerCountryCode 
- * @param similarityScore 
+ * @param sellerCountryCode Physical country of the seller, ISO-2 upper-case. Populated only when a search requests seller-country enrichment via the seller_country filter.
+ * @param similarityScore Visual similarity to the query image, on Vinted's own scale, which has no fixed range and can change without notice. Use it only to rank items within the same response, never against a fixed threshold or across responses. Set only by search_by_image, and only when Vinted ranks the call; null otherwise, which says nothing about the item.
  * @param user 
  * @param photo 
  * @param photos 
@@ -53,7 +53,7 @@ import com.squareup.moshi.JsonClass
 data class VintedItemSummary (
 
     @Json(name = "id")
-    val id: kotlin.Int,
+    val id: kotlin.Long,
 
     @Json(name = "title")
     val title: kotlin.String,
@@ -89,10 +89,10 @@ data class VintedItemSummary (
     val promoted: kotlin.Boolean? = false,
 
     @Json(name = "favourite_count")
-    val favouriteCount: kotlin.Int? = 0,
+    val favouriteCount: kotlin.Long? = 0L,
 
     @Json(name = "view_count")
-    val viewCount: kotlin.Int? = 0,
+    val viewCount: kotlin.Long? = 0L,
 
     @Json(name = "service_fee")
     val serviceFee: kotlin.String? = null,
@@ -103,11 +103,13 @@ data class VintedItemSummary (
     @Json(name = "content_source")
     val contentSource: kotlin.String? = null,
 
+    /* Physical country of the seller, ISO-2 upper-case. Populated only when a search requests seller-country enrichment via the seller_country filter. */
     @Json(name = "seller_country_code")
     val sellerCountryCode: kotlin.String? = null,
 
+    /* Visual similarity to the query image, on Vinted's own scale, which has no fixed range and can change without notice. Use it only to rank items within the same response, never against a fixed threshold or across responses. Set only by search_by_image, and only when Vinted ranks the call; null otherwise, which says nothing about the item. */
     @Json(name = "similarity_score")
-    val similarityScore: java.math.BigDecimal? = null,
+    val similarityScore: kotlin.Double? = null,
 
     @Json(name = "user")
     val user: VintedUserSummary? = null,

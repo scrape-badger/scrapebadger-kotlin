@@ -65,10 +65,10 @@ data class StreamMonitorResponse (
     val filterTypes: kotlin.collections.List<kotlin.String>?,
 
     @Json(name = "credits_per_account_per_day")
-    val creditsPerAccountPerDay: java.math.BigDecimal,
+    val creditsPerAccountPerDay: kotlin.Double,
 
     @Json(name = "estimated_credits_per_day")
-    val estimatedCreditsPerDay: java.math.BigDecimal,
+    val estimatedCreditsPerDay: kotlin.Double,
 
     @Json(name = "pricing_tier")
     val pricingTier: kotlin.String,

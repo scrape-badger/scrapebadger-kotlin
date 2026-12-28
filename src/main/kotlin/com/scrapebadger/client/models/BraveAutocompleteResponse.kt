@@ -45,7 +45,7 @@ data class BraveAutocompleteResponse (
     val suggestions: kotlin.collections.List<BraveSuggestion>,
 
     @Json(name = "result_count")
-    val resultCount: kotlin.Int,
+    val resultCount: kotlin.Long,
 
     @Json(name = "source_url")
     val sourceUrl: kotlin.String,
@@ -54,7 +54,7 @@ data class BraveAutocompleteResponse (
     val fetchedAt: kotlin.String,
 
     @Json(name = "fetched_utc")
-    val fetchedUtc: java.math.BigDecimal
+    val fetchedUtc: kotlin.Double
 
 ) {
 

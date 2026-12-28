@@ -42,10 +42,10 @@ data class GitHubRepositoryRelease (
     val tag: kotlin.String? = null,
 
     @Json(name = "published_at")
-    val publishedAt: kotlin.String? = null,
+    val publishedAt: java.time.OffsetDateTime? = null,
 
     @Json(name = "published_utc")
-    val publishedUtc: java.math.BigDecimal? = null
+    val publishedUtc: kotlin.Double? = null
 
 ) : kotlin.collections.HashMap<String, kotlin.Any>() {
 

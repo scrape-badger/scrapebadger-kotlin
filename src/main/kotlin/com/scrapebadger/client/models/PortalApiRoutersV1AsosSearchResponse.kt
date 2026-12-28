@@ -15,10 +15,7 @@
 
 package com.scrapebadger.client.models
 
-import com.scrapebadger.client.models.Categoryname
-import com.scrapebadger.client.models.NextOffset
 import com.scrapebadger.client.models.Product
-import com.scrapebadger.client.models.Searchterm
 
 import com.squareup.moshi.Json
 import com.squareup.moshi.JsonClass
@@ -44,25 +41,25 @@ data class PortalApiRoutersV1AsosSearchResponse (
     val market: kotlin.String,
 
     @Json(name = "total_results")
-    val totalResults: kotlin.Int,
+    val totalResults: kotlin.Long,
 
     @Json(name = "offset")
-    val offset: kotlin.Int,
+    val offset: kotlin.Long,
 
     @Json(name = "limit")
-    val limit: kotlin.Int,
+    val limit: kotlin.Long,
 
     @Json(name = "products")
     val products: kotlin.collections.List<Product>,
 
     @Json(name = "searchTerm")
-    val searchTerm: Searchterm? = null,
+    val searchTerm: kotlin.String? = null,
 
     @Json(name = "categoryName")
-    val categoryName: Categoryname? = null,
+    val categoryName: kotlin.String? = null,
 
     @Json(name = "next_offset")
-    val nextOffset: NextOffset? = null,
+    val nextOffset: kotlin.Long? = null,
 
     @Json(name = "facets")
     val facets: kotlin.collections.List<kotlin.collections.Map<kotlin.String, kotlin.Any>>? = null

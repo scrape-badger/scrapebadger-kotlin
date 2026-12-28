@@ -53,8 +53,8 @@ class IdealistaApi(basePath: kotlin.String = defaultBasePath, client: Call.Facto
      * @param market es|it|pt (optional, default to "es")
      * @param operation sale|rent (optional)
      * @param propertyType homes|offices|premises|garages|newDevelopments|lands|storageRooms|buildings|bedrooms (optional)
-     * @param page  (optional, default to 1)
-     * @param maxItems  (optional, default to 30)
+     * @param page  (optional, default to 1L)
+     * @param maxItems  (optional, default to 30L)
      * @param includeListings  (optional, default to true)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
@@ -72,7 +72,7 @@ class IdealistaApi(basePath: kotlin.String = defaultBasePath, client: Call.Facto
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun idealistaAgencyByPhone(phone: kotlin.String, market: kotlin.String? = "es", operation: kotlin.String? = null, propertyType: kotlin.String? = null, page: kotlin.Int? = 1, maxItems: kotlin.Int? = 30, includeListings: kotlin.Boolean? = true, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun idealistaAgencyByPhone(phone: kotlin.String, market: kotlin.String? = "es", operation: kotlin.String? = null, propertyType: kotlin.String? = null, page: kotlin.Long? = 1L, maxItems: kotlin.Long? = 30L, includeListings: kotlin.Boolean? = true, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = idealistaAgencyByPhoneWithHttpInfo(phone = phone, market = market, operation = operation, propertyType = propertyType, page = page, maxItems = maxItems, includeListings = includeListings, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -97,8 +97,8 @@ class IdealistaApi(basePath: kotlin.String = defaultBasePath, client: Call.Facto
      * @param market es|it|pt (optional, default to "es")
      * @param operation sale|rent (optional)
      * @param propertyType homes|offices|premises|garages|newDevelopments|lands|storageRooms|buildings|bedrooms (optional)
-     * @param page  (optional, default to 1)
-     * @param maxItems  (optional, default to 30)
+     * @param page  (optional, default to 1L)
+     * @param maxItems  (optional, default to 30L)
      * @param includeListings  (optional, default to true)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
@@ -113,7 +113,7 @@ class IdealistaApi(basePath: kotlin.String = defaultBasePath, client: Call.Facto
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun idealistaAgencyByPhoneWithHttpInfo(phone: kotlin.String, market: kotlin.String?, operation: kotlin.String?, propertyType: kotlin.String?, page: kotlin.Int?, maxItems: kotlin.Int?, includeListings: kotlin.Boolean?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun idealistaAgencyByPhoneWithHttpInfo(phone: kotlin.String, market: kotlin.String?, operation: kotlin.String?, propertyType: kotlin.String?, page: kotlin.Long?, maxItems: kotlin.Long?, includeListings: kotlin.Boolean?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = idealistaAgencyByPhoneRequestConfig(phone = phone, market = market, operation = operation, propertyType = propertyType, page = page, maxItems = maxItems, includeListings = includeListings, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -128,8 +128,8 @@ class IdealistaApi(basePath: kotlin.String = defaultBasePath, client: Call.Facto
      * @param market es|it|pt (optional, default to "es")
      * @param operation sale|rent (optional)
      * @param propertyType homes|offices|premises|garages|newDevelopments|lands|storageRooms|buildings|bedrooms (optional)
-     * @param page  (optional, default to 1)
-     * @param maxItems  (optional, default to 30)
+     * @param page  (optional, default to 1L)
+     * @param maxItems  (optional, default to 30L)
      * @param includeListings  (optional, default to true)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
@@ -140,7 +140,7 @@ class IdealistaApi(basePath: kotlin.String = defaultBasePath, client: Call.Facto
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun idealistaAgencyByPhoneRequestConfig(phone: kotlin.String, market: kotlin.String?, operation: kotlin.String?, propertyType: kotlin.String?, page: kotlin.Int?, maxItems: kotlin.Int?, includeListings: kotlin.Boolean?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun idealistaAgencyByPhoneRequestConfig(phone: kotlin.String, market: kotlin.String?, operation: kotlin.String?, propertyType: kotlin.String?, page: kotlin.Long?, maxItems: kotlin.Long?, includeListings: kotlin.Boolean?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -198,8 +198,8 @@ class IdealistaApi(basePath: kotlin.String = defaultBasePath, client: Call.Facto
      * @param market es|it|pt (optional, default to "es")
      * @param operation sale|rent (optional)
      * @param propertyType homes|offices|premises|garages|newDevelopments|lands|storageRooms|buildings|bedrooms (optional)
-     * @param page  (optional, default to 1)
-     * @param maxItems  (optional, default to 30)
+     * @param page  (optional, default to 1L)
+     * @param maxItems  (optional, default to 30L)
      * @param includeListings  (optional, default to true)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
@@ -217,7 +217,7 @@ class IdealistaApi(basePath: kotlin.String = defaultBasePath, client: Call.Facto
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun idealistaAgencyProfileListings(shortName: kotlin.String, market: kotlin.String? = "es", operation: kotlin.String? = null, propertyType: kotlin.String? = null, page: kotlin.Int? = 1, maxItems: kotlin.Int? = 30, includeListings: kotlin.Boolean? = true, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun idealistaAgencyProfileListings(shortName: kotlin.String, market: kotlin.String? = "es", operation: kotlin.String? = null, propertyType: kotlin.String? = null, page: kotlin.Long? = 1L, maxItems: kotlin.Long? = 30L, includeListings: kotlin.Boolean? = true, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = idealistaAgencyProfileListingsWithHttpInfo(shortName = shortName, market = market, operation = operation, propertyType = propertyType, page = page, maxItems = maxItems, includeListings = includeListings, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -242,8 +242,8 @@ class IdealistaApi(basePath: kotlin.String = defaultBasePath, client: Call.Facto
      * @param market es|it|pt (optional, default to "es")
      * @param operation sale|rent (optional)
      * @param propertyType homes|offices|premises|garages|newDevelopments|lands|storageRooms|buildings|bedrooms (optional)
-     * @param page  (optional, default to 1)
-     * @param maxItems  (optional, default to 30)
+     * @param page  (optional, default to 1L)
+     * @param maxItems  (optional, default to 30L)
      * @param includeListings  (optional, default to true)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
@@ -258,7 +258,7 @@ class IdealistaApi(basePath: kotlin.String = defaultBasePath, client: Call.Facto
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun idealistaAgencyProfileListingsWithHttpInfo(shortName: kotlin.String, market: kotlin.String?, operation: kotlin.String?, propertyType: kotlin.String?, page: kotlin.Int?, maxItems: kotlin.Int?, includeListings: kotlin.Boolean?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun idealistaAgencyProfileListingsWithHttpInfo(shortName: kotlin.String, market: kotlin.String?, operation: kotlin.String?, propertyType: kotlin.String?, page: kotlin.Long?, maxItems: kotlin.Long?, includeListings: kotlin.Boolean?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = idealistaAgencyProfileListingsRequestConfig(shortName = shortName, market = market, operation = operation, propertyType = propertyType, page = page, maxItems = maxItems, includeListings = includeListings, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -273,8 +273,8 @@ class IdealistaApi(basePath: kotlin.String = defaultBasePath, client: Call.Facto
      * @param market es|it|pt (optional, default to "es")
      * @param operation sale|rent (optional)
      * @param propertyType homes|offices|premises|garages|newDevelopments|lands|storageRooms|buildings|bedrooms (optional)
-     * @param page  (optional, default to 1)
-     * @param maxItems  (optional, default to 30)
+     * @param page  (optional, default to 1L)
+     * @param maxItems  (optional, default to 30L)
      * @param includeListings  (optional, default to true)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
@@ -285,7 +285,7 @@ class IdealistaApi(basePath: kotlin.String = defaultBasePath, client: Call.Facto
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun idealistaAgencyProfileListingsRequestConfig(shortName: kotlin.String, market: kotlin.String?, operation: kotlin.String?, propertyType: kotlin.String?, page: kotlin.Int?, maxItems: kotlin.Int?, includeListings: kotlin.Boolean?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun idealistaAgencyProfileListingsRequestConfig(shortName: kotlin.String, market: kotlin.String?, operation: kotlin.String?, propertyType: kotlin.String?, page: kotlin.Long?, maxItems: kotlin.Long?, includeListings: kotlin.Boolean?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -358,7 +358,7 @@ class IdealistaApi(basePath: kotlin.String = defaultBasePath, client: Call.Facto
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun idealistaGetListingEngagementStats(propertyCode: kotlin.String, market: kotlin.String? = "es", locale: kotlin.String? = "en", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun idealistaGetListingEngagementStats(propertyCode: kotlin.String, market: kotlin.String? = "es", locale: kotlin.String? = "en", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = idealistaGetListingEngagementStatsWithHttpInfo(propertyCode = propertyCode, market = market, locale = locale, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -395,7 +395,7 @@ class IdealistaApi(basePath: kotlin.String = defaultBasePath, client: Call.Facto
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun idealistaGetListingEngagementStatsWithHttpInfo(propertyCode: kotlin.String, market: kotlin.String?, locale: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun idealistaGetListingEngagementStatsWithHttpInfo(propertyCode: kotlin.String, market: kotlin.String?, locale: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = idealistaGetListingEngagementStatsRequestConfig(propertyCode = propertyCode, market = market, locale = locale, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -418,7 +418,7 @@ class IdealistaApi(basePath: kotlin.String = defaultBasePath, client: Call.Facto
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun idealistaGetListingEngagementStatsRequestConfig(propertyCode: kotlin.String, market: kotlin.String?, locale: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun idealistaGetListingEngagementStatsRequestConfig(propertyCode: kotlin.String, market: kotlin.String?, locale: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -479,7 +479,7 @@ class IdealistaApi(basePath: kotlin.String = defaultBasePath, client: Call.Facto
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun idealistaGetPropertyDetail(propertyCode: kotlin.String, market: kotlin.String? = "es", locale: kotlin.String? = "en", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun idealistaGetPropertyDetail(propertyCode: kotlin.String, market: kotlin.String? = "es", locale: kotlin.String? = "en", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = idealistaGetPropertyDetailWithHttpInfo(propertyCode = propertyCode, market = market, locale = locale, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -516,7 +516,7 @@ class IdealistaApi(basePath: kotlin.String = defaultBasePath, client: Call.Facto
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun idealistaGetPropertyDetailWithHttpInfo(propertyCode: kotlin.String, market: kotlin.String?, locale: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun idealistaGetPropertyDetailWithHttpInfo(propertyCode: kotlin.String, market: kotlin.String?, locale: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = idealistaGetPropertyDetailRequestConfig(propertyCode = propertyCode, market = market, locale = locale, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -539,7 +539,7 @@ class IdealistaApi(basePath: kotlin.String = defaultBasePath, client: Call.Facto
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun idealistaGetPropertyDetailRequestConfig(propertyCode: kotlin.String, market: kotlin.String?, locale: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun idealistaGetPropertyDetailRequestConfig(propertyCode: kotlin.String, market: kotlin.String?, locale: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -733,7 +733,7 @@ class IdealistaApi(basePath: kotlin.String = defaultBasePath, client: Call.Facto
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun idealistaListMarkets(prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun idealistaListMarkets(prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = idealistaListMarketsWithHttpInfo(prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -767,7 +767,7 @@ class IdealistaApi(basePath: kotlin.String = defaultBasePath, client: Call.Facto
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun idealistaListMarketsWithHttpInfo(prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun idealistaListMarketsWithHttpInfo(prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = idealistaListMarketsRequestConfig(prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -787,7 +787,7 @@ class IdealistaApi(basePath: kotlin.String = defaultBasePath, client: Call.Facto
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun idealistaListMarketsRequestConfig(prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun idealistaListMarketsRequestConfig(prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -844,7 +844,7 @@ class IdealistaApi(basePath: kotlin.String = defaultBasePath, client: Call.Facto
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun idealistaResolveLocations(query: kotlin.String, operation: kotlin.String? = "sale", propertyType: kotlin.String? = "homes", market: kotlin.String? = "es", locale: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun idealistaResolveLocations(query: kotlin.String, operation: kotlin.String? = "sale", propertyType: kotlin.String? = "homes", market: kotlin.String? = "es", locale: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = idealistaResolveLocationsWithHttpInfo(query = query, operation = operation, propertyType = propertyType, market = market, locale = locale, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -883,7 +883,7 @@ class IdealistaApi(basePath: kotlin.String = defaultBasePath, client: Call.Facto
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun idealistaResolveLocationsWithHttpInfo(query: kotlin.String, operation: kotlin.String?, propertyType: kotlin.String?, market: kotlin.String?, locale: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun idealistaResolveLocationsWithHttpInfo(query: kotlin.String, operation: kotlin.String?, propertyType: kotlin.String?, market: kotlin.String?, locale: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = idealistaResolveLocationsRequestConfig(query = query, operation = operation, propertyType = propertyType, market = market, locale = locale, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -908,7 +908,7 @@ class IdealistaApi(basePath: kotlin.String = defaultBasePath, client: Call.Facto
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun idealistaResolveLocationsRequestConfig(query: kotlin.String, operation: kotlin.String?, propertyType: kotlin.String?, market: kotlin.String?, locale: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun idealistaResolveLocationsRequestConfig(query: kotlin.String, operation: kotlin.String?, propertyType: kotlin.String?, market: kotlin.String?, locale: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -961,7 +961,7 @@ class IdealistaApi(basePath: kotlin.String = defaultBasePath, client: Call.Facto
      * @param operation sale|rent (optional, default to "sale")
      * @param propertyType homes|offices|premises|garages|newDevelopments|lands|storageRooms|buildings|bedrooms (optional, default to "homes")
      * @param market es|it|pt (optional, default to "es")
-     * @param maxResults  (optional, default to 500)
+     * @param maxResults  (optional, default to 500L)
      * @param minPrice  (optional)
      * @param maxPrice  (optional)
      * @param minSize  (optional)
@@ -985,7 +985,7 @@ class IdealistaApi(basePath: kotlin.String = defaultBasePath, client: Call.Facto
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun idealistaSearchAllBeatsResultCap(location: kotlin.String, operation: kotlin.String? = "sale", propertyType: kotlin.String? = "homes", market: kotlin.String? = "es", maxResults: kotlin.Int? = 500, minPrice: java.math.BigDecimal? = null, maxPrice: java.math.BigDecimal? = null, minSize: java.math.BigDecimal? = null, maxSize: java.math.BigDecimal? = null, minRooms: kotlin.Int? = null, maxRooms: kotlin.Int? = null, locale: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun idealistaSearchAllBeatsResultCap(location: kotlin.String, operation: kotlin.String? = "sale", propertyType: kotlin.String? = "homes", market: kotlin.String? = "es", maxResults: kotlin.Long? = 500L, minPrice: kotlin.Double? = null, maxPrice: kotlin.Double? = null, minSize: kotlin.Double? = null, maxSize: kotlin.Double? = null, minRooms: kotlin.Long? = null, maxRooms: kotlin.Long? = null, locale: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = idealistaSearchAllBeatsResultCapWithHttpInfo(location = location, operation = operation, propertyType = propertyType, market = market, maxResults = maxResults, minPrice = minPrice, maxPrice = maxPrice, minSize = minSize, maxSize = maxSize, minRooms = minRooms, maxRooms = maxRooms, locale = locale, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -1010,7 +1010,7 @@ class IdealistaApi(basePath: kotlin.String = defaultBasePath, client: Call.Facto
      * @param operation sale|rent (optional, default to "sale")
      * @param propertyType homes|offices|premises|garages|newDevelopments|lands|storageRooms|buildings|bedrooms (optional, default to "homes")
      * @param market es|it|pt (optional, default to "es")
-     * @param maxResults  (optional, default to 500)
+     * @param maxResults  (optional, default to 500L)
      * @param minPrice  (optional)
      * @param maxPrice  (optional)
      * @param minSize  (optional)
@@ -1031,7 +1031,7 @@ class IdealistaApi(basePath: kotlin.String = defaultBasePath, client: Call.Facto
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun idealistaSearchAllBeatsResultCapWithHttpInfo(location: kotlin.String, operation: kotlin.String?, propertyType: kotlin.String?, market: kotlin.String?, maxResults: kotlin.Int?, minPrice: java.math.BigDecimal?, maxPrice: java.math.BigDecimal?, minSize: java.math.BigDecimal?, maxSize: java.math.BigDecimal?, minRooms: kotlin.Int?, maxRooms: kotlin.Int?, locale: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun idealistaSearchAllBeatsResultCapWithHttpInfo(location: kotlin.String, operation: kotlin.String?, propertyType: kotlin.String?, market: kotlin.String?, maxResults: kotlin.Long?, minPrice: kotlin.Double?, maxPrice: kotlin.Double?, minSize: kotlin.Double?, maxSize: kotlin.Double?, minRooms: kotlin.Long?, maxRooms: kotlin.Long?, locale: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = idealistaSearchAllBeatsResultCapRequestConfig(location = location, operation = operation, propertyType = propertyType, market = market, maxResults = maxResults, minPrice = minPrice, maxPrice = maxPrice, minSize = minSize, maxSize = maxSize, minRooms = minRooms, maxRooms = maxRooms, locale = locale, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -1046,7 +1046,7 @@ class IdealistaApi(basePath: kotlin.String = defaultBasePath, client: Call.Facto
      * @param operation sale|rent (optional, default to "sale")
      * @param propertyType homes|offices|premises|garages|newDevelopments|lands|storageRooms|buildings|bedrooms (optional, default to "homes")
      * @param market es|it|pt (optional, default to "es")
-     * @param maxResults  (optional, default to 500)
+     * @param maxResults  (optional, default to 500L)
      * @param minPrice  (optional)
      * @param maxPrice  (optional)
      * @param minSize  (optional)
@@ -1063,7 +1063,7 @@ class IdealistaApi(basePath: kotlin.String = defaultBasePath, client: Call.Facto
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun idealistaSearchAllBeatsResultCapRequestConfig(location: kotlin.String, operation: kotlin.String?, propertyType: kotlin.String?, market: kotlin.String?, maxResults: kotlin.Int?, minPrice: java.math.BigDecimal?, maxPrice: java.math.BigDecimal?, minSize: java.math.BigDecimal?, maxSize: java.math.BigDecimal?, minRooms: kotlin.Int?, maxRooms: kotlin.Int?, locale: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun idealistaSearchAllBeatsResultCapRequestConfig(location: kotlin.String, operation: kotlin.String?, propertyType: kotlin.String?, market: kotlin.String?, maxResults: kotlin.Long?, minPrice: kotlin.Double?, maxPrice: kotlin.Double?, minSize: kotlin.Double?, maxSize: kotlin.Double?, minRooms: kotlin.Long?, maxRooms: kotlin.Long?, locale: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -1137,8 +1137,8 @@ class IdealistaApi(basePath: kotlin.String = defaultBasePath, client: Call.Facto
      * @param operation sale|rent (optional, default to "sale")
      * @param propertyType homes|offices|premises|garages|newDevelopments|lands|storageRooms|buildings|bedrooms (optional, default to "homes")
      * @param market es|it|pt (optional, default to "es")
-     * @param page  (optional, default to 1)
-     * @param maxItems  (optional, default to 30)
+     * @param page  (optional, default to 1L)
+     * @param maxItems  (optional, default to 30L)
      * @param sortBy distance|size|rooms|floor|ratioeurm2|price|street|photos|modificationDate|publicationDate|weigh|priceDown|preservationTypeAndPrice|privateAds (optional)
      * @param sortOrder asc|desc (optional, default to "desc")
      * @param minPrice  (optional)
@@ -1164,7 +1164,7 @@ class IdealistaApi(basePath: kotlin.String = defaultBasePath, client: Call.Facto
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun idealistaSearchListings(location: kotlin.String, operation: kotlin.String? = "sale", propertyType: kotlin.String? = "homes", market: kotlin.String? = "es", page: kotlin.Int? = 1, maxItems: kotlin.Int? = 30, sortBy: kotlin.String? = null, sortOrder: kotlin.String? = "desc", minPrice: java.math.BigDecimal? = null, maxPrice: java.math.BigDecimal? = null, minSize: java.math.BigDecimal? = null, maxSize: java.math.BigDecimal? = null, minRooms: kotlin.Int? = null, maxRooms: kotlin.Int? = null, locale: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun idealistaSearchListings(location: kotlin.String, operation: kotlin.String? = "sale", propertyType: kotlin.String? = "homes", market: kotlin.String? = "es", page: kotlin.Long? = 1L, maxItems: kotlin.Long? = 30L, sortBy: kotlin.String? = null, sortOrder: kotlin.String? = "desc", minPrice: kotlin.Double? = null, maxPrice: kotlin.Double? = null, minSize: kotlin.Double? = null, maxSize: kotlin.Double? = null, minRooms: kotlin.Long? = null, maxRooms: kotlin.Long? = null, locale: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = idealistaSearchListingsWithHttpInfo(location = location, operation = operation, propertyType = propertyType, market = market, page = page, maxItems = maxItems, sortBy = sortBy, sortOrder = sortOrder, minPrice = minPrice, maxPrice = maxPrice, minSize = minSize, maxSize = maxSize, minRooms = minRooms, maxRooms = maxRooms, locale = locale, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -1189,8 +1189,8 @@ class IdealistaApi(basePath: kotlin.String = defaultBasePath, client: Call.Facto
      * @param operation sale|rent (optional, default to "sale")
      * @param propertyType homes|offices|premises|garages|newDevelopments|lands|storageRooms|buildings|bedrooms (optional, default to "homes")
      * @param market es|it|pt (optional, default to "es")
-     * @param page  (optional, default to 1)
-     * @param maxItems  (optional, default to 30)
+     * @param page  (optional, default to 1L)
+     * @param maxItems  (optional, default to 30L)
      * @param sortBy distance|size|rooms|floor|ratioeurm2|price|street|photos|modificationDate|publicationDate|weigh|priceDown|preservationTypeAndPrice|privateAds (optional)
      * @param sortOrder asc|desc (optional, default to "desc")
      * @param minPrice  (optional)
@@ -1213,7 +1213,7 @@ class IdealistaApi(basePath: kotlin.String = defaultBasePath, client: Call.Facto
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun idealistaSearchListingsWithHttpInfo(location: kotlin.String, operation: kotlin.String?, propertyType: kotlin.String?, market: kotlin.String?, page: kotlin.Int?, maxItems: kotlin.Int?, sortBy: kotlin.String?, sortOrder: kotlin.String?, minPrice: java.math.BigDecimal?, maxPrice: java.math.BigDecimal?, minSize: java.math.BigDecimal?, maxSize: java.math.BigDecimal?, minRooms: kotlin.Int?, maxRooms: kotlin.Int?, locale: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun idealistaSearchListingsWithHttpInfo(location: kotlin.String, operation: kotlin.String?, propertyType: kotlin.String?, market: kotlin.String?, page: kotlin.Long?, maxItems: kotlin.Long?, sortBy: kotlin.String?, sortOrder: kotlin.String?, minPrice: kotlin.Double?, maxPrice: kotlin.Double?, minSize: kotlin.Double?, maxSize: kotlin.Double?, minRooms: kotlin.Long?, maxRooms: kotlin.Long?, locale: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = idealistaSearchListingsRequestConfig(location = location, operation = operation, propertyType = propertyType, market = market, page = page, maxItems = maxItems, sortBy = sortBy, sortOrder = sortOrder, minPrice = minPrice, maxPrice = maxPrice, minSize = minSize, maxSize = maxSize, minRooms = minRooms, maxRooms = maxRooms, locale = locale, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -1228,8 +1228,8 @@ class IdealistaApi(basePath: kotlin.String = defaultBasePath, client: Call.Facto
      * @param operation sale|rent (optional, default to "sale")
      * @param propertyType homes|offices|premises|garages|newDevelopments|lands|storageRooms|buildings|bedrooms (optional, default to "homes")
      * @param market es|it|pt (optional, default to "es")
-     * @param page  (optional, default to 1)
-     * @param maxItems  (optional, default to 30)
+     * @param page  (optional, default to 1L)
+     * @param maxItems  (optional, default to 30L)
      * @param sortBy distance|size|rooms|floor|ratioeurm2|price|street|photos|modificationDate|publicationDate|weigh|priceDown|preservationTypeAndPrice|privateAds (optional)
      * @param sortOrder asc|desc (optional, default to "desc")
      * @param minPrice  (optional)
@@ -1248,7 +1248,7 @@ class IdealistaApi(basePath: kotlin.String = defaultBasePath, client: Call.Facto
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun idealistaSearchListingsRequestConfig(location: kotlin.String, operation: kotlin.String?, propertyType: kotlin.String?, market: kotlin.String?, page: kotlin.Int?, maxItems: kotlin.Int?, sortBy: kotlin.String?, sortOrder: kotlin.String?, minPrice: java.math.BigDecimal?, maxPrice: java.math.BigDecimal?, minSize: java.math.BigDecimal?, maxSize: java.math.BigDecimal?, minRooms: kotlin.Int?, maxRooms: kotlin.Int?, locale: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun idealistaSearchListingsRequestConfig(location: kotlin.String, operation: kotlin.String?, propertyType: kotlin.String?, market: kotlin.String?, page: kotlin.Long?, maxItems: kotlin.Long?, sortBy: kotlin.String?, sortOrder: kotlin.String?, minPrice: kotlin.Double?, maxPrice: kotlin.Double?, minSize: kotlin.Double?, maxSize: kotlin.Double?, minRooms: kotlin.Long?, maxRooms: kotlin.Long?, locale: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {

@@ -5,7 +5,7 @@
 | Name | Type | Description | Notes |
 | ------------ | ------------- | ------------- | ------------- |
 | **languages** | **kotlin.String** |  |  |
-| **stars** | **kotlin.collections.List&lt;kotlin.Int&gt;** |  |  |
+| **stars** | **kotlin.collections.List&lt;kotlin.Long&gt;** |  |  |
 | **sort** | **kotlin.String** |  |  |
 | **verified** | **kotlin.Boolean** |  |  |
 | **replies** | **kotlin.Boolean** |  |  |

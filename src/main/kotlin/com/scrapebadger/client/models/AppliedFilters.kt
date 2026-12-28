@@ -39,7 +39,7 @@ data class AppliedFilters (
     val languages: kotlin.String,
 
     @Json(name = "stars")
-    val stars: kotlin.collections.List<kotlin.Int>,
+    val stars: kotlin.collections.List<kotlin.Long>,
 
     @Json(name = "sort")
     val sort: kotlin.String,

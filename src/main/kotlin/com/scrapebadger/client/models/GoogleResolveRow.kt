@@ -22,24 +22,28 @@ import com.squareup.moshi.JsonClass
 /**
  * One row of the answer: resolved, not ready or failed. Fields sent on the row are returned too.
  *
- * @param link 
- * @param linkToken 
- * @param retryAfterSeconds 
- * @param error 
+ * @param link On a resolved row: the result's own URL. On any other row: the `link` that was sent, if any.
+ * @param linkToken Absent on a resolved row. On a row that is not ready: the token to send next time. It can differ from the one sent, so keep the latest. On a failed row: the token that was sent.
+ * @param retryAfterSeconds Set on a row that is not ready: how many seconds to wait before sending its `link_token` again. At least 1.
+ * @param error Set on a failed row: why the link will not resolve. Do not send this `link_token` again.
  */
 
 
 data class GoogleResolveRow (
 
+    /* On a resolved row: the result's own URL. On any other row: the `link` that was sent, if any. */
     @Json(name = "link")
     val link: kotlin.String? = null,
 
+    /* Absent on a resolved row. On a row that is not ready: the token to send next time. It can differ from the one sent, so keep the latest. On a failed row: the token that was sent. */
     @Json(name = "link_token")
     val linkToken: kotlin.String? = null,
 
+    /* Set on a row that is not ready: how many seconds to wait before sending its `link_token` again. At least 1. */
     @Json(name = "retry_after_seconds")
-    val retryAfterSeconds: kotlin.Int? = null,
+    val retryAfterSeconds: kotlin.Long? = null,
 
+    /* Set on a failed row: why the link will not resolve. Do not send this `link_token` again. */
     @Json(name = "error")
     val error: kotlin.String? = null
 

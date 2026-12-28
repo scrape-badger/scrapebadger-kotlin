@@ -65,7 +65,7 @@ class AliExpressApi(basePath: kotlin.String = defaultBasePath, client: Call.Fact
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun aliexpressGetCategoryNavigation(prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun aliexpressGetCategoryNavigation(prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = aliexpressGetCategoryNavigationWithHttpInfo(prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -99,7 +99,7 @@ class AliExpressApi(basePath: kotlin.String = defaultBasePath, client: Call.Fact
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun aliexpressGetCategoryNavigationWithHttpInfo(prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun aliexpressGetCategoryNavigationWithHttpInfo(prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = aliexpressGetCategoryNavigationRequestConfig(prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -119,7 +119,7 @@ class AliExpressApi(basePath: kotlin.String = defaultBasePath, client: Call.Fact
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun aliexpressGetCategoryNavigationRequestConfig(prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun aliexpressGetCategoryNavigationRequestConfig(prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -175,7 +175,7 @@ class AliExpressApi(basePath: kotlin.String = defaultBasePath, client: Call.Fact
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun aliexpressGetProductDetail(productId: kotlin.String, country: kotlin.String? = "US", currency: kotlin.String? = "USD", language: kotlin.String? = "en_US", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun aliexpressGetProductDetail(productId: kotlin.String, country: kotlin.String? = "US", currency: kotlin.String? = "USD", language: kotlin.String? = "en_US", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = aliexpressGetProductDetailWithHttpInfo(productId = productId, country = country, currency = currency, language = language, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -213,7 +213,7 @@ class AliExpressApi(basePath: kotlin.String = defaultBasePath, client: Call.Fact
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun aliexpressGetProductDetailWithHttpInfo(productId: kotlin.String, country: kotlin.String?, currency: kotlin.String?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun aliexpressGetProductDetailWithHttpInfo(productId: kotlin.String, country: kotlin.String?, currency: kotlin.String?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = aliexpressGetProductDetailRequestConfig(productId = productId, country = country, currency = currency, language = language, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -237,7 +237,7 @@ class AliExpressApi(basePath: kotlin.String = defaultBasePath, client: Call.Fact
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun aliexpressGetProductDetailRequestConfig(productId: kotlin.String, country: kotlin.String?, currency: kotlin.String?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun aliexpressGetProductDetailRequestConfig(productId: kotlin.String, country: kotlin.String?, currency: kotlin.String?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -300,8 +300,8 @@ class AliExpressApi(basePath: kotlin.String = defaultBasePath, client: Call.Fact
      * Get product reviews
      * 
      * @param productId 
-     * @param page  (optional, default to 1)
-     * @param pageSize  (optional, default to 10)
+     * @param page  (optional, default to 1L)
+     * @param pageSize  (optional, default to 10L)
      * @param sort  (optional, default to complex_default)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
@@ -319,7 +319,7 @@ class AliExpressApi(basePath: kotlin.String = defaultBasePath, client: Call.Fact
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun aliexpressGetProductReviews(productId: kotlin.String, page: kotlin.Int? = 1, pageSize: kotlin.Int? = 10, sort: SortAliexpressGetProductReviews? = SortAliexpressGetProductReviews.complex_default, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun aliexpressGetProductReviews(productId: kotlin.String, page: kotlin.Long? = 1L, pageSize: kotlin.Long? = 10L, sort: SortAliexpressGetProductReviews? = SortAliexpressGetProductReviews.complex_default, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = aliexpressGetProductReviewsWithHttpInfo(productId = productId, page = page, pageSize = pageSize, sort = sort, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -341,8 +341,8 @@ class AliExpressApi(basePath: kotlin.String = defaultBasePath, client: Call.Fact
      * Get product reviews
      * 
      * @param productId 
-     * @param page  (optional, default to 1)
-     * @param pageSize  (optional, default to 10)
+     * @param page  (optional, default to 1L)
+     * @param pageSize  (optional, default to 10L)
      * @param sort  (optional, default to complex_default)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
@@ -357,7 +357,7 @@ class AliExpressApi(basePath: kotlin.String = defaultBasePath, client: Call.Fact
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun aliexpressGetProductReviewsWithHttpInfo(productId: kotlin.String, page: kotlin.Int?, pageSize: kotlin.Int?, sort: SortAliexpressGetProductReviews?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun aliexpressGetProductReviewsWithHttpInfo(productId: kotlin.String, page: kotlin.Long?, pageSize: kotlin.Long?, sort: SortAliexpressGetProductReviews?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = aliexpressGetProductReviewsRequestConfig(productId = productId, page = page, pageSize = pageSize, sort = sort, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -369,8 +369,8 @@ class AliExpressApi(basePath: kotlin.String = defaultBasePath, client: Call.Fact
      * To obtain the request config of the operation aliexpressGetProductReviews
      *
      * @param productId 
-     * @param page  (optional, default to 1)
-     * @param pageSize  (optional, default to 10)
+     * @param page  (optional, default to 1L)
+     * @param pageSize  (optional, default to 10L)
      * @param sort  (optional, default to complex_default)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
@@ -381,7 +381,7 @@ class AliExpressApi(basePath: kotlin.String = defaultBasePath, client: Call.Fact
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun aliexpressGetProductReviewsRequestConfig(productId: kotlin.String, page: kotlin.Int?, pageSize: kotlin.Int?, sort: SortAliexpressGetProductReviews?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun aliexpressGetProductReviewsRequestConfig(productId: kotlin.String, page: kotlin.Long?, pageSize: kotlin.Long?, sort: SortAliexpressGetProductReviews?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -445,7 +445,7 @@ class AliExpressApi(basePath: kotlin.String = defaultBasePath, client: Call.Fact
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun aliexpressGetSearchSuggestions(query: kotlin.String, country: kotlin.String? = "US", language: kotlin.String? = "en", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun aliexpressGetSearchSuggestions(query: kotlin.String, country: kotlin.String? = "US", language: kotlin.String? = "en", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = aliexpressGetSearchSuggestionsWithHttpInfo(query = query, country = country, language = language, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -482,7 +482,7 @@ class AliExpressApi(basePath: kotlin.String = defaultBasePath, client: Call.Fact
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun aliexpressGetSearchSuggestionsWithHttpInfo(query: kotlin.String, country: kotlin.String?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun aliexpressGetSearchSuggestionsWithHttpInfo(query: kotlin.String, country: kotlin.String?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = aliexpressGetSearchSuggestionsRequestConfig(query = query, country = country, language = language, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -505,7 +505,7 @@ class AliExpressApi(basePath: kotlin.String = defaultBasePath, client: Call.Fact
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun aliexpressGetSearchSuggestionsRequestConfig(query: kotlin.String, country: kotlin.String?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun aliexpressGetSearchSuggestionsRequestConfig(query: kotlin.String, country: kotlin.String?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -566,7 +566,7 @@ class AliExpressApi(basePath: kotlin.String = defaultBasePath, client: Call.Fact
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun aliexpressGetStoreProductCategories(storeId: kotlin.String, country: kotlin.String? = "US", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun aliexpressGetStoreProductCategories(storeId: kotlin.String, country: kotlin.String? = "US", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = aliexpressGetStoreProductCategoriesWithHttpInfo(storeId = storeId, country = country, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -602,7 +602,7 @@ class AliExpressApi(basePath: kotlin.String = defaultBasePath, client: Call.Fact
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun aliexpressGetStoreProductCategoriesWithHttpInfo(storeId: kotlin.String, country: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun aliexpressGetStoreProductCategoriesWithHttpInfo(storeId: kotlin.String, country: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = aliexpressGetStoreProductCategoriesRequestConfig(storeId = storeId, country = country, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -624,7 +624,7 @@ class AliExpressApi(basePath: kotlin.String = defaultBasePath, client: Call.Fact
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun aliexpressGetStoreProductCategoriesRequestConfig(storeId: kotlin.String, country: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun aliexpressGetStoreProductCategoriesRequestConfig(storeId: kotlin.String, country: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -683,8 +683,8 @@ class AliExpressApi(basePath: kotlin.String = defaultBasePath, client: Call.Fact
      * Get store products
      * 
      * @param storeId 
-     * @param page  (optional, default to 1)
-     * @param pageSize  (optional, default to 24)
+     * @param page  (optional, default to 1L)
+     * @param pageSize  (optional, default to 24L)
      * @param country  (optional, default to "US")
      * @param currency  (optional, default to "USD")
      * @param language  (optional, default to "en")
@@ -706,7 +706,7 @@ class AliExpressApi(basePath: kotlin.String = defaultBasePath, client: Call.Fact
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun aliexpressGetStoreProducts(storeId: kotlin.String, page: kotlin.Int? = 1, pageSize: kotlin.Int? = 24, country: kotlin.String? = "US", currency: kotlin.String? = "USD", language: kotlin.String? = "en", query: kotlin.String? = "", sort: SortAliexpressGetStoreProducts? = SortAliexpressGetStoreProducts.bestmatch_sort, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun aliexpressGetStoreProducts(storeId: kotlin.String, page: kotlin.Long? = 1L, pageSize: kotlin.Long? = 24L, country: kotlin.String? = "US", currency: kotlin.String? = "USD", language: kotlin.String? = "en", query: kotlin.String? = "", sort: SortAliexpressGetStoreProducts? = SortAliexpressGetStoreProducts.bestmatch_sort, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = aliexpressGetStoreProductsWithHttpInfo(storeId = storeId, page = page, pageSize = pageSize, country = country, currency = currency, language = language, query = query, sort = sort, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -728,8 +728,8 @@ class AliExpressApi(basePath: kotlin.String = defaultBasePath, client: Call.Fact
      * Get store products
      * 
      * @param storeId 
-     * @param page  (optional, default to 1)
-     * @param pageSize  (optional, default to 24)
+     * @param page  (optional, default to 1L)
+     * @param pageSize  (optional, default to 24L)
      * @param country  (optional, default to "US")
      * @param currency  (optional, default to "USD")
      * @param language  (optional, default to "en")
@@ -748,7 +748,7 @@ class AliExpressApi(basePath: kotlin.String = defaultBasePath, client: Call.Fact
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun aliexpressGetStoreProductsWithHttpInfo(storeId: kotlin.String, page: kotlin.Int?, pageSize: kotlin.Int?, country: kotlin.String?, currency: kotlin.String?, language: kotlin.String?, query: kotlin.String?, sort: SortAliexpressGetStoreProducts?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun aliexpressGetStoreProductsWithHttpInfo(storeId: kotlin.String, page: kotlin.Long?, pageSize: kotlin.Long?, country: kotlin.String?, currency: kotlin.String?, language: kotlin.String?, query: kotlin.String?, sort: SortAliexpressGetStoreProducts?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = aliexpressGetStoreProductsRequestConfig(storeId = storeId, page = page, pageSize = pageSize, country = country, currency = currency, language = language, query = query, sort = sort, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -760,8 +760,8 @@ class AliExpressApi(basePath: kotlin.String = defaultBasePath, client: Call.Fact
      * To obtain the request config of the operation aliexpressGetStoreProducts
      *
      * @param storeId 
-     * @param page  (optional, default to 1)
-     * @param pageSize  (optional, default to 24)
+     * @param page  (optional, default to 1L)
+     * @param pageSize  (optional, default to 24L)
      * @param country  (optional, default to "US")
      * @param currency  (optional, default to "USD")
      * @param language  (optional, default to "en")
@@ -776,7 +776,7 @@ class AliExpressApi(basePath: kotlin.String = defaultBasePath, client: Call.Fact
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun aliexpressGetStoreProductsRequestConfig(storeId: kotlin.String, page: kotlin.Int?, pageSize: kotlin.Int?, country: kotlin.String?, currency: kotlin.String?, language: kotlin.String?, query: kotlin.String?, sort: SortAliexpressGetStoreProducts?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun aliexpressGetStoreProductsRequestConfig(storeId: kotlin.String, page: kotlin.Long?, pageSize: kotlin.Long?, country: kotlin.String?, currency: kotlin.String?, language: kotlin.String?, query: kotlin.String?, sort: SortAliexpressGetStoreProducts?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -853,7 +853,7 @@ class AliExpressApi(basePath: kotlin.String = defaultBasePath, client: Call.Fact
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun aliexpressGetStoreProfile(storeId: kotlin.String, country: kotlin.String? = "US", currency: kotlin.String? = "USD", language: kotlin.String? = "en", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun aliexpressGetStoreProfile(storeId: kotlin.String, country: kotlin.String? = "US", currency: kotlin.String? = "USD", language: kotlin.String? = "en", prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = aliexpressGetStoreProfileWithHttpInfo(storeId = storeId, country = country, currency = currency, language = language, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -891,7 +891,7 @@ class AliExpressApi(basePath: kotlin.String = defaultBasePath, client: Call.Fact
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun aliexpressGetStoreProfileWithHttpInfo(storeId: kotlin.String, country: kotlin.String?, currency: kotlin.String?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun aliexpressGetStoreProfileWithHttpInfo(storeId: kotlin.String, country: kotlin.String?, currency: kotlin.String?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = aliexpressGetStoreProfileRequestConfig(storeId = storeId, country = country, currency = currency, language = language, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -915,7 +915,7 @@ class AliExpressApi(basePath: kotlin.String = defaultBasePath, client: Call.Fact
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun aliexpressGetStoreProfileRequestConfig(storeId: kotlin.String, country: kotlin.String?, currency: kotlin.String?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun aliexpressGetStoreProfileRequestConfig(storeId: kotlin.String, country: kotlin.String?, currency: kotlin.String?, language: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -980,7 +980,7 @@ class AliExpressApi(basePath: kotlin.String = defaultBasePath, client: Call.Fact
      * Search products
      * 
      * @param query 
-     * @param page  (optional, default to 1)
+     * @param page  (optional, default to 1L)
      * @param country  (optional, default to "US")
      * @param currency  (optional, default to "USD")
      * @param language  (optional, default to "en")
@@ -1003,7 +1003,7 @@ class AliExpressApi(basePath: kotlin.String = defaultBasePath, client: Call.Fact
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun aliexpressSearchProducts(query: kotlin.String, page: kotlin.Int? = 1, country: kotlin.String? = "US", currency: kotlin.String? = "USD", language: kotlin.String? = "en", sort: SortAliexpressSearchProducts? = SortAliexpressSearchProducts.default, minPrice: java.math.BigDecimal? = null, maxPrice: java.math.BigDecimal? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun aliexpressSearchProducts(query: kotlin.String, page: kotlin.Long? = 1L, country: kotlin.String? = "US", currency: kotlin.String? = "USD", language: kotlin.String? = "en", sort: SortAliexpressSearchProducts? = SortAliexpressSearchProducts.default, minPrice: kotlin.Double? = null, maxPrice: kotlin.Double? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = aliexpressSearchProductsWithHttpInfo(query = query, page = page, country = country, currency = currency, language = language, sort = sort, minPrice = minPrice, maxPrice = maxPrice, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -1025,7 +1025,7 @@ class AliExpressApi(basePath: kotlin.String = defaultBasePath, client: Call.Fact
      * Search products
      * 
      * @param query 
-     * @param page  (optional, default to 1)
+     * @param page  (optional, default to 1L)
      * @param country  (optional, default to "US")
      * @param currency  (optional, default to "USD")
      * @param language  (optional, default to "en")
@@ -1045,7 +1045,7 @@ class AliExpressApi(basePath: kotlin.String = defaultBasePath, client: Call.Fact
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun aliexpressSearchProductsWithHttpInfo(query: kotlin.String, page: kotlin.Int?, country: kotlin.String?, currency: kotlin.String?, language: kotlin.String?, sort: SortAliexpressSearchProducts?, minPrice: java.math.BigDecimal?, maxPrice: java.math.BigDecimal?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun aliexpressSearchProductsWithHttpInfo(query: kotlin.String, page: kotlin.Long?, country: kotlin.String?, currency: kotlin.String?, language: kotlin.String?, sort: SortAliexpressSearchProducts?, minPrice: kotlin.Double?, maxPrice: kotlin.Double?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = aliexpressSearchProductsRequestConfig(query = query, page = page, country = country, currency = currency, language = language, sort = sort, minPrice = minPrice, maxPrice = maxPrice, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -1057,7 +1057,7 @@ class AliExpressApi(basePath: kotlin.String = defaultBasePath, client: Call.Fact
      * To obtain the request config of the operation aliexpressSearchProducts
      *
      * @param query 
-     * @param page  (optional, default to 1)
+     * @param page  (optional, default to 1L)
      * @param country  (optional, default to "US")
      * @param currency  (optional, default to "USD")
      * @param language  (optional, default to "en")
@@ -1073,7 +1073,7 @@ class AliExpressApi(basePath: kotlin.String = defaultBasePath, client: Call.Fact
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun aliexpressSearchProductsRequestConfig(query: kotlin.String, page: kotlin.Int?, country: kotlin.String?, currency: kotlin.String?, language: kotlin.String?, sort: SortAliexpressSearchProducts?, minPrice: java.math.BigDecimal?, maxPrice: java.math.BigDecimal?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun aliexpressSearchProductsRequestConfig(query: kotlin.String, page: kotlin.Long?, country: kotlin.String?, currency: kotlin.String?, language: kotlin.String?, sort: SortAliexpressSearchProducts?, minPrice: kotlin.Double?, maxPrice: kotlin.Double?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {

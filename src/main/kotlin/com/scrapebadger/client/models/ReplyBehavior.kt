@@ -34,16 +34,16 @@ data class ReplyBehavior (
 
     /* Share of negative reviews replied to, 0-100. */
     @Json(name = "reply_percentage")
-    val replyPercentage: java.math.BigDecimal,
+    val replyPercentage: kotlin.Double,
 
     @Json(name = "average_days_to_reply")
-    val averageDaysToReply: java.math.BigDecimal,
+    val averageDaysToReply: kotlin.Double,
 
     @Json(name = "negative_reviews_count")
-    val negativeReviewsCount: kotlin.Int,
+    val negativeReviewsCount: kotlin.Long,
 
     @Json(name = "negative_reviews_with_replies_count")
-    val negativeReviewsWithRepliesCount: kotlin.Int,
+    val negativeReviewsWithRepliesCount: kotlin.Long,
 
     @Json(name = "last_reply_to_negative_review_at")
     val lastReplyToNegativeReviewAt: kotlin.String? = null

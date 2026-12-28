@@ -42,10 +42,10 @@ import com.squareup.moshi.JsonClass
 data class Variant (
 
     @Json(name = "variantId")
-    val variantId: kotlin.Int? = null,
+    val variantId: kotlin.Long? = null,
 
     @Json(name = "id")
-    val id: kotlin.Int? = null,
+    val id: kotlin.Long? = null,
 
     @Json(name = "size")
     val propertySize: kotlin.String? = null,
@@ -54,13 +54,13 @@ data class Variant (
     val brandSize: kotlin.String? = null,
 
     @Json(name = "sizeId")
-    val sizeId: kotlin.Int? = null,
+    val sizeId: kotlin.Long? = null,
 
     @Json(name = "colour")
     val colour: kotlin.String? = null,
 
     @Json(name = "colourWayId")
-    val colourWayId: kotlin.Int? = null,
+    val colourWayId: kotlin.Long? = null,
 
     @Json(name = "sku")
     val sku: kotlin.String? = null,

@@ -4,26 +4,26 @@
 ## Properties
 | Name | Type | Description | Notes |
 | ------------ | ------------- | ------------- | ------------- |
-| **rating** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  |
+| **rating** | **kotlin.Double** |  |  |
 | **body** | **kotlin.String** |  |  |
 | **publishedAt** | **kotlin.String** |  |  |
-| **publishedUtc** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  |
+| **publishedUtc** | **kotlin.Double** |  |  |
 | **flags** | **kotlin.collections.List&lt;kotlin.String&gt;** |  |  |
 | **translatedBody** | **kotlin.String** |  |  |
 | **translatedPros** | **kotlin.String** |  |  |
 | **translatedCons** | **kotlin.String** |  |  |
 | **id** | **kotlin.String** |  |  |
-| **ratingPercent** | **kotlin.Int** |  |  |
+| **ratingPercent** | **kotlin.Long** |  |  |
 | **pros** | **kotlin.String** |  |  |
 | **cons** | **kotlin.String** |  |  |
 | **language** | **kotlin.String** |  |  |
 | **source** | **kotlin.String** |  |  |
 | **seller** | **kotlin.String** |  |  |
-| **helpful** | **kotlin.Int** |  |  |
-| **unhelpful** | **kotlin.Int** |  |  |
+| **helpful** | **kotlin.Long** |  |  |
+| **unhelpful** | **kotlin.Long** |  |  |
 | **featureMentions** | [**kotlin.collections.List&lt;AllegroFeatureMention&gt;**](AllegroFeatureMention.md) |  |  [optional] |
-| **helpfulPercent** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  [optional] |
-| **unhelpfulPercent** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  [optional] |
+| **helpfulPercent** | **kotlin.Double** |  |  [optional] |
+| **unhelpfulPercent** | **kotlin.Double** |  |  [optional] |
 
 
 

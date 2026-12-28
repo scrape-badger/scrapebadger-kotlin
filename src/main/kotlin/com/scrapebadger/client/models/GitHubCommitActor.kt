@@ -50,7 +50,7 @@ data class GitHubCommitActor (
     val avatarUrl: kotlin.String? = null,
 
     @Json(name = "id")
-    val id: kotlin.Int? = null,
+    val id: kotlin.Long? = null,
 
     @Json(name = "is_github")
     val isGithub: kotlin.Boolean? = null

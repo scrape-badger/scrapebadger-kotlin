@@ -12,11 +12,11 @@
 | **latestRelease** | [**GitHubRepositoryRelease**](GitHubRepositoryRelease.md) |  |  [optional] |
 | **contributors** | [**kotlin.collections.List&lt;GitHubRepositoryAccount&gt;**](GitHubRepositoryAccount.md) |  |  [optional] |
 | **contributorsTruncated** | **kotlin.Boolean** |  |  [optional] |
-| **dependents** | [**kotlin.collections.List&lt;GitHubRepositoryAccount&gt;**](GitHubRepositoryAccount.md) |  |  [optional] |
+| **dependents** | [**kotlin.collections.List&lt;GitHubRepositoryAccount&gt;**](GitHubRepositoryAccount.md) | Dependent owner account preview; not a repository or dependency tree. |  [optional] |
 | **dependentsTruncated** | **kotlin.Boolean** |  |  [optional] |
 | **funding** | [**GitHubRepositoryFunding**](GitHubRepositoryFunding.md) |  |  [optional] |
 | **communityFiles** | [**kotlin.collections.List&lt;GitHubCommunityFile&gt;**](GitHubCommunityFile.md) |  |  [optional] |
-| **metadataAvailable** | **kotlin.Boolean** |  |  [optional] |
+| **metadataAvailable** | **kotlin.Boolean** | Whether supplemental public REST metadata was available. |  [optional] |
 
 
 

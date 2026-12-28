@@ -12,8 +12,8 @@
 | **webhookUrl** | **kotlin.String** |  |  |
 | **webhookSecretSet** | **kotlin.Boolean** |  |  |
 | **filterTypes** | **kotlin.collections.List&lt;kotlin.String&gt;** |  |  |
-| **creditsPerAccountPerDay** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  |
-| **estimatedCreditsPerDay** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  |
+| **creditsPerAccountPerDay** | **kotlin.Double** |  |  |
+| **estimatedCreditsPerDay** | **kotlin.Double** |  |  |
 | **pricingTier** | **kotlin.String** |  |  |
 | **createdAt** | [**java.time.OffsetDateTime**](java.time.OffsetDateTime.md) |  |  |
 | **updatedAt** | [**java.time.OffsetDateTime**](java.time.OffsetDateTime.md) |  |  |

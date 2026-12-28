@@ -42,7 +42,7 @@ data class AutoScout24ListingResponse (
     val listing: AutoScout24ListingDetail,
 
     @Json(name = "latency_ms")
-    val latencyMs: kotlin.Int
+    val latencyMs: kotlin.Long
 
 ) {
 

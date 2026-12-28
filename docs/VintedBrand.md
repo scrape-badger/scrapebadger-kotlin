@@ -4,11 +4,11 @@
 ## Properties
 | Name | Type | Description | Notes |
 | ------------ | ------------- | ------------- | ------------- |
-| **id** | **kotlin.Int** |  |  |
+| **id** | **kotlin.Long** |  |  |
 | **title** | **kotlin.String** |  |  |
 | **slug** | **kotlin.String** |  |  |
-| **itemCount** | **kotlin.Int** |  |  [optional] |
-| **favouriteCount** | **kotlin.Int** |  |  [optional] |
+| **itemCount** | **kotlin.Long** |  |  [optional] |
+| **favouriteCount** | **kotlin.Long** |  |  [optional] |
 | **isLuxury** | **kotlin.Boolean** |  |  [optional] |
 | **url** | **kotlin.String** |  |  [optional] |
 

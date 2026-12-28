@@ -68,16 +68,16 @@ data class YelpSearchResponse (
 
     /* Yelp's reported total; at most 110 are browsable. */
     @Json(name = "total_results")
-    val totalResults: kotlin.Int,
+    val totalResults: kotlin.Long,
 
     @Json(name = "page")
-    val page: kotlin.Int,
+    val page: kotlin.Long,
 
     @Json(name = "page_size")
-    val pageSize: kotlin.Int,
+    val pageSize: kotlin.Long,
 
     @Json(name = "total_pages")
-    val totalPages: kotlin.Int,
+    val totalPages: kotlin.Long,
 
     @Json(name = "has_next_page")
     val hasNextPage: kotlin.Boolean,
@@ -101,13 +101,13 @@ data class YelpSearchResponse (
     val fetchedAt: kotlin.String,
 
     @Json(name = "fetched_utc")
-    val fetchedUtc: java.math.BigDecimal,
+    val fetchedUtc: kotlin.Double,
 
     @Json(name = "did_you_mean")
     val didYouMean: kotlin.String? = null,
 
     @Json(name = "next_page")
-    val nextPage: kotlin.Int? = null
+    val nextPage: kotlin.Long? = null
 
 ) : kotlin.collections.HashMap<String, kotlin.Any>() {
 

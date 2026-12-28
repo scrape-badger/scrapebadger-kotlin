@@ -30,7 +30,7 @@ import com.squareup.moshi.JsonClass
 data class PriceValue (
 
     @Json(name = "value")
-    val `value`: java.math.BigDecimal? = null,
+    val `value`: kotlin.Double? = null,
 
     @Json(name = "text")
     val text: kotlin.String? = null

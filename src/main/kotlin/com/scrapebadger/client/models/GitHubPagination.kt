@@ -25,7 +25,7 @@ import com.squareup.moshi.JsonClass
  * @param hasNext 
  * @param page 
  * @param nextPage 
- * @param nextPageToken 
+ * @param nextPageToken Opaque cursor for the stars tab only.
  * @param total 
  * @param pageCount 
  */
@@ -37,19 +37,20 @@ data class GitHubPagination (
     val hasNext: kotlin.Boolean,
 
     @Json(name = "page")
-    val page: kotlin.Int? = null,
+    val page: kotlin.Long? = null,
 
     @Json(name = "next_page")
-    val nextPage: kotlin.Int? = null,
+    val nextPage: kotlin.Long? = null,
 
+    /* Opaque cursor for the stars tab only. */
     @Json(name = "next_page_token")
     val nextPageToken: kotlin.String? = null,
 
     @Json(name = "total")
-    val total: kotlin.Int? = null,
+    val total: kotlin.Long? = null,
 
     @Json(name = "page_count")
-    val pageCount: kotlin.Int? = null
+    val pageCount: kotlin.Long? = null
 
 ) : kotlin.collections.HashMap<String, kotlin.Any>() {
 

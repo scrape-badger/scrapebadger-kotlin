@@ -101,7 +101,7 @@ class GitHubProfileResponseTest : ShouldSpec() {
             //modelInstance.highlights shouldBe ("TODO")
         }
 
-        // to test the property `contributions`
+        // to test the property `contributions` - Public user overview only; omitted for organizations and other tabs.
         should("test contributions") {
             // uncomment below to test the property
             //modelInstance.contributions shouldBe ("TODO")

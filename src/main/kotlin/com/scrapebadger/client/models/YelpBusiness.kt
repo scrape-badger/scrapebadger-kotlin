@@ -32,16 +32,16 @@ import com.squareup.moshi.JsonClass
  * @param url 
  * @param rating 
  * @param reviewCount 
- * @param price 
+ * @param price Price symbols as shown, e.g. $$.
  * @param priceLevel 
  * @param categories 
  * @param neighborhoods 
- * @param address 
+ * @param address Street line as shown on the card.
  * @param city 
- * @param phone 
+ * @param phone Shown on sponsored cards only.
  * @param timezone 
  * @param openingHours 
- * @param snippet 
+ * @param snippet Short excerpt, not a full review.
  * @param snippetType 
  * @param highlights 
  * @param tags 
@@ -50,7 +50,7 @@ import com.squareup.moshi.JsonClass
  * @param isServiceAreaBusiness 
  * @param isYelpGuaranteed 
  * @param hasVerifiedLicense 
- * @param adPlacement 
+ * @param adPlacement Ads only: Yelp's ad slot.
  */
 
 
@@ -58,7 +58,7 @@ data class YelpBusiness (
 
     /* 1-based place in Yelp's organic order across pages (page 2 starts at 11): Yelp's own number where it numbers the results; services searches are unnumbered and keep Yelp's order. For ads, the slot order. */
     @Json(name = "position")
-    val position: kotlin.Int,
+    val position: kotlin.Long,
 
     @Json(name = "is_ad")
     val isAd: kotlin.Boolean,
@@ -78,16 +78,17 @@ data class YelpBusiness (
     val url: kotlin.String,
 
     @Json(name = "rating")
-    val rating: java.math.BigDecimal? = null,
+    val rating: kotlin.Double? = null,
 
     @Json(name = "review_count")
-    val reviewCount: kotlin.Int? = null,
+    val reviewCount: kotlin.Long? = null,
 
+    /* Price symbols as shown, e.g. $$. */
     @Json(name = "price")
     val price: kotlin.String? = null,
 
     @Json(name = "price_level")
-    val priceLevel: kotlin.Int? = null,
+    val priceLevel: kotlin.Long? = null,
 
     @Json(name = "categories")
     val categories: kotlin.collections.List<YelpCategory>? = null,
@@ -95,12 +96,14 @@ data class YelpBusiness (
     @Json(name = "neighborhoods")
     val neighborhoods: kotlin.collections.List<kotlin.String>? = null,
 
+    /* Street line as shown on the card. */
     @Json(name = "address")
     val address: kotlin.String? = null,
 
     @Json(name = "city")
     val city: kotlin.String? = null,
 
+    /* Shown on sponsored cards only. */
     @Json(name = "phone")
     val phone: kotlin.String? = null,
 
@@ -110,6 +113,7 @@ data class YelpBusiness (
     @Json(name = "opening_hours")
     val openingHours: kotlin.collections.List<YelpHours>? = null,
 
+    /* Short excerpt, not a full review. */
     @Json(name = "snippet")
     val snippet: kotlin.String? = null,
 
@@ -137,6 +141,7 @@ data class YelpBusiness (
     @Json(name = "has_verified_license")
     val hasVerifiedLicense: kotlin.Boolean? = null,
 
+    /* Ads only: Yelp's ad slot. */
     @Json(name = "ad_placement")
     val adPlacement: kotlin.String? = null
 

@@ -32,7 +32,7 @@ class BatchRequestTest : ShouldSpec() {
             //modelInstance.requests shouldBe ("TODO")
         }
 
-        // to test the property `callbackUrl`
+        // to test the property `callbackUrl` - Webhook for every item.
         should("test callbackUrl") {
             // uncomment below to test the property
             //modelInstance.callbackUrl shouldBe ("TODO")

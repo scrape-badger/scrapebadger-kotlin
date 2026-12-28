@@ -121,13 +121,13 @@ class BusinessTest : ShouldSpec() {
             //modelInstance.logoUrl shouldBe ("TODO")
         }
 
-        // to test the property `trustScore`
+        // to test the property `trustScore` - TrustScore, 1.0-5.0.
         should("test trustScore") {
             // uncomment below to test the property
             //modelInstance.trustScore shouldBe ("TODO")
         }
 
-        // to test the property `stars`
+        // to test the property `stars` - Star rating shown, in half stars.
         should("test stars") {
             // uncomment below to test the property
             //modelInstance.stars shouldBe ("TODO")

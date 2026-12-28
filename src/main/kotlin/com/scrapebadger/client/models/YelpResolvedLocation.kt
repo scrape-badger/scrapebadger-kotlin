@@ -25,7 +25,7 @@ import com.squareup.moshi.JsonClass
  * @param city 
  * @param state 
  * @param country 
- * @param latitude 
+ * @param latitude Search centre, not a business.
  * @param longitude 
  */
 
@@ -41,11 +41,12 @@ data class YelpResolvedLocation (
     @Json(name = "country")
     val country: kotlin.String? = null,
 
+    /* Search centre, not a business. */
     @Json(name = "latitude")
-    val latitude: java.math.BigDecimal? = null,
+    val latitude: kotlin.Double? = null,
 
     @Json(name = "longitude")
-    val longitude: java.math.BigDecimal? = null
+    val longitude: kotlin.Double? = null
 
 ) : kotlin.collections.HashMap<String, kotlin.Any>() {
 

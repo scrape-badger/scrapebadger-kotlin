@@ -46,10 +46,10 @@ data class Address (
     val country: kotlin.String? = null,
 
     @Json(name = "latitude")
-    val latitude: java.math.BigDecimal? = null,
+    val latitude: kotlin.Double? = null,
 
     @Json(name = "longitude")
-    val longitude: java.math.BigDecimal? = null
+    val longitude: kotlin.Double? = null
 
 ) : kotlin.collections.HashMap<String, kotlin.Any>() {
 

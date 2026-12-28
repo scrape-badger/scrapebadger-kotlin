@@ -11,16 +11,16 @@
 | **descriptionHtml** | **kotlin.String** |  |  [optional] |
 | **status** | **kotlin.String** |  |  [optional] |
 | **currency** | **kotlin.String** |  |  [optional] |
-| **price** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  [optional] |
+| **price** | **kotlin.Double** |  |  [optional] |
 | **priceFormatted** | **kotlin.String** |  |  [optional] |
-| **netPrice** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  [optional] |
-| **vatRate** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  [optional] |
+| **netPrice** | **kotlin.Double** |  |  [optional] |
+| **vatRate** | **kotlin.Double** |  |  [optional] |
 | **isVatDeductible** | **kotlin.Boolean** |  |  [optional] |
 | **isNegotiable** | **kotlin.Boolean** |  |  [optional] |
 | **isPriceOnRequest** | **kotlin.Boolean** |  |  [optional] |
 | **isFinalPrice** | **kotlin.Boolean** |  |  [optional] |
-| **medianPrice** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  [optional] |
-| **priceEvaluation** | **kotlin.Int** |  |  [optional] |
+| **medianPrice** | **kotlin.Double** |  |  [optional] |
+| **priceEvaluation** | **kotlin.Long** |  |  [optional] |
 | **priceDetails** | [**kotlin.collections.Map&lt;kotlin.String, kotlin.Any&gt;**](kotlin.Any.md) |  |  [optional] |
 | **prices** | [**kotlin.collections.Map&lt;kotlin.String, kotlin.Any&gt;**](kotlin.Any.md) |  |  [optional] |
 | **superDeal** | [**kotlin.collections.Map&lt;kotlin.String, kotlin.Any&gt;**](kotlin.Any.md) |  |  [optional] |
@@ -28,38 +28,38 @@
 | **model** | **kotlin.String** |  |  [optional] |
 | **variant** | **kotlin.String** |  |  [optional] |
 | **version** | **kotlin.String** |  |  [optional] |
-| **mileageKm** | **kotlin.Int** |  |  [optional] |
-| **firstRegistration** | **kotlin.String** |  |  [optional] |
-| **registrationYear** | **kotlin.Int** |  |  [optional] |
-| **registrationMonth** | **kotlin.Int** |  |  [optional] |
-| **powerKw** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  [optional] |
-| **powerHp** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  [optional] |
-| **displacementCc** | **kotlin.Int** |  |  [optional] |
+| **mileageKm** | **kotlin.Long** |  |  [optional] |
+| **firstRegistration** | **kotlin.String** | Month precision, YYYY-MM; no invented day or timestamp. |  [optional] |
+| **registrationYear** | **kotlin.Long** |  |  [optional] |
+| **registrationMonth** | **kotlin.Long** |  |  [optional] |
+| **powerKw** | **kotlin.Double** |  |  [optional] |
+| **powerHp** | **kotlin.Double** |  |  [optional] |
+| **displacementCc** | **kotlin.Long** |  |  [optional] |
 | **transmission** | **kotlin.String** |  |  [optional] |
 | **bodyType** | **kotlin.String** |  |  [optional] |
 | **fuel** | **kotlin.String** |  |  [optional] |
 | **fuelType** | **kotlin.String** |  |  [optional] |
-| **seats** | **kotlin.Int** |  |  [optional] |
-| **doors** | **kotlin.Int** |  |  [optional] |
+| **seats** | **kotlin.Long** |  |  [optional] |
+| **doors** | **kotlin.Long** |  |  [optional] |
 | **vehicle** | [**kotlin.collections.Map&lt;kotlin.String, kotlin.Any&gt;**](kotlin.Any.md) | Complete useful native specifications, including rawData, energy and history. |  [optional] |
 | **equipment** | **kotlin.collections.Map&lt;kotlin.String, kotlin.collections.List&lt;kotlin.Any&gt;&gt;** |  |  [optional] |
 | **images** | **kotlin.collections.List&lt;kotlin.String&gt;** |  |  [optional] |
 | **headerImage** | **kotlin.String** |  |  [optional] |
 | **imageAltText** | **kotlin.String** |  |  [optional] |
 | **isCoverImagePlaceholder** | **kotlin.Boolean** |  |  [optional] |
-| **coverImageAttractiveness** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  [optional] |
+| **coverImageAttractiveness** | **kotlin.Double** |  |  [optional] |
 | **youtubeLink** | **kotlin.String** |  |  [optional] |
 | **twinnerUrl** | **kotlin.String** |  |  [optional] |
 | **has360View** | **kotlin.Boolean** |  |  [optional] |
 | **threeSixty** | [**kotlin.Any**](.md) |  |  [optional] |
 | **vehicleReport** | [**kotlin.Any**](.md) |  |  [optional] |
-| **partnerIntegrations** | **kotlin.collections.List&lt;kotlin.collections.Map&lt;kotlin.String, kotlin.Any&gt;?&gt;** |  |  [optional] |
+| **partnerIntegrations** | **kotlin.collections.List&lt;kotlin.collections.Map&lt;kotlin.String, kotlin.Any&gt;&gt;** |  |  [optional] |
 | **seller** | [**kotlin.collections.Map&lt;kotlin.String, kotlin.Any&gt;**](kotlin.Any.md) |  |  [optional] |
 | **location** | [**kotlin.collections.Map&lt;kotlin.String, kotlin.Any&gt;**](kotlin.Any.md) |  |  [optional] |
 | **ratings** | [**kotlin.collections.Map&lt;kotlin.String, kotlin.Any&gt;**](kotlin.Any.md) |  |  [optional] |
-| **rating** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  [optional] |
-| **ratingCount** | **kotlin.Int** |  |  [optional] |
-| **recommendPercentage** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  [optional] |
+| **rating** | **kotlin.Double** |  |  [optional] |
+| **ratingCount** | **kotlin.Long** |  |  [optional] |
+| **recommendPercentage** | **kotlin.Double** |  |  [optional] |
 | **whatsappNumber** | **kotlin.String** |  |  [optional] |
 | **identifier** | [**kotlin.collections.Map&lt;kotlin.String, kotlin.Any&gt;**](kotlin.Any.md) |  |  [optional] |
 | **articleType** | **kotlin.String** |  |  [optional] |
@@ -68,15 +68,15 @@
 | **isDeliverable** | **kotlin.Boolean** |  |  [optional] |
 | **availability** | [**kotlin.collections.Map&lt;kotlin.String, kotlin.Any&gt;**](kotlin.Any.md) |  |  [optional] |
 | **availableAt** | **kotlin.String** |  |  [optional] |
-| **availableUtc** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  [optional] |
+| **availableUtc** | **kotlin.Double** |  |  [optional] |
 | **createdAt** | **kotlin.String** |  |  [optional] |
-| **createdUtc** | [**java.math.BigDecimal**](java.math.BigDecimal.md) |  |  [optional] |
+| **createdUtc** | **kotlin.Double** |  |  [optional] |
 | **leasingDetails** | [**kotlin.Any**](.md) |  |  [optional] |
 | **warranty** | [**kotlin.Any**](.md) |  |  [optional] |
 | **hasWarranty** | **kotlin.Boolean** |  |  [optional] |
 | **financingFlags** | [**kotlin.Any**](.md) |  |  [optional] |
-| **financingAndInsurance** | [**kotlin.Any**](.md) |  |  [optional] |
-| **onlinePurchase** | [**kotlin.Any**](.md) |  |  [optional] |
+| **financingAndInsurance** | [**kotlin.Any**](.md) | Summary of the financing, insurance and leasing offers shown on the listing (no tracking links). |  [optional] |
+| **onlinePurchase** | [**kotlin.Any**](.md) | Online-purchase (smyle) details; null for ordinary dealer listings. |  [optional] |
 | **seals** | [**kotlin.collections.List&lt;kotlin.Any&gt;**](kotlin.Any.md) |  |  [optional] |
 | **specialConditions** | [**kotlin.collections.List&lt;kotlin.Any&gt;**](kotlin.Any.md) |  |  [optional] |
 | **searchResultType** | **kotlin.String** |  |  [optional] |

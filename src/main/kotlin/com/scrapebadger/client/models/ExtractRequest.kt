@@ -15,7 +15,6 @@
 
 package com.scrapebadger.client.models
 
-import com.scrapebadger.client.models.ExtractRequestExtractRulesValue
 
 import com.squareup.moshi.Json
 import com.squareup.moshi.JsonClass
@@ -24,12 +23,12 @@ import com.squareup.moshi.JsonClass
  * 
  *
  * @param url The page to fetch.
- * @param waitFor 
- * @param country 
+ * @param waitFor CSS selector to wait for before capturing (browser render).
+ * @param country Proxy exit country (ISO code).
  * @param proxyTier Proxy pool: simple, premium or ultra.
- * @param extractRules 
- * @param aiExtractRules 
- * @param aiQuery 
+ * @param extractRules Field -> CSS/XPath selector, e.g. {\"title\": \"h1\", \"links\": {\"selector\": \"a::attr(href)\", \"all\": true}}. A selector starting with \"/\" or \"(\" is XPath.
+ * @param aiExtractRules Field -> description for the AI, e.g. {\"price\": \"product price\"}.
+ * @param aiQuery Freeform question about the page.
  * @param renderJs Render the page in a browser first.
  */
 
@@ -40,9 +39,11 @@ data class ExtractRequest (
     @Json(name = "url")
     val url: kotlin.String,
 
+    /* CSS selector to wait for before capturing (browser render). */
     @Json(name = "wait_for")
     val waitFor: kotlin.String? = null,
 
+    /* Proxy exit country (ISO code). */
     @Json(name = "country")
     val country: kotlin.String? = null,
 
@@ -50,12 +51,15 @@ data class ExtractRequest (
     @Json(name = "proxy_tier")
     val proxyTier: ExtractRequest.ProxyTier? = ProxyTier.simple,
 
+    /* Field -> CSS/XPath selector, e.g. {\"title\": \"h1\", \"links\": {\"selector\": \"a::attr(href)\", \"all\": true}}. A selector starting with \"/\" or \"(\" is XPath. */
     @Json(name = "extract_rules")
-    val extractRules: kotlin.collections.Map<kotlin.String, ExtractRequestExtractRulesValue>? = null,
+    val extractRules: kotlin.collections.Map<kotlin.String, kotlin.Any>? = null,
 
+    /* Field -> description for the AI, e.g. {\"price\": \"product price\"}. */
     @Json(name = "ai_extract_rules")
     val aiExtractRules: kotlin.collections.Map<kotlin.String, kotlin.String>? = null,
 
+    /* Freeform question about the page. */
     @Json(name = "ai_query")
     val aiQuery: kotlin.String? = null,
 
@@ -63,7 +67,7 @@ data class ExtractRequest (
     @Json(name = "render_js")
     val renderJs: kotlin.Boolean? = false
 
-) : kotlin.collections.HashMap<String, kotlin.Any>() {
+) {
 
     /**
      * Proxy pool: simple, premium or ultra.

@@ -6,7 +6,7 @@
 | ------------ | ------------- | ------------- | ------------- |
 | **login** | **kotlin.String** |  |  |
 | **link** | **kotlin.String** |  |  [optional] |
-| **id** | **kotlin.Int** |  |  [optional] |
+| **id** | **kotlin.Long** |  |  [optional] |
 | **avatarUrl** | **kotlin.String** |  |  [optional] |
 | **nodeId** | **kotlin.String** |  |  [optional] |
 | **name** | **kotlin.String** |  |  [optional] |

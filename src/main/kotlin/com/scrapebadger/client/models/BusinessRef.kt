@@ -47,13 +47,13 @@ data class BusinessRef (
     val trustpilotUrl: kotlin.String,
 
     @Json(name = "trust_score")
-    val trustScore: java.math.BigDecimal? = null,
+    val trustScore: kotlin.Double? = null,
 
     @Json(name = "stars")
-    val stars: java.math.BigDecimal? = null,
+    val stars: kotlin.Double? = null,
 
     @Json(name = "review_count")
-    val reviewCount: kotlin.Int? = null
+    val reviewCount: kotlin.Long? = null
 
 ) : kotlin.collections.HashMap<String, kotlin.Any>() {
 

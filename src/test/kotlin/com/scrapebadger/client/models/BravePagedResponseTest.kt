@@ -20,7 +20,6 @@ import io.kotlintest.specs.ShouldSpec
 
 import com.scrapebadger.client.models.BravePagedResponse
 import com.scrapebadger.client.models.BraveResult
-import com.scrapebadger.client.models.NextPage
 
 class BravePagedResponseTest : ShouldSpec() {
     init {

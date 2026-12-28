@@ -5,9 +5,9 @@
 | Name | Type | Description | Notes |
 | ------------ | ------------- | ------------- | ------------- |
 | **monitors** | [**kotlin.collections.List&lt;StreamMonitorResponse&gt;**](StreamMonitorResponse.md) |  |  |
-| **total** | **kotlin.Int** |  |  |
-| **page** | **kotlin.Int** |  |  |
-| **pageSize** | **kotlin.Int** |  |  |
+| **total** | **kotlin.Long** |  |  |
+| **page** | **kotlin.Long** |  |  |
+| **pageSize** | **kotlin.Long** |  |  |
 
 
 

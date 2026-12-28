@@ -34,10 +34,10 @@ data class AllegroFeatureMention (
     val source: kotlin.String,
 
     @Json(name = "start")
-    val start: kotlin.Int,
+    val start: kotlin.Long,
 
     @Json(name = "end")
-    val end: kotlin.Int
+    val end: kotlin.Long
 
 ) {
 

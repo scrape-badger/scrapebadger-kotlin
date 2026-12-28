@@ -15,7 +15,6 @@
 
 package com.scrapebadger.client.models
 
-import com.scrapebadger.client.models.BatchItemQueryValue
 
 import com.squareup.moshi.Json
 import com.squareup.moshi.JsonClass
@@ -38,7 +37,7 @@ data class BatchItem (
     val method: BatchItem.Method? = Method.GET,
 
     @Json(name = "query")
-    val query: kotlin.collections.Map<kotlin.String, BatchItemQueryValue>? = null
+    val query: kotlin.collections.Map<kotlin.String, kotlin.Any>? = null
 
 ) {
 

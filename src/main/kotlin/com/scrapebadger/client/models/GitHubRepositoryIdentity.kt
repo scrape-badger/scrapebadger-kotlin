@@ -53,10 +53,10 @@ import com.squareup.moshi.JsonClass
  * @param license 
  * @param topics 
  * @param stars 
- * @param watchers 
+ * @param watchers Actual subscribers, not REST watchers_count's star alias.
  * @param forks 
  * @param networkCount 
- * @param openIssuesCount 
+ * @param openIssuesCount Website issue badge, excluding pull requests.
  * @param openPullRequestsCount 
  * @param openIssuesCountApproximate 
  * @param openPullRequestsCountApproximate 
@@ -64,7 +64,7 @@ import com.squareup.moshi.JsonClass
  * @param openPullRequestsDisplay 
  * @param isOpenIssuesCountCapped 
  * @param isOpenPullRequestsCountCapped 
- * @param openIssuesAndPullRequestsCount 
+ * @param openIssuesAndPullRequestsCount Combined public REST count, when available.
  * @param commitsCount 
  * @param commitsDisplay 
  * @param commitsCountApproximate 
@@ -77,7 +77,7 @@ import com.squareup.moshi.JsonClass
  * @param usedByCount 
  * @param usedByCountApproximate 
  * @param securityAdvisoriesCount 
- * @param filesCount 
+ * @param filesCount Root entries, including directories; not a recursive file count.
  * @param filesTruncated 
  * @param hasIssues 
  * @param hasPullRequests 
@@ -127,7 +127,7 @@ data class GitHubRepositoryIdentity (
     val repositoryEmpty: kotlin.Boolean,
 
     @Json(name = "id")
-    val id: kotlin.Int? = null,
+    val id: kotlin.Long? = null,
 
     @Json(name = "node_id")
     val nodeId: kotlin.String? = null,
@@ -190,22 +190,24 @@ data class GitHubRepositoryIdentity (
     val topics: kotlin.collections.List<kotlin.String>? = null,
 
     @Json(name = "stars")
-    val stars: kotlin.Int? = null,
+    val stars: kotlin.Long? = null,
 
+    /* Actual subscribers, not REST watchers_count's star alias. */
     @Json(name = "watchers")
-    val watchers: kotlin.Int? = null,
+    val watchers: kotlin.Long? = null,
 
     @Json(name = "forks")
-    val forks: kotlin.Int? = null,
+    val forks: kotlin.Long? = null,
 
     @Json(name = "network_count")
-    val networkCount: kotlin.Int? = null,
+    val networkCount: kotlin.Long? = null,
 
+    /* Website issue badge, excluding pull requests. */
     @Json(name = "open_issues_count")
-    val openIssuesCount: kotlin.Int? = null,
+    val openIssuesCount: kotlin.Long? = null,
 
     @Json(name = "open_pull_requests_count")
-    val openPullRequestsCount: kotlin.Int? = null,
+    val openPullRequestsCount: kotlin.Long? = null,
 
     @Json(name = "open_issues_count_approximate")
     val openIssuesCountApproximate: kotlin.Boolean? = null,
@@ -225,11 +227,12 @@ data class GitHubRepositoryIdentity (
     @Json(name = "is_open_pull_requests_count_capped")
     val isOpenPullRequestsCountCapped: kotlin.Boolean? = null,
 
+    /* Combined public REST count, when available. */
     @Json(name = "open_issues_and_pull_requests_count")
-    val openIssuesAndPullRequestsCount: kotlin.Int? = null,
+    val openIssuesAndPullRequestsCount: kotlin.Long? = null,
 
     @Json(name = "commits_count")
-    val commitsCount: kotlin.Int? = null,
+    val commitsCount: kotlin.Long? = null,
 
     @Json(name = "commits_display")
     val commitsDisplay: kotlin.String? = null,
@@ -238,34 +241,35 @@ data class GitHubRepositoryIdentity (
     val commitsCountApproximate: kotlin.Boolean? = null,
 
     @Json(name = "branches_count")
-    val branchesCount: kotlin.Int? = null,
+    val branchesCount: kotlin.Long? = null,
 
     @Json(name = "branches_count_approximate")
     val branchesCountApproximate: kotlin.Boolean? = null,
 
     @Json(name = "tags_count")
-    val tagsCount: kotlin.Int? = null,
+    val tagsCount: kotlin.Long? = null,
 
     @Json(name = "releases_count")
-    val releasesCount: kotlin.Int? = null,
+    val releasesCount: kotlin.Long? = null,
 
     @Json(name = "contributors_count")
-    val contributorsCount: kotlin.Int? = null,
+    val contributorsCount: kotlin.Long? = null,
 
     @Json(name = "contributors_count_approximate")
     val contributorsCountApproximate: kotlin.Boolean? = null,
 
     @Json(name = "used_by_count")
-    val usedByCount: kotlin.Int? = null,
+    val usedByCount: kotlin.Long? = null,
 
     @Json(name = "used_by_count_approximate")
     val usedByCountApproximate: kotlin.Boolean? = null,
 
     @Json(name = "security_advisories_count")
-    val securityAdvisoriesCount: kotlin.Int? = null,
+    val securityAdvisoriesCount: kotlin.Long? = null,
 
+    /* Root entries, including directories; not a recursive file count. */
     @Json(name = "files_count")
-    val filesCount: kotlin.Int? = null,
+    val filesCount: kotlin.Long? = null,
 
     @Json(name = "files_truncated")
     val filesTruncated: kotlin.Boolean? = null,
@@ -313,7 +317,7 @@ data class GitHubRepositoryIdentity (
     val pullRequestCreationPolicy: kotlin.String? = null,
 
     @Json(name = "size_kb")
-    val sizeKb: kotlin.Int? = null,
+    val sizeKb: kotlin.Long? = null,
 
     @Json(name = "clone_url")
     val cloneUrl: kotlin.String? = null,
@@ -334,22 +338,22 @@ data class GitHubRepositoryIdentity (
     val mirrorUrl: kotlin.String? = null,
 
     @Json(name = "created_at")
-    val createdAt: kotlin.String? = null,
+    val createdAt: java.time.OffsetDateTime? = null,
 
     @Json(name = "created_utc")
-    val createdUtc: java.math.BigDecimal? = null,
+    val createdUtc: kotlin.Double? = null,
 
     @Json(name = "updated_at")
-    val updatedAt: kotlin.String? = null,
+    val updatedAt: java.time.OffsetDateTime? = null,
 
     @Json(name = "updated_utc")
-    val updatedUtc: java.math.BigDecimal? = null,
+    val updatedUtc: kotlin.Double? = null,
 
     @Json(name = "pushed_at")
-    val pushedAt: kotlin.String? = null,
+    val pushedAt: java.time.OffsetDateTime? = null,
 
     @Json(name = "pushed_utc")
-    val pushedUtc: java.math.BigDecimal? = null
+    val pushedUtc: kotlin.Double? = null
 
 ) : kotlin.collections.HashMap<String, kotlin.Any>() {
 

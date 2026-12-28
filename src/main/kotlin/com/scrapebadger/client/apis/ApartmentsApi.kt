@@ -203,7 +203,7 @@ class ApartmentsApi(basePath: kotlin.String = defaultBasePath, client: Call.Fact
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun apartmentsGetPropertyDetailBySlugId(slug: kotlin.String, propertyId: kotlin.String, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun apartmentsGetPropertyDetailBySlugId(slug: kotlin.String, propertyId: kotlin.String, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = apartmentsGetPropertyDetailBySlugIdWithHttpInfo(slug = slug, propertyId = propertyId, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -239,7 +239,7 @@ class ApartmentsApi(basePath: kotlin.String = defaultBasePath, client: Call.Fact
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun apartmentsGetPropertyDetailBySlugIdWithHttpInfo(slug: kotlin.String, propertyId: kotlin.String, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun apartmentsGetPropertyDetailBySlugIdWithHttpInfo(slug: kotlin.String, propertyId: kotlin.String, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = apartmentsGetPropertyDetailBySlugIdRequestConfig(slug = slug, propertyId = propertyId, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -261,7 +261,7 @@ class ApartmentsApi(basePath: kotlin.String = defaultBasePath, client: Call.Fact
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun apartmentsGetPropertyDetailBySlugIdRequestConfig(slug: kotlin.String, propertyId: kotlin.String, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun apartmentsGetPropertyDetailBySlugIdRequestConfig(slug: kotlin.String, propertyId: kotlin.String, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -314,7 +314,7 @@ class ApartmentsApi(basePath: kotlin.String = defaultBasePath, client: Call.Fact
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun apartmentsGetPropertyDetailByUrl(url: kotlin.String, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun apartmentsGetPropertyDetailByUrl(url: kotlin.String, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = apartmentsGetPropertyDetailByUrlWithHttpInfo(url = url, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -349,7 +349,7 @@ class ApartmentsApi(basePath: kotlin.String = defaultBasePath, client: Call.Fact
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun apartmentsGetPropertyDetailByUrlWithHttpInfo(url: kotlin.String, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun apartmentsGetPropertyDetailByUrlWithHttpInfo(url: kotlin.String, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = apartmentsGetPropertyDetailByUrlRequestConfig(url = url, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -370,7 +370,7 @@ class ApartmentsApi(basePath: kotlin.String = defaultBasePath, client: Call.Fact
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun apartmentsGetPropertyDetailByUrlRequestConfig(url: kotlin.String, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun apartmentsGetPropertyDetailByUrlRequestConfig(url: kotlin.String, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -408,7 +408,7 @@ class ApartmentsApi(basePath: kotlin.String = defaultBasePath, client: Call.Fact
      * Search rental listings
      * Search apartments.com for rental properties. 40 cards per page.
      * @param location apartments.com location slug, e.g. &#39;kansas-city-mo&#39;
-     * @param page  (optional, default to 1)
+     * @param page  (optional, default to 1L)
      * @param beds 0&#x3D;studio, 1-4 bedrooms (optional)
      * @param minPrice  (optional)
      * @param maxPrice  (optional)
@@ -428,7 +428,7 @@ class ApartmentsApi(basePath: kotlin.String = defaultBasePath, client: Call.Fact
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun apartmentsSearchRentalListings(location: kotlin.String, page: kotlin.Int? = 1, beds: kotlin.Int? = null, minPrice: kotlin.Int? = null, maxPrice: kotlin.Int? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun apartmentsSearchRentalListings(location: kotlin.String, page: kotlin.Long? = 1L, beds: kotlin.Long? = null, minPrice: kotlin.Long? = null, maxPrice: kotlin.Long? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = apartmentsSearchRentalListingsWithHttpInfo(location = location, page = page, beds = beds, minPrice = minPrice, maxPrice = maxPrice, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -450,7 +450,7 @@ class ApartmentsApi(basePath: kotlin.String = defaultBasePath, client: Call.Fact
      * Search rental listings
      * Search apartments.com for rental properties. 40 cards per page.
      * @param location apartments.com location slug, e.g. &#39;kansas-city-mo&#39;
-     * @param page  (optional, default to 1)
+     * @param page  (optional, default to 1L)
      * @param beds 0&#x3D;studio, 1-4 bedrooms (optional)
      * @param minPrice  (optional)
      * @param maxPrice  (optional)
@@ -467,7 +467,7 @@ class ApartmentsApi(basePath: kotlin.String = defaultBasePath, client: Call.Fact
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun apartmentsSearchRentalListingsWithHttpInfo(location: kotlin.String, page: kotlin.Int?, beds: kotlin.Int?, minPrice: kotlin.Int?, maxPrice: kotlin.Int?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+    fun apartmentsSearchRentalListingsWithHttpInfo(location: kotlin.String, page: kotlin.Long?, beds: kotlin.Long?, minPrice: kotlin.Long?, maxPrice: kotlin.Long?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
         val localVariableConfig = apartmentsSearchRentalListingsRequestConfig(location = location, page = page, beds = beds, minPrice = minPrice, maxPrice = maxPrice, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
@@ -479,7 +479,7 @@ class ApartmentsApi(basePath: kotlin.String = defaultBasePath, client: Call.Fact
      * To obtain the request config of the operation apartmentsSearchRentalListings
      *
      * @param location apartments.com location slug, e.g. &#39;kansas-city-mo&#39;
-     * @param page  (optional, default to 1)
+     * @param page  (optional, default to 1L)
      * @param beds 0&#x3D;studio, 1-4 bedrooms (optional)
      * @param minPrice  (optional)
      * @param maxPrice  (optional)
@@ -492,7 +492,7 @@ class ApartmentsApi(basePath: kotlin.String = defaultBasePath, client: Call.Fact
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun apartmentsSearchRentalListingsRequestConfig(location: kotlin.String, page: kotlin.Int?, beds: kotlin.Int?, minPrice: kotlin.Int?, maxPrice: kotlin.Int?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun apartmentsSearchRentalListingsRequestConfig(location: kotlin.String, page: kotlin.Long?, beds: kotlin.Long?, minPrice: kotlin.Long?, maxPrice: kotlin.Long?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {

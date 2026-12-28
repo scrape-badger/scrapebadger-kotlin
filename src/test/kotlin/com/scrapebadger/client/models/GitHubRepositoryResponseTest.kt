@@ -82,7 +82,7 @@ class GitHubRepositoryResponseTest : ShouldSpec() {
             //modelInstance.contributorsTruncated shouldBe ("TODO")
         }
 
-        // to test the property `dependents`
+        // to test the property `dependents` - Dependent owner account preview; not a repository or dependency tree.
         should("test dependents") {
             // uncomment below to test the property
             //modelInstance.dependents shouldBe ("TODO")
@@ -106,7 +106,7 @@ class GitHubRepositoryResponseTest : ShouldSpec() {
             //modelInstance.communityFiles shouldBe ("TODO")
         }
 
-        // to test the property `metadataAvailable`
+        // to test the property `metadataAvailable` - Whether supplemental public REST metadata was available.
         should("test metadataAvailable") {
             // uncomment below to test the property
             //modelInstance.metadataAvailable shouldBe ("TODO")

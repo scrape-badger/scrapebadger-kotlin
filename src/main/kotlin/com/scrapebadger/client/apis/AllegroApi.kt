@@ -99,7 +99,7 @@ class AllegroApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      * List offers using the category slug from an Allegro category URL. 5 credits. Empty lists are free.
      * @param category 
      * @param market Storefront. Prices are in PLN, CZK, EUR or HUF respectively. (optional, default to pl)
-     * @param page  (optional, default to 1)
+     * @param page  (optional, default to 1L)
      * @param sort  (optional)
      * @param minPrice  (optional)
      * @param maxPrice  (optional)
@@ -119,7 +119,7 @@ class AllegroApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun allegroBrowseCategory(category: kotlin.String, market: MarketAllegroBrowseCategory? = MarketAllegroBrowseCategory.pl, page: kotlin.Int? = 1, sort: SortAllegroBrowseCategory? = null, minPrice: kotlin.String? = null, maxPrice: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : AllegroPage {
+    fun allegroBrowseCategory(category: kotlin.String, market: MarketAllegroBrowseCategory? = MarketAllegroBrowseCategory.pl, page: kotlin.Long? = 1L, sort: SortAllegroBrowseCategory? = null, minPrice: kotlin.String? = null, maxPrice: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : AllegroPage {
         val localVarResponse = allegroBrowseCategoryWithHttpInfo(category = category, market = market, page = page, sort = sort, minPrice = minPrice, maxPrice = maxPrice, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -142,7 +142,7 @@ class AllegroApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      * List offers using the category slug from an Allegro category URL. 5 credits. Empty lists are free.
      * @param category 
      * @param market Storefront. Prices are in PLN, CZK, EUR or HUF respectively. (optional, default to pl)
-     * @param page  (optional, default to 1)
+     * @param page  (optional, default to 1L)
      * @param sort  (optional)
      * @param minPrice  (optional)
      * @param maxPrice  (optional)
@@ -159,7 +159,7 @@ class AllegroApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun allegroBrowseCategoryWithHttpInfo(category: kotlin.String, market: MarketAllegroBrowseCategory?, page: kotlin.Int?, sort: SortAllegroBrowseCategory?, minPrice: kotlin.String?, maxPrice: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<AllegroPage?> {
+    fun allegroBrowseCategoryWithHttpInfo(category: kotlin.String, market: MarketAllegroBrowseCategory?, page: kotlin.Long?, sort: SortAllegroBrowseCategory?, minPrice: kotlin.String?, maxPrice: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<AllegroPage?> {
         val localVariableConfig = allegroBrowseCategoryRequestConfig(category = category, market = market, page = page, sort = sort, minPrice = minPrice, maxPrice = maxPrice, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, AllegroPage>(
@@ -172,7 +172,7 @@ class AllegroApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      *
      * @param category 
      * @param market Storefront. Prices are in PLN, CZK, EUR or HUF respectively. (optional, default to pl)
-     * @param page  (optional, default to 1)
+     * @param page  (optional, default to 1L)
      * @param sort  (optional)
      * @param minPrice  (optional)
      * @param maxPrice  (optional)
@@ -185,7 +185,7 @@ class AllegroApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun allegroBrowseCategoryRequestConfig(category: kotlin.String, market: MarketAllegroBrowseCategory?, page: kotlin.Int?, sort: SortAllegroBrowseCategory?, minPrice: kotlin.String?, maxPrice: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun allegroBrowseCategoryRequestConfig(category: kotlin.String, market: MarketAllegroBrowseCategory?, page: kotlin.Long?, sort: SortAllegroBrowseCategory?, minPrice: kotlin.String?, maxPrice: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -273,7 +273,7 @@ class AllegroApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun allegroGetOffer(offerId: kotlin.String, market: MarketAllegroGetOffer? = MarketAllegroGetOffer.pl, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : AllegroDetail {
+    fun allegroGetOffer(offerId: kotlin.String, market: MarketAllegroGetOffer? = MarketAllegroGetOffer.pl, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : AllegroDetail {
         val localVarResponse = allegroGetOfferWithHttpInfo(offerId = offerId, market = market, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -309,7 +309,7 @@ class AllegroApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun allegroGetOfferWithHttpInfo(offerId: kotlin.String, market: MarketAllegroGetOffer?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<AllegroDetail?> {
+    fun allegroGetOfferWithHttpInfo(offerId: kotlin.String, market: MarketAllegroGetOffer?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<AllegroDetail?> {
         val localVariableConfig = allegroGetOfferRequestConfig(offerId = offerId, market = market, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, AllegroDetail>(
@@ -331,7 +331,7 @@ class AllegroApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun allegroGetOfferRequestConfig(offerId: kotlin.String, market: MarketAllegroGetOffer?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun allegroGetOfferRequestConfig(offerId: kotlin.String, market: MarketAllegroGetOffer?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -411,7 +411,7 @@ class AllegroApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      * Compare competing offers using the complete product slug ending in its UUID. 5 credits. Empty lists are free.
      * @param product 
      * @param market Storefront. Prices are in PLN, CZK, EUR or HUF respectively. (optional, default to pl)
-     * @param page  (optional, default to 1)
+     * @param page  (optional, default to 1L)
      * @param sort  (optional)
      * @param minPrice  (optional)
      * @param maxPrice  (optional)
@@ -431,7 +431,7 @@ class AllegroApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun allegroGetProductOffers(product: kotlin.String, market: MarketAllegroGetProductOffers? = MarketAllegroGetProductOffers.pl, page: kotlin.Int? = 1, sort: SortAllegroGetProductOffers? = null, minPrice: kotlin.String? = null, maxPrice: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : AllegroPage {
+    fun allegroGetProductOffers(product: kotlin.String, market: MarketAllegroGetProductOffers? = MarketAllegroGetProductOffers.pl, page: kotlin.Long? = 1L, sort: SortAllegroGetProductOffers? = null, minPrice: kotlin.String? = null, maxPrice: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : AllegroPage {
         val localVarResponse = allegroGetProductOffersWithHttpInfo(product = product, market = market, page = page, sort = sort, minPrice = minPrice, maxPrice = maxPrice, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -454,7 +454,7 @@ class AllegroApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      * Compare competing offers using the complete product slug ending in its UUID. 5 credits. Empty lists are free.
      * @param product 
      * @param market Storefront. Prices are in PLN, CZK, EUR or HUF respectively. (optional, default to pl)
-     * @param page  (optional, default to 1)
+     * @param page  (optional, default to 1L)
      * @param sort  (optional)
      * @param minPrice  (optional)
      * @param maxPrice  (optional)
@@ -471,7 +471,7 @@ class AllegroApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun allegroGetProductOffersWithHttpInfo(product: kotlin.String, market: MarketAllegroGetProductOffers?, page: kotlin.Int?, sort: SortAllegroGetProductOffers?, minPrice: kotlin.String?, maxPrice: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<AllegroPage?> {
+    fun allegroGetProductOffersWithHttpInfo(product: kotlin.String, market: MarketAllegroGetProductOffers?, page: kotlin.Long?, sort: SortAllegroGetProductOffers?, minPrice: kotlin.String?, maxPrice: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<AllegroPage?> {
         val localVariableConfig = allegroGetProductOffersRequestConfig(product = product, market = market, page = page, sort = sort, minPrice = minPrice, maxPrice = maxPrice, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, AllegroPage>(
@@ -484,7 +484,7 @@ class AllegroApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      *
      * @param product 
      * @param market Storefront. Prices are in PLN, CZK, EUR or HUF respectively. (optional, default to pl)
-     * @param page  (optional, default to 1)
+     * @param page  (optional, default to 1L)
      * @param sort  (optional)
      * @param minPrice  (optional)
      * @param maxPrice  (optional)
@@ -497,7 +497,7 @@ class AllegroApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun allegroGetProductOffersRequestConfig(product: kotlin.String, market: MarketAllegroGetProductOffers?, page: kotlin.Int?, sort: SortAllegroGetProductOffers?, minPrice: kotlin.String?, maxPrice: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun allegroGetProductOffersRequestConfig(product: kotlin.String, market: MarketAllegroGetProductOffers?, page: kotlin.Long?, sort: SortAllegroGetProductOffers?, minPrice: kotlin.String?, maxPrice: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -585,7 +585,7 @@ class AllegroApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun allegroGetProductReviews(offerId: kotlin.String, market: MarketAllegroGetProductReviews? = MarketAllegroGetProductReviews.pl, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : AllegroReviews {
+    fun allegroGetProductReviews(offerId: kotlin.String, market: MarketAllegroGetProductReviews? = MarketAllegroGetProductReviews.pl, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : AllegroReviews {
         val localVarResponse = allegroGetProductReviewsWithHttpInfo(offerId = offerId, market = market, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -621,7 +621,7 @@ class AllegroApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun allegroGetProductReviewsWithHttpInfo(offerId: kotlin.String, market: MarketAllegroGetProductReviews?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<AllegroReviews?> {
+    fun allegroGetProductReviewsWithHttpInfo(offerId: kotlin.String, market: MarketAllegroGetProductReviews?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<AllegroReviews?> {
         val localVariableConfig = allegroGetProductReviewsRequestConfig(offerId = offerId, market = market, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, AllegroReviews>(
@@ -643,7 +643,7 @@ class AllegroApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun allegroGetProductReviewsRequestConfig(offerId: kotlin.String, market: MarketAllegroGetProductReviews?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun allegroGetProductReviewsRequestConfig(offerId: kotlin.String, market: MarketAllegroGetProductReviews?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -719,7 +719,7 @@ class AllegroApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun allegroGetRepresentativeOffer(productId: kotlin.String, market: MarketAllegroGetRepresentativeOffer? = MarketAllegroGetRepresentativeOffer.pl, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : AllegroRepresentativeOffer {
+    fun allegroGetRepresentativeOffer(productId: kotlin.String, market: MarketAllegroGetRepresentativeOffer? = MarketAllegroGetRepresentativeOffer.pl, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : AllegroRepresentativeOffer {
         val localVarResponse = allegroGetRepresentativeOfferWithHttpInfo(productId = productId, market = market, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -755,7 +755,7 @@ class AllegroApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun allegroGetRepresentativeOfferWithHttpInfo(productId: kotlin.String, market: MarketAllegroGetRepresentativeOffer?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<AllegroRepresentativeOffer?> {
+    fun allegroGetRepresentativeOfferWithHttpInfo(productId: kotlin.String, market: MarketAllegroGetRepresentativeOffer?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<AllegroRepresentativeOffer?> {
         val localVariableConfig = allegroGetRepresentativeOfferRequestConfig(productId = productId, market = market, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, AllegroRepresentativeOffer>(
@@ -777,7 +777,7 @@ class AllegroApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun allegroGetRepresentativeOfferRequestConfig(productId: kotlin.String, market: MarketAllegroGetRepresentativeOffer?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun allegroGetRepresentativeOfferRequestConfig(productId: kotlin.String, market: MarketAllegroGetRepresentativeOffer?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -857,7 +857,7 @@ class AllegroApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      * Browse the inventory of a seller by their Allegro login. 5 credits. Empty lists are free.
      * @param login 
      * @param market Storefront. Prices are in PLN, CZK, EUR or HUF respectively. (optional, default to pl)
-     * @param page  (optional, default to 1)
+     * @param page  (optional, default to 1L)
      * @param sort  (optional)
      * @param minPrice  (optional)
      * @param maxPrice  (optional)
@@ -877,7 +877,7 @@ class AllegroApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun allegroGetSellerOffers(login: kotlin.String, market: MarketAllegroGetSellerOffers? = MarketAllegroGetSellerOffers.pl, page: kotlin.Int? = 1, sort: SortAllegroGetSellerOffers? = null, minPrice: kotlin.String? = null, maxPrice: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : AllegroPage {
+    fun allegroGetSellerOffers(login: kotlin.String, market: MarketAllegroGetSellerOffers? = MarketAllegroGetSellerOffers.pl, page: kotlin.Long? = 1L, sort: SortAllegroGetSellerOffers? = null, minPrice: kotlin.String? = null, maxPrice: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : AllegroPage {
         val localVarResponse = allegroGetSellerOffersWithHttpInfo(login = login, market = market, page = page, sort = sort, minPrice = minPrice, maxPrice = maxPrice, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -900,7 +900,7 @@ class AllegroApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      * Browse the inventory of a seller by their Allegro login. 5 credits. Empty lists are free.
      * @param login 
      * @param market Storefront. Prices are in PLN, CZK, EUR or HUF respectively. (optional, default to pl)
-     * @param page  (optional, default to 1)
+     * @param page  (optional, default to 1L)
      * @param sort  (optional)
      * @param minPrice  (optional)
      * @param maxPrice  (optional)
@@ -917,7 +917,7 @@ class AllegroApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun allegroGetSellerOffersWithHttpInfo(login: kotlin.String, market: MarketAllegroGetSellerOffers?, page: kotlin.Int?, sort: SortAllegroGetSellerOffers?, minPrice: kotlin.String?, maxPrice: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<AllegroPage?> {
+    fun allegroGetSellerOffersWithHttpInfo(login: kotlin.String, market: MarketAllegroGetSellerOffers?, page: kotlin.Long?, sort: SortAllegroGetSellerOffers?, minPrice: kotlin.String?, maxPrice: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<AllegroPage?> {
         val localVariableConfig = allegroGetSellerOffersRequestConfig(login = login, market = market, page = page, sort = sort, minPrice = minPrice, maxPrice = maxPrice, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, AllegroPage>(
@@ -930,7 +930,7 @@ class AllegroApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      *
      * @param login 
      * @param market Storefront. Prices are in PLN, CZK, EUR or HUF respectively. (optional, default to pl)
-     * @param page  (optional, default to 1)
+     * @param page  (optional, default to 1L)
      * @param sort  (optional)
      * @param minPrice  (optional)
      * @param maxPrice  (optional)
@@ -943,7 +943,7 @@ class AllegroApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun allegroGetSellerOffersRequestConfig(login: kotlin.String, market: MarketAllegroGetSellerOffers?, page: kotlin.Int?, sort: SortAllegroGetSellerOffers?, minPrice: kotlin.String?, maxPrice: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun allegroGetSellerOffersRequestConfig(login: kotlin.String, market: MarketAllegroGetSellerOffers?, page: kotlin.Long?, sort: SortAllegroGetSellerOffers?, minPrice: kotlin.String?, maxPrice: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -1031,7 +1031,7 @@ class AllegroApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun allegroGetSellerShop(login: kotlin.String, market: MarketAllegroGetSellerShop? = MarketAllegroGetSellerShop.pl, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : AllegroShop {
+    fun allegroGetSellerShop(login: kotlin.String, market: MarketAllegroGetSellerShop? = MarketAllegroGetSellerShop.pl, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : AllegroShop {
         val localVarResponse = allegroGetSellerShopWithHttpInfo(login = login, market = market, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -1067,7 +1067,7 @@ class AllegroApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun allegroGetSellerShopWithHttpInfo(login: kotlin.String, market: MarketAllegroGetSellerShop?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<AllegroShop?> {
+    fun allegroGetSellerShopWithHttpInfo(login: kotlin.String, market: MarketAllegroGetSellerShop?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<AllegroShop?> {
         val localVariableConfig = allegroGetSellerShopRequestConfig(login = login, market = market, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, AllegroShop>(
@@ -1089,7 +1089,7 @@ class AllegroApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun allegroGetSellerShopRequestConfig(login: kotlin.String, market: MarketAllegroGetSellerShop?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun allegroGetSellerShopRequestConfig(login: kotlin.String, market: MarketAllegroGetSellerShop?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -1165,7 +1165,7 @@ class AllegroApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun allegroGetSellerSummary(login: kotlin.String, market: MarketAllegroGetSellerSummary? = MarketAllegroGetSellerSummary.pl, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : AllegroSellerSummary {
+    fun allegroGetSellerSummary(login: kotlin.String, market: MarketAllegroGetSellerSummary? = MarketAllegroGetSellerSummary.pl, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : AllegroSellerSummary {
         val localVarResponse = allegroGetSellerSummaryWithHttpInfo(login = login, market = market, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -1201,7 +1201,7 @@ class AllegroApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun allegroGetSellerSummaryWithHttpInfo(login: kotlin.String, market: MarketAllegroGetSellerSummary?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<AllegroSellerSummary?> {
+    fun allegroGetSellerSummaryWithHttpInfo(login: kotlin.String, market: MarketAllegroGetSellerSummary?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<AllegroSellerSummary?> {
         val localVariableConfig = allegroGetSellerSummaryRequestConfig(login = login, market = market, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, AllegroSellerSummary>(
@@ -1223,7 +1223,7 @@ class AllegroApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun allegroGetSellerSummaryRequestConfig(login: kotlin.String, market: MarketAllegroGetSellerSummary?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun allegroGetSellerSummaryRequestConfig(login: kotlin.String, market: MarketAllegroGetSellerSummary?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -1299,7 +1299,7 @@ class AllegroApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun allegroGetSuggestions(query: kotlin.String, market: MarketAllegroGetSuggestions? = MarketAllegroGetSuggestions.pl, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : AllegroSuggestions {
+    fun allegroGetSuggestions(query: kotlin.String, market: MarketAllegroGetSuggestions? = MarketAllegroGetSuggestions.pl, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : AllegroSuggestions {
         val localVarResponse = allegroGetSuggestionsWithHttpInfo(query = query, market = market, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -1335,7 +1335,7 @@ class AllegroApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun allegroGetSuggestionsWithHttpInfo(query: kotlin.String, market: MarketAllegroGetSuggestions?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<AllegroSuggestions?> {
+    fun allegroGetSuggestionsWithHttpInfo(query: kotlin.String, market: MarketAllegroGetSuggestions?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<AllegroSuggestions?> {
         val localVariableConfig = allegroGetSuggestionsRequestConfig(query = query, market = market, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, AllegroSuggestions>(
@@ -1357,7 +1357,7 @@ class AllegroApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun allegroGetSuggestionsRequestConfig(query: kotlin.String, market: MarketAllegroGetSuggestions?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun allegroGetSuggestionsRequestConfig(query: kotlin.String, market: MarketAllegroGetSuggestions?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -1453,7 +1453,7 @@ class AllegroApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      * Page through product reviews by UUID. Filter by rating or feature and sentiment. Sort by newest or most helpful. 5 credits. Empty lists are free.
      * @param productId 
      * @param market Storefront. Prices are in PLN, CZK, EUR or HUF respectively. (optional, default to pl)
-     * @param page  (optional, default to 1)
+     * @param page  (optional, default to 1L)
      * @param rating  (optional)
      * @param sort  (optional)
      * @param featureId  (optional)
@@ -1474,7 +1474,7 @@ class AllegroApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun allegroListProductReviews(productId: kotlin.String, market: MarketAllegroListProductReviews? = MarketAllegroListProductReviews.pl, page: kotlin.Int? = 1, rating: kotlin.Int? = null, sort: SortAllegroListProductReviews? = null, featureId: kotlin.String? = null, sentiment: SentimentAllegroListProductReviews? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : AllegroOpinions {
+    fun allegroListProductReviews(productId: kotlin.String, market: MarketAllegroListProductReviews? = MarketAllegroListProductReviews.pl, page: kotlin.Long? = 1L, rating: kotlin.Long? = null, sort: SortAllegroListProductReviews? = null, featureId: kotlin.String? = null, sentiment: SentimentAllegroListProductReviews? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : AllegroOpinions {
         val localVarResponse = allegroListProductReviewsWithHttpInfo(productId = productId, market = market, page = page, rating = rating, sort = sort, featureId = featureId, sentiment = sentiment, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -1497,7 +1497,7 @@ class AllegroApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      * Page through product reviews by UUID. Filter by rating or feature and sentiment. Sort by newest or most helpful. 5 credits. Empty lists are free.
      * @param productId 
      * @param market Storefront. Prices are in PLN, CZK, EUR or HUF respectively. (optional, default to pl)
-     * @param page  (optional, default to 1)
+     * @param page  (optional, default to 1L)
      * @param rating  (optional)
      * @param sort  (optional)
      * @param featureId  (optional)
@@ -1515,7 +1515,7 @@ class AllegroApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun allegroListProductReviewsWithHttpInfo(productId: kotlin.String, market: MarketAllegroListProductReviews?, page: kotlin.Int?, rating: kotlin.Int?, sort: SortAllegroListProductReviews?, featureId: kotlin.String?, sentiment: SentimentAllegroListProductReviews?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<AllegroOpinions?> {
+    fun allegroListProductReviewsWithHttpInfo(productId: kotlin.String, market: MarketAllegroListProductReviews?, page: kotlin.Long?, rating: kotlin.Long?, sort: SortAllegroListProductReviews?, featureId: kotlin.String?, sentiment: SentimentAllegroListProductReviews?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<AllegroOpinions?> {
         val localVariableConfig = allegroListProductReviewsRequestConfig(productId = productId, market = market, page = page, rating = rating, sort = sort, featureId = featureId, sentiment = sentiment, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, AllegroOpinions>(
@@ -1528,7 +1528,7 @@ class AllegroApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      *
      * @param productId 
      * @param market Storefront. Prices are in PLN, CZK, EUR or HUF respectively. (optional, default to pl)
-     * @param page  (optional, default to 1)
+     * @param page  (optional, default to 1L)
      * @param rating  (optional)
      * @param sort  (optional)
      * @param featureId  (optional)
@@ -1542,7 +1542,7 @@ class AllegroApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun allegroListProductReviewsRequestConfig(productId: kotlin.String, market: MarketAllegroListProductReviews?, page: kotlin.Int?, rating: kotlin.Int?, sort: SortAllegroListProductReviews?, featureId: kotlin.String?, sentiment: SentimentAllegroListProductReviews?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun allegroListProductReviewsRequestConfig(productId: kotlin.String, market: MarketAllegroListProductReviews?, page: kotlin.Long?, rating: kotlin.Long?, sort: SortAllegroListProductReviews?, featureId: kotlin.String?, sentiment: SentimentAllegroListProductReviews?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -1634,7 +1634,7 @@ class AllegroApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      * Read seller feedback by numeric seller ID, including comments, reasons and rated offers. 5 credits. Empty lists are free.
      * @param sellerId 
      * @param market Storefront. Prices are in PLN, CZK, EUR or HUF respectively. (optional, default to pl)
-     * @param page  (optional, default to 1)
+     * @param page  (optional, default to 1L)
      * @param recommend  (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
@@ -1652,7 +1652,7 @@ class AllegroApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun allegroListSellerRatings(sellerId: kotlin.String, market: MarketAllegroListSellerRatings? = MarketAllegroListSellerRatings.pl, page: kotlin.Int? = 1, recommend: RecommendAllegroListSellerRatings? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : AllegroRatings {
+    fun allegroListSellerRatings(sellerId: kotlin.String, market: MarketAllegroListSellerRatings? = MarketAllegroListSellerRatings.pl, page: kotlin.Long? = 1L, recommend: RecommendAllegroListSellerRatings? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : AllegroRatings {
         val localVarResponse = allegroListSellerRatingsWithHttpInfo(sellerId = sellerId, market = market, page = page, recommend = recommend, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -1675,7 +1675,7 @@ class AllegroApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      * Read seller feedback by numeric seller ID, including comments, reasons and rated offers. 5 credits. Empty lists are free.
      * @param sellerId 
      * @param market Storefront. Prices are in PLN, CZK, EUR or HUF respectively. (optional, default to pl)
-     * @param page  (optional, default to 1)
+     * @param page  (optional, default to 1L)
      * @param recommend  (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
@@ -1690,7 +1690,7 @@ class AllegroApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun allegroListSellerRatingsWithHttpInfo(sellerId: kotlin.String, market: MarketAllegroListSellerRatings?, page: kotlin.Int?, recommend: RecommendAllegroListSellerRatings?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<AllegroRatings?> {
+    fun allegroListSellerRatingsWithHttpInfo(sellerId: kotlin.String, market: MarketAllegroListSellerRatings?, page: kotlin.Long?, recommend: RecommendAllegroListSellerRatings?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<AllegroRatings?> {
         val localVariableConfig = allegroListSellerRatingsRequestConfig(sellerId = sellerId, market = market, page = page, recommend = recommend, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, AllegroRatings>(
@@ -1703,7 +1703,7 @@ class AllegroApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      *
      * @param sellerId 
      * @param market Storefront. Prices are in PLN, CZK, EUR or HUF respectively. (optional, default to pl)
-     * @param page  (optional, default to 1)
+     * @param page  (optional, default to 1L)
      * @param recommend  (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
@@ -1714,7 +1714,7 @@ class AllegroApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun allegroListSellerRatingsRequestConfig(sellerId: kotlin.String, market: MarketAllegroListSellerRatings?, page: kotlin.Int?, recommend: RecommendAllegroListSellerRatings?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun allegroListSellerRatingsRequestConfig(sellerId: kotlin.String, market: MarketAllegroListSellerRatings?, page: kotlin.Long?, recommend: RecommendAllegroListSellerRatings?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -1800,7 +1800,7 @@ class AllegroApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      * Search by keyword or EAN and compare prices, delivery, ratings and sellers. 5 credits. Empty lists are free.
      * @param query Keywords or EAN
      * @param market Storefront. Prices are in PLN, CZK, EUR or HUF respectively. (optional, default to pl)
-     * @param page  (optional, default to 1)
+     * @param page  (optional, default to 1L)
      * @param sort  (optional)
      * @param minPrice  (optional)
      * @param maxPrice  (optional)
@@ -1820,7 +1820,7 @@ class AllegroApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun allegroSearchOffers(query: kotlin.String, market: MarketAllegroSearchOffers? = MarketAllegroSearchOffers.pl, page: kotlin.Int? = 1, sort: SortAllegroSearchOffers? = null, minPrice: kotlin.String? = null, maxPrice: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : AllegroPage {
+    fun allegroSearchOffers(query: kotlin.String, market: MarketAllegroSearchOffers? = MarketAllegroSearchOffers.pl, page: kotlin.Long? = 1L, sort: SortAllegroSearchOffers? = null, minPrice: kotlin.String? = null, maxPrice: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : AllegroPage {
         val localVarResponse = allegroSearchOffersWithHttpInfo(query = query, market = market, page = page, sort = sort, minPrice = minPrice, maxPrice = maxPrice, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -1843,7 +1843,7 @@ class AllegroApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      * Search by keyword or EAN and compare prices, delivery, ratings and sellers. 5 credits. Empty lists are free.
      * @param query Keywords or EAN
      * @param market Storefront. Prices are in PLN, CZK, EUR or HUF respectively. (optional, default to pl)
-     * @param page  (optional, default to 1)
+     * @param page  (optional, default to 1L)
      * @param sort  (optional)
      * @param minPrice  (optional)
      * @param maxPrice  (optional)
@@ -1860,7 +1860,7 @@ class AllegroApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun allegroSearchOffersWithHttpInfo(query: kotlin.String, market: MarketAllegroSearchOffers?, page: kotlin.Int?, sort: SortAllegroSearchOffers?, minPrice: kotlin.String?, maxPrice: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<AllegroPage?> {
+    fun allegroSearchOffersWithHttpInfo(query: kotlin.String, market: MarketAllegroSearchOffers?, page: kotlin.Long?, sort: SortAllegroSearchOffers?, minPrice: kotlin.String?, maxPrice: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<AllegroPage?> {
         val localVariableConfig = allegroSearchOffersRequestConfig(query = query, market = market, page = page, sort = sort, minPrice = minPrice, maxPrice = maxPrice, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, AllegroPage>(
@@ -1873,7 +1873,7 @@ class AllegroApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      *
      * @param query Keywords or EAN
      * @param market Storefront. Prices are in PLN, CZK, EUR or HUF respectively. (optional, default to pl)
-     * @param page  (optional, default to 1)
+     * @param page  (optional, default to 1L)
      * @param sort  (optional)
      * @param minPrice  (optional)
      * @param maxPrice  (optional)
@@ -1886,7 +1886,7 @@ class AllegroApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun allegroSearchOffersRequestConfig(query: kotlin.String, market: MarketAllegroSearchOffers?, page: kotlin.Int?, sort: SortAllegroSearchOffers?, minPrice: kotlin.String?, maxPrice: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun allegroSearchOffersRequestConfig(query: kotlin.String, market: MarketAllegroSearchOffers?, page: kotlin.Long?, sort: SortAllegroSearchOffers?, minPrice: kotlin.String?, maxPrice: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {

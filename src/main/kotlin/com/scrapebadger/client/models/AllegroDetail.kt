@@ -141,10 +141,10 @@ data class AllegroDetail (
     val superSeller: kotlin.Boolean?,
 
     @Json(name = "rating")
-    val rating: java.math.BigDecimal?,
+    val rating: kotlin.Double?,
 
     @Json(name = "rating_count")
-    val ratingCount: kotlin.Int?,
+    val ratingCount: kotlin.Long?,
 
     @Json(name = "parameters")
     val parameters: kotlin.collections.Map<kotlin.String, kotlin.collections.List<kotlin.String>>,
@@ -177,7 +177,7 @@ data class AllegroDetail (
     val stockHidden: kotlin.Boolean?,
 
     @Json(name = "purchase_limit")
-    val purchaseLimit: kotlin.Int?,
+    val purchaseLimit: kotlin.Long?,
 
     @Json(name = "verified_international_seller")
     val verifiedInternationalSeller: kotlin.Boolean?,
@@ -186,10 +186,10 @@ data class AllegroDetail (
     val ratingLabel: kotlin.String,
 
     @Json(name = "review_count")
-    val reviewCount: kotlin.Int?,
+    val reviewCount: kotlin.Long?,
 
     @Json(name = "deleted_rating_count")
-    val deletedRatingCount: kotlin.Int?,
+    val deletedRatingCount: kotlin.Long?,
 
     @Json(name = "rating_distribution")
     val ratingDistribution: kotlin.collections.Map<kotlin.String, AllegroRatingBucket>,
@@ -231,10 +231,10 @@ data class AllegroDetail (
     val availability: kotlin.String,
 
     @Json(name = "stock")
-    val stock: kotlin.Int?,
+    val stock: kotlin.Long?,
 
     @Json(name = "return_days")
-    val returnDays: kotlin.Int?,
+    val returnDays: kotlin.Long?,
 
     @Json(name = "seller_rating")
     val sellerRating: kotlin.String,
@@ -252,10 +252,10 @@ data class AllegroDetail (
     val buyNow: kotlin.Boolean? = null,
 
     @Json(name = "buyer_count")
-    val buyerCount: kotlin.Int? = null,
+    val buyerCount: kotlin.Long? = null,
 
     @Json(name = "offer_count")
-    val offerCount: kotlin.Int? = null,
+    val offerCount: kotlin.Long? = null,
 
     @Json(name = "product_offers_url")
     val productOffersUrl: kotlin.String? = "",
@@ -300,34 +300,34 @@ data class AllegroDetail (
     val sellerCompanyVerified: kotlin.Boolean? = null,
 
     @Json(name = "seller_positive_count_last_year")
-    val sellerPositiveCountLastYear: kotlin.Int? = null,
+    val sellerPositiveCountLastYear: kotlin.Long? = null,
 
     @Json(name = "seller_negative_count_last_year")
-    val sellerNegativeCountLastYear: kotlin.Int? = null,
+    val sellerNegativeCountLastYear: kotlin.Long? = null,
 
     @Json(name = "seller_positive_percent_last_year")
-    val sellerPositivePercentLastYear: java.math.BigDecimal? = null,
+    val sellerPositivePercentLastYear: kotlin.Double? = null,
 
     @Json(name = "seller_negative_percent_last_year")
-    val sellerNegativePercentLastYear: java.math.BigDecimal? = null,
+    val sellerNegativePercentLastYear: kotlin.Double? = null,
 
     @Json(name = "started_at")
     val startedAt: kotlin.String? = null,
 
     @Json(name = "started_utc")
-    val startedUtc: java.math.BigDecimal? = null,
+    val startedUtc: kotlin.Double? = null,
 
     @Json(name = "ending_at")
     val endingAt: kotlin.String? = null,
 
     @Json(name = "ending_utc")
-    val endingUtc: java.math.BigDecimal? = null,
+    val endingUtc: kotlin.Double? = null,
 
     @Json(name = "ended_at")
     val endedAt: kotlin.String? = null,
 
     @Json(name = "ended_utc")
-    val endedUtc: java.math.BigDecimal? = null,
+    val endedUtc: kotlin.Double? = null,
 
     @Json(name = "product_name")
     val productName: kotlin.String? = "",

@@ -25,25 +25,25 @@ class GoogleResolveRowTest : ShouldSpec() {
         // uncomment below to create an instance of GoogleResolveRow
         //val modelInstance = GoogleResolveRow()
 
-        // to test the property `link`
+        // to test the property `link` - On a resolved row: the result's own URL. On any other row: the `link` that was sent, if any.
         should("test link") {
             // uncomment below to test the property
             //modelInstance.link shouldBe ("TODO")
         }
 
-        // to test the property `linkToken`
+        // to test the property `linkToken` - Absent on a resolved row. On a row that is not ready: the token to send next time. It can differ from the one sent, so keep the latest. On a failed row: the token that was sent.
         should("test linkToken") {
             // uncomment below to test the property
             //modelInstance.linkToken shouldBe ("TODO")
         }
 
-        // to test the property `retryAfterSeconds`
+        // to test the property `retryAfterSeconds` - Set on a row that is not ready: how many seconds to wait before sending its `link_token` again. At least 1.
         should("test retryAfterSeconds") {
             // uncomment below to test the property
             //modelInstance.retryAfterSeconds shouldBe ("TODO")
         }
 
-        // to test the property `error`
+        // to test the property `error` - Set on a failed row: why the link will not resolve. Do not send this `link_token` again.
         should("test error") {
             // uncomment below to test the property
             //modelInstance.error shouldBe ("TODO")

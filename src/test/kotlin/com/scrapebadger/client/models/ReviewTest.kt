@@ -87,7 +87,7 @@ class ReviewTest : ShouldSpec() {
             //modelInstance.publishedAt shouldBe ("TODO")
         }
 
-        // to test the property `experiencedAt`
+        // to test the property `experiencedAt` - Date of the experience.
         should("test experiencedAt") {
             // uncomment below to test the property
             //modelInstance.experiencedAt shouldBe ("TODO")
@@ -99,7 +99,7 @@ class ReviewTest : ShouldSpec() {
             //modelInstance.updatedAt shouldBe ("TODO")
         }
 
-        // to test the property `source`
+        // to test the property `source` - How the review was collected, e.g. Organic, Invitation.
         should("test source") {
             // uncomment below to test the property
             //modelInstance.source shouldBe ("TODO")
@@ -117,7 +117,7 @@ class ReviewTest : ShouldSpec() {
             //modelInstance.verificationSource shouldBe ("TODO")
         }
 
-        // to test the property `reply`
+        // to test the property `reply` - The business's public reply.
         should("test reply") {
             // uncomment below to test the property
             //modelInstance.reply shouldBe ("TODO")

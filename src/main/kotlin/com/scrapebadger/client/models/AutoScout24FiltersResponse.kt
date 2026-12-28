@@ -41,7 +41,7 @@ data class AutoScout24FiltersResponse (
     val filters: kotlin.collections.Map<kotlin.String, kotlin.Any>,
 
     @Json(name = "latency_ms")
-    val latencyMs: kotlin.Int
+    val latencyMs: kotlin.Long
 
 ) {
 

@@ -191,7 +191,7 @@ class GitHubRepositoryIdentityTest : ShouldSpec() {
             //modelInstance.stars shouldBe ("TODO")
         }
 
-        // to test the property `watchers`
+        // to test the property `watchers` - Actual subscribers, not REST watchers_count's star alias.
         should("test watchers") {
             // uncomment below to test the property
             //modelInstance.watchers shouldBe ("TODO")
@@ -209,7 +209,7 @@ class GitHubRepositoryIdentityTest : ShouldSpec() {
             //modelInstance.networkCount shouldBe ("TODO")
         }
 
-        // to test the property `openIssuesCount`
+        // to test the property `openIssuesCount` - Website issue badge, excluding pull requests.
         should("test openIssuesCount") {
             // uncomment below to test the property
             //modelInstance.openIssuesCount shouldBe ("TODO")
@@ -257,7 +257,7 @@ class GitHubRepositoryIdentityTest : ShouldSpec() {
             //modelInstance.isOpenPullRequestsCountCapped shouldBe ("TODO")
         }
 
-        // to test the property `openIssuesAndPullRequestsCount`
+        // to test the property `openIssuesAndPullRequestsCount` - Combined public REST count, when available.
         should("test openIssuesAndPullRequestsCount") {
             // uncomment below to test the property
             //modelInstance.openIssuesAndPullRequestsCount shouldBe ("TODO")
@@ -335,7 +335,7 @@ class GitHubRepositoryIdentityTest : ShouldSpec() {
             //modelInstance.securityAdvisoriesCount shouldBe ("TODO")
         }
 
-        // to test the property `filesCount`
+        // to test the property `filesCount` - Root entries, including directories; not a recursive file count.
         should("test filesCount") {
             // uncomment below to test the property
             //modelInstance.filesCount shouldBe ("TODO")

@@ -37,7 +37,7 @@ class WebhookEventTest : ShouldSpec() {
             //modelInstance.requestId shouldBe ("TODO")
         }
 
-        // to test the property `batchId`
+        // to test the property `batchId` - Set for an item of `POST /v1/batch`.
         should("test batchId") {
             // uncomment below to test the property
             //modelInstance.batchId shouldBe ("TODO")
@@ -73,7 +73,7 @@ class WebhookEventTest : ShouldSpec() {
             //modelInstance.bodySize shouldBe ("TODO")
         }
 
-        // to test the property `body`
+        // to test the property `body` - The call's body: parsed JSON for a JSON response, else text; null when omitted.
         should("test body") {
             // uncomment below to test the property
             //modelInstance.body shouldBe ("TODO")

@@ -33,10 +33,10 @@ import com.squareup.moshi.JsonClass
 data class GitHubForkComparison (
 
     @Json(name = "ahead")
-    val ahead: kotlin.Int,
+    val ahead: kotlin.Long,
 
     @Json(name = "behind")
-    val behind: kotlin.Int,
+    val behind: kotlin.Long,
 
     @Json(name = "base_branch")
     val baseBranch: kotlin.String,

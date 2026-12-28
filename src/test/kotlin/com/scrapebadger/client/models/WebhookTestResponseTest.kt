@@ -37,13 +37,13 @@ class WebhookTestResponseTest : ShouldSpec() {
             //modelInstance.responseTimeMs shouldBe ("TODO")
         }
 
-        // to test the property `statusCode`
+        // to test the property `statusCode` - HTTP status code from the webhook URL
         should("test statusCode") {
             // uncomment below to test the property
             //modelInstance.statusCode shouldBe ("TODO")
         }
 
-        // to test the property `error`
+        // to test the property `error` - Error message if delivery failed
         should("test error") {
             // uncomment below to test the property
             //modelInstance.error shouldBe ("TODO")

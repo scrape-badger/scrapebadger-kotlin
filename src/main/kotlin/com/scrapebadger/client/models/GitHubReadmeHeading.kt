@@ -31,7 +31,7 @@ import com.squareup.moshi.JsonClass
 data class GitHubReadmeHeading (
 
     @Json(name = "level")
-    val level: kotlin.Int,
+    val level: kotlin.Long,
 
     @Json(name = "text")
     val text: kotlin.String,

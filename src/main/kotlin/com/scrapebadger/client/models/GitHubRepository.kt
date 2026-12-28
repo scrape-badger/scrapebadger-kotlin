@@ -53,7 +53,7 @@ import com.squareup.moshi.JsonClass
 data class GitHubRepository (
 
     @Json(name = "position")
-    val position: kotlin.Int,
+    val position: kotlin.Long,
 
     @Json(name = "name")
     val name: kotlin.String,
@@ -68,7 +68,7 @@ data class GitHubRepository (
     val link: kotlin.String,
 
     @Json(name = "id")
-    val id: kotlin.Int? = null,
+    val id: kotlin.Long? = null,
 
     @Json(name = "description")
     val description: kotlin.String? = null,
@@ -80,16 +80,16 @@ data class GitHubRepository (
     val languageColor: kotlin.String? = null,
 
     @Json(name = "stars")
-    val stars: kotlin.Int? = null,
+    val stars: kotlin.Long? = null,
 
     @Json(name = "forks")
-    val forks: kotlin.Int? = null,
+    val forks: kotlin.Long? = null,
 
     @Json(name = "issues")
-    val issues: kotlin.Int? = null,
+    val issues: kotlin.Long? = null,
 
     @Json(name = "pull_requests")
-    val pullRequests: kotlin.Int? = null,
+    val pullRequests: kotlin.Long? = null,
 
     @Json(name = "stars_approximate")
     val starsApproximate: kotlin.Boolean? = null,
@@ -116,13 +116,13 @@ data class GitHubRepository (
     val topics: kotlin.collections.List<kotlin.String>? = null,
 
     @Json(name = "participation")
-    val participation: kotlin.collections.List<kotlin.Int>? = null,
+    val participation: kotlin.collections.List<kotlin.Long>? = null,
 
     @Json(name = "updated_at")
-    val updatedAt: kotlin.String? = null,
+    val updatedAt: java.time.OffsetDateTime? = null,
 
     @Json(name = "updated_utc")
-    val updatedUtc: java.math.BigDecimal? = null
+    val updatedUtc: kotlin.Double? = null
 
 ) : kotlin.collections.HashMap<String, kotlin.Any>() {
 

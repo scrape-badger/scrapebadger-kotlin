@@ -163,7 +163,7 @@ class AutoScout24Api(basePath: kotlin.String = defaultBasePath, client: Call.Fac
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun autoscout24GetListing(url: kotlin.String? = null, listingId: kotlin.String? = null, market: MarketAutoscout24GetListing? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : AutoScout24ListingResponse {
+    fun autoscout24GetListing(url: kotlin.String? = null, listingId: kotlin.String? = null, market: MarketAutoscout24GetListing? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : AutoScout24ListingResponse {
         val localVarResponse = autoscout24GetListingWithHttpInfo(url = url, listingId = listingId, market = market, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -200,7 +200,7 @@ class AutoScout24Api(basePath: kotlin.String = defaultBasePath, client: Call.Fac
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun autoscout24GetListingWithHttpInfo(url: kotlin.String?, listingId: kotlin.String?, market: MarketAutoscout24GetListing?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<AutoScout24ListingResponse?> {
+    fun autoscout24GetListingWithHttpInfo(url: kotlin.String?, listingId: kotlin.String?, market: MarketAutoscout24GetListing?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<AutoScout24ListingResponse?> {
         val localVariableConfig = autoscout24GetListingRequestConfig(url = url, listingId = listingId, market = market, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, AutoScout24ListingResponse>(
@@ -223,7 +223,7 @@ class AutoScout24Api(basePath: kotlin.String = defaultBasePath, client: Call.Fac
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun autoscout24GetListingRequestConfig(url: kotlin.String?, listingId: kotlin.String?, market: MarketAutoscout24GetListing?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun autoscout24GetListingRequestConfig(url: kotlin.String?, listingId: kotlin.String?, market: MarketAutoscout24GetListing?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -284,7 +284,7 @@ class AutoScout24Api(basePath: kotlin.String = defaultBasePath, client: Call.Fac
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun autoscout24ListMarkets(prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : AutoScout24MarketsResponse {
+    fun autoscout24ListMarkets(prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : AutoScout24MarketsResponse {
         val localVarResponse = autoscout24ListMarketsWithHttpInfo(prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -318,7 +318,7 @@ class AutoScout24Api(basePath: kotlin.String = defaultBasePath, client: Call.Fac
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun autoscout24ListMarketsWithHttpInfo(prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<AutoScout24MarketsResponse?> {
+    fun autoscout24ListMarketsWithHttpInfo(prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<AutoScout24MarketsResponse?> {
         val localVariableConfig = autoscout24ListMarketsRequestConfig(prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, AutoScout24MarketsResponse>(
@@ -338,7 +338,7 @@ class AutoScout24Api(basePath: kotlin.String = defaultBasePath, client: Call.Fac
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun autoscout24ListMarketsRequestConfig(prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun autoscout24ListMarketsRequestConfig(prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -415,7 +415,7 @@ class AutoScout24Api(basePath: kotlin.String = defaultBasePath, client: Call.Fac
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun autoscout24ListSearchFilters(market: MarketAutoscout24ListSearchFilters? = MarketAutoscout24ListSearchFilters.de, make: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : AutoScout24FiltersResponse {
+    fun autoscout24ListSearchFilters(market: MarketAutoscout24ListSearchFilters? = MarketAutoscout24ListSearchFilters.de, make: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : AutoScout24FiltersResponse {
         val localVarResponse = autoscout24ListSearchFiltersWithHttpInfo(market = market, make = make, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -451,7 +451,7 @@ class AutoScout24Api(basePath: kotlin.String = defaultBasePath, client: Call.Fac
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun autoscout24ListSearchFiltersWithHttpInfo(market: MarketAutoscout24ListSearchFilters?, make: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<AutoScout24FiltersResponse?> {
+    fun autoscout24ListSearchFiltersWithHttpInfo(market: MarketAutoscout24ListSearchFilters?, make: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<AutoScout24FiltersResponse?> {
         val localVariableConfig = autoscout24ListSearchFiltersRequestConfig(market = market, make = make, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, AutoScout24FiltersResponse>(
@@ -473,7 +473,7 @@ class AutoScout24Api(basePath: kotlin.String = defaultBasePath, client: Call.Fac
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun autoscout24ListSearchFiltersRequestConfig(market: MarketAutoscout24ListSearchFilters?, make: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun autoscout24ListSearchFiltersRequestConfig(market: MarketAutoscout24ListSearchFilters?, make: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -687,7 +687,7 @@ class AutoScout24Api(basePath: kotlin.String = defaultBasePath, client: Call.Fac
      * @param zip Postal code in the requested market. (optional)
      * @param radius Kilometres; requires zip. (optional)
      * @param sortBy  (optional, default to best_match)
-     * @param page  (optional, default to 1)
+     * @param page  (optional, default to 1L)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -704,7 +704,7 @@ class AutoScout24Api(basePath: kotlin.String = defaultBasePath, client: Call.Fac
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun autoscout24SearchVehicles(market: MarketAutoscout24SearchVehicles? = MarketAutoscout24SearchVehicles.de, make: kotlin.String? = null, model: kotlin.String? = null, priceMin: kotlin.Int? = null, priceMax: kotlin.Int? = null, mileageMin: kotlin.Int? = null, mileageMax: kotlin.Int? = null, yearMin: kotlin.Int? = null, yearMax: kotlin.Int? = null, powerMin: kotlin.Int? = null, powerMax: kotlin.Int? = null, fuelType: FuelTypeAutoscout24SearchVehicles? = null, transmission: TransmissionAutoscout24SearchVehicles? = null, bodyType: BodyTypeAutoscout24SearchVehicles? = null, sellerType: SellerTypeAutoscout24SearchVehicles? = null, condition: ConditionAutoscout24SearchVehicles? = null, zip: kotlin.String? = null, radius: kotlin.Int? = null, sortBy: SortByAutoscout24SearchVehicles? = SortByAutoscout24SearchVehicles.best_match, page: kotlin.Int? = 1, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Int? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : AutoScout24SearchResponse {
+    fun autoscout24SearchVehicles(market: MarketAutoscout24SearchVehicles? = MarketAutoscout24SearchVehicles.de, make: kotlin.String? = null, model: kotlin.String? = null, priceMin: kotlin.Long? = null, priceMax: kotlin.Long? = null, mileageMin: kotlin.Long? = null, mileageMax: kotlin.Long? = null, yearMin: kotlin.Long? = null, yearMax: kotlin.Long? = null, powerMin: kotlin.Long? = null, powerMax: kotlin.Long? = null, fuelType: FuelTypeAutoscout24SearchVehicles? = null, transmission: TransmissionAutoscout24SearchVehicles? = null, bodyType: BodyTypeAutoscout24SearchVehicles? = null, sellerType: SellerTypeAutoscout24SearchVehicles? = null, condition: ConditionAutoscout24SearchVehicles? = null, zip: kotlin.String? = null, radius: kotlin.Long? = null, sortBy: SortByAutoscout24SearchVehicles? = SortByAutoscout24SearchVehicles.best_match, page: kotlin.Long? = 1L, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : AutoScout24SearchResponse {
         val localVarResponse = autoscout24SearchVehiclesWithHttpInfo(market = market, make = make, model = model, priceMin = priceMin, priceMax = priceMax, mileageMin = mileageMin, mileageMax = mileageMax, yearMin = yearMin, yearMax = yearMax, powerMin = powerMin, powerMax = powerMax, fuelType = fuelType, transmission = transmission, bodyType = bodyType, sellerType = sellerType, condition = condition, zip = zip, radius = radius, sortBy = sortBy, page = page, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -744,7 +744,7 @@ class AutoScout24Api(basePath: kotlin.String = defaultBasePath, client: Call.Fac
      * @param zip Postal code in the requested market. (optional)
      * @param radius Kilometres; requires zip. (optional)
      * @param sortBy  (optional, default to best_match)
-     * @param page  (optional, default to 1)
+     * @param page  (optional, default to 1L)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -758,7 +758,7 @@ class AutoScout24Api(basePath: kotlin.String = defaultBasePath, client: Call.Fac
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun autoscout24SearchVehiclesWithHttpInfo(market: MarketAutoscout24SearchVehicles?, make: kotlin.String?, model: kotlin.String?, priceMin: kotlin.Int?, priceMax: kotlin.Int?, mileageMin: kotlin.Int?, mileageMax: kotlin.Int?, yearMin: kotlin.Int?, yearMax: kotlin.Int?, powerMin: kotlin.Int?, powerMax: kotlin.Int?, fuelType: FuelTypeAutoscout24SearchVehicles?, transmission: TransmissionAutoscout24SearchVehicles?, bodyType: BodyTypeAutoscout24SearchVehicles?, sellerType: SellerTypeAutoscout24SearchVehicles?, condition: ConditionAutoscout24SearchVehicles?, zip: kotlin.String?, radius: kotlin.Int?, sortBy: SortByAutoscout24SearchVehicles?, page: kotlin.Int?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<AutoScout24SearchResponse?> {
+    fun autoscout24SearchVehiclesWithHttpInfo(market: MarketAutoscout24SearchVehicles?, make: kotlin.String?, model: kotlin.String?, priceMin: kotlin.Long?, priceMax: kotlin.Long?, mileageMin: kotlin.Long?, mileageMax: kotlin.Long?, yearMin: kotlin.Long?, yearMax: kotlin.Long?, powerMin: kotlin.Long?, powerMax: kotlin.Long?, fuelType: FuelTypeAutoscout24SearchVehicles?, transmission: TransmissionAutoscout24SearchVehicles?, bodyType: BodyTypeAutoscout24SearchVehicles?, sellerType: SellerTypeAutoscout24SearchVehicles?, condition: ConditionAutoscout24SearchVehicles?, zip: kotlin.String?, radius: kotlin.Long?, sortBy: SortByAutoscout24SearchVehicles?, page: kotlin.Long?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<AutoScout24SearchResponse?> {
         val localVariableConfig = autoscout24SearchVehiclesRequestConfig(market = market, make = make, model = model, priceMin = priceMin, priceMax = priceMax, mileageMin = mileageMin, mileageMax = mileageMax, yearMin = yearMin, yearMax = yearMax, powerMin = powerMin, powerMax = powerMax, fuelType = fuelType, transmission = transmission, bodyType = bodyType, sellerType = sellerType, condition = condition, zip = zip, radius = radius, sortBy = sortBy, page = page, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, AutoScout24SearchResponse>(
@@ -788,7 +788,7 @@ class AutoScout24Api(basePath: kotlin.String = defaultBasePath, client: Call.Fac
      * @param zip Postal code in the requested market. (optional)
      * @param radius Kilometres; requires zip. (optional)
      * @param sortBy  (optional, default to best_match)
-     * @param page  (optional, default to 1)
+     * @param page  (optional, default to 1L)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -798,7 +798,7 @@ class AutoScout24Api(basePath: kotlin.String = defaultBasePath, client: Call.Fac
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun autoscout24SearchVehiclesRequestConfig(market: MarketAutoscout24SearchVehicles?, make: kotlin.String?, model: kotlin.String?, priceMin: kotlin.Int?, priceMax: kotlin.Int?, mileageMin: kotlin.Int?, mileageMax: kotlin.Int?, yearMin: kotlin.Int?, yearMax: kotlin.Int?, powerMin: kotlin.Int?, powerMax: kotlin.Int?, fuelType: FuelTypeAutoscout24SearchVehicles?, transmission: TransmissionAutoscout24SearchVehicles?, bodyType: BodyTypeAutoscout24SearchVehicles?, sellerType: SellerTypeAutoscout24SearchVehicles?, condition: ConditionAutoscout24SearchVehicles?, zip: kotlin.String?, radius: kotlin.Int?, sortBy: SortByAutoscout24SearchVehicles?, page: kotlin.Int?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Int?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun autoscout24SearchVehiclesRequestConfig(market: MarketAutoscout24SearchVehicles?, make: kotlin.String?, model: kotlin.String?, priceMin: kotlin.Long?, priceMax: kotlin.Long?, mileageMin: kotlin.Long?, mileageMax: kotlin.Long?, yearMin: kotlin.Long?, yearMax: kotlin.Long?, powerMin: kotlin.Long?, powerMax: kotlin.Long?, fuelType: FuelTypeAutoscout24SearchVehicles?, transmission: TransmissionAutoscout24SearchVehicles?, bodyType: BodyTypeAutoscout24SearchVehicles?, sellerType: SellerTypeAutoscout24SearchVehicles?, condition: ConditionAutoscout24SearchVehicles?, zip: kotlin.String?, radius: kotlin.Long?, sortBy: SortByAutoscout24SearchVehicles?, page: kotlin.Long?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {

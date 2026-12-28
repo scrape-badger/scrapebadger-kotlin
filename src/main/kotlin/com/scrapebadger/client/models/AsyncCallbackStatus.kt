@@ -26,10 +26,10 @@ import com.squareup.moshi.JsonClass
  * @param state `pending`: the call is still running. `delivering`: an attempt is under way or the next retry is due at `next_attempt_at`. `delivered`: the endpoint answered 2xx. `failed`: every attempt failed, a final status (not 408/429/5xx) came back, or a gateway restart interrupted the delivery (`last_error` \"interrupted (gateway restart)\").
  * @param attempts 
  * @param callbackHost Host of the callback URL only (never its path or query).
- * @param lastStatus 
- * @param lastError 
- * @param nextAttemptAt 
- * @param deliveredAt 
+ * @param lastStatus HTTP status of the last attempt.
+ * @param lastError Short error class of the last attempt, e.g. `HTTP 503`, `timeout`.
+ * @param nextAttemptAt Unix time of the next retry.
+ * @param deliveredAt Unix time.
  */
 
 
@@ -43,23 +43,27 @@ data class AsyncCallbackStatus (
     val state: AsyncCallbackStatus.State,
 
     @Json(name = "attempts")
-    val attempts: kotlin.Int,
+    val attempts: kotlin.Long,
 
     /* Host of the callback URL only (never its path or query). */
     @Json(name = "callback_host")
     val callbackHost: kotlin.String,
 
+    /* HTTP status of the last attempt. */
     @Json(name = "last_status")
-    val lastStatus: kotlin.Int? = null,
+    val lastStatus: kotlin.Long? = null,
 
+    /* Short error class of the last attempt, e.g. `HTTP 503`, `timeout`. */
     @Json(name = "last_error")
     val lastError: kotlin.String? = null,
 
+    /* Unix time of the next retry. */
     @Json(name = "next_attempt_at")
-    val nextAttemptAt: kotlin.Int? = null,
+    val nextAttemptAt: kotlin.Long? = null,
 
+    /* Unix time. */
     @Json(name = "delivered_at")
-    val deliveredAt: kotlin.Int? = null
+    val deliveredAt: kotlin.Long? = null
 
 ) {
 

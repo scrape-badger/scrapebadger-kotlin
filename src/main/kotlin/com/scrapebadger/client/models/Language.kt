@@ -37,7 +37,7 @@ data class Language (
     val name: kotlin.String,
 
     @Json(name = "review_count")
-    val reviewCount: kotlin.Int
+    val reviewCount: kotlin.Long
 
 ) : kotlin.collections.HashMap<String, kotlin.Any>() {
 

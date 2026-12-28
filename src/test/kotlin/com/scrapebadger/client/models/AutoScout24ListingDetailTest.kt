@@ -175,7 +175,7 @@ class AutoScout24ListingDetailTest : ShouldSpec() {
             //modelInstance.mileageKm shouldBe ("TODO")
         }
 
-        // to test the property `firstRegistration`
+        // to test the property `firstRegistration` - Month precision, YYYY-MM; no invented day or timestamp.
         should("test firstRegistration") {
             // uncomment below to test the property
             //modelInstance.firstRegistration shouldBe ("TODO")
@@ -451,13 +451,13 @@ class AutoScout24ListingDetailTest : ShouldSpec() {
             //modelInstance.financingFlags shouldBe ("TODO")
         }
 
-        // to test the property `financingAndInsurance`
+        // to test the property `financingAndInsurance` - Summary of the financing, insurance and leasing offers shown on the listing (no tracking links).
         should("test financingAndInsurance") {
             // uncomment below to test the property
             //modelInstance.financingAndInsurance shouldBe ("TODO")
         }
 
-        // to test the property `onlinePurchase`
+        // to test the property `onlinePurchase` - Online-purchase (smyle) details; null for ordinary dealer listings.
         should("test onlinePurchase") {
             // uncomment below to test the property
             //modelInstance.onlinePurchase shouldBe ("TODO")

@@ -43,7 +43,7 @@ import com.squareup.moshi.JsonClass
  * @param additionalSponsoringCount 
  * @param achievements 
  * @param highlights 
- * @param contributions 
+ * @param contributions Public user overview only; omitted for organizations and other tabs.
  * @param repositories 
  * @param starredRepositories 
  * @param starLists 
@@ -79,10 +79,10 @@ data class GitHubProfileResponse (
     val sponsoring: kotlin.collections.List<GitHubAccountPreview>? = null,
 
     @Json(name = "additional_sponsors_count")
-    val additionalSponsorsCount: kotlin.Int? = null,
+    val additionalSponsorsCount: kotlin.Long? = null,
 
     @Json(name = "additional_sponsoring_count")
-    val additionalSponsoringCount: kotlin.Int? = null,
+    val additionalSponsoringCount: kotlin.Long? = null,
 
     @Json(name = "achievements")
     val achievements: kotlin.collections.List<GitHubAchievement>? = null,
@@ -90,6 +90,7 @@ data class GitHubProfileResponse (
     @Json(name = "highlights")
     val highlights: kotlin.collections.List<GitHubTextLink>? = null,
 
+    /* Public user overview only; omitted for organizations and other tabs. */
     @Json(name = "contributions")
     val contributions: GitHubContributions? = null,
 

@@ -105,10 +105,10 @@ data class AllegroItem (
     val superSeller: kotlin.Boolean?,
 
     @Json(name = "rating")
-    val rating: java.math.BigDecimal?,
+    val rating: kotlin.Double?,
 
     @Json(name = "rating_count")
-    val ratingCount: kotlin.Int?,
+    val ratingCount: kotlin.Long?,
 
     @Json(name = "parameters")
     val parameters: kotlin.collections.Map<kotlin.String, kotlin.collections.List<kotlin.String>>,
@@ -147,7 +147,7 @@ data class AllegroItem (
     val popularityTooltip: kotlin.String,
 
     @Json(name = "position")
-    val position: kotlin.Int,
+    val position: kotlin.Long,
 
     @Json(name = "images")
     val images: kotlin.collections.List<kotlin.String>,
@@ -159,7 +159,7 @@ data class AllegroItem (
     val sellerUrl: kotlin.String,
 
     @Json(name = "positive_feedback_percent")
-    val positiveFeedbackPercent: java.math.BigDecimal?,
+    val positiveFeedbackPercent: kotlin.Double?,
 
     @Json(name = "category_id")
     val categoryId: kotlin.String,
@@ -198,7 +198,7 @@ data class AllegroItem (
     val popularity: kotlin.String,
 
     @Json(name = "offer_count")
-    val offerCount: kotlin.Int?,
+    val offerCount: kotlin.Long?,
 
     @Json(name = "sponsored")
     val sponsored: kotlin.Boolean,

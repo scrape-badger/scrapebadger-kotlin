@@ -5,11 +5,11 @@
 | Name | Type | Description | Notes |
 | ------------ | ------------- | ------------- | ------------- |
 | **hasNext** | **kotlin.Boolean** |  |  |
-| **page** | **kotlin.Int** |  |  [optional] |
-| **nextPage** | **kotlin.Int** |  |  [optional] |
-| **nextPageToken** | **kotlin.String** |  |  [optional] |
-| **total** | **kotlin.Int** |  |  [optional] |
-| **pageCount** | **kotlin.Int** |  |  [optional] |
+| **page** | **kotlin.Long** |  |  [optional] |
+| **nextPage** | **kotlin.Long** |  |  [optional] |
+| **nextPageToken** | **kotlin.String** | Opaque cursor for the stars tab only. |  [optional] |
+| **total** | **kotlin.Long** |  |  [optional] |
+| **pageCount** | **kotlin.Long** |  |  [optional] |
 
 
 

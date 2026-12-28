@@ -49,10 +49,10 @@ data class FilterRuleResponse (
     val query: kotlin.String,
 
     @Json(name = "interval_seconds")
-    val intervalSeconds: java.math.BigDecimal,
+    val intervalSeconds: kotlin.Double,
 
     @Json(name = "max_results_per_poll")
-    val maxResultsPerPoll: kotlin.Int,
+    val maxResultsPerPoll: kotlin.Long,
 
     @Json(name = "status")
     val status: kotlin.String,
@@ -67,7 +67,7 @@ data class FilterRuleResponse (
     val webhookSecretSet: kotlin.Boolean,
 
     @Json(name = "total_credits_burned")
-    val totalCreditsBurned: java.math.BigDecimal,
+    val totalCreditsBurned: kotlin.Double,
 
     @Json(name = "created_at")
     val createdAt: java.time.OffsetDateTime,
