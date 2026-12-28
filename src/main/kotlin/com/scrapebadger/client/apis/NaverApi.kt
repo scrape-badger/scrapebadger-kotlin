@@ -5343,8 +5343,8 @@ class NaverApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
      * enum for parameter sortType
      */
      enum class SortTypeNaverShoppingBrandRankings(val value: kotlin.String) {
-         @Json(name = "BRAND_POPULAR") POPULAR("BRAND_POPULAR"),
-         @Json(name = "BRAND_ISSUE") ISSUE("BRAND_ISSUE");
+         @Json(name = "BRAND_POPULAR") BRAND_POPULAR("BRAND_POPULAR"),
+         @Json(name = "BRAND_ISSUE") BRAND_ISSUE("BRAND_ISSUE");
 
         /**
          * Override [toString()] to avoid using the enum variable name as the value, and instead use
@@ -5396,7 +5396,7 @@ class NaverApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun naverShoppingBrandRankings(categoryId: kotlin.String? = "A", ageType: kotlin.String? = "ALL", sortType: SortTypeNaverShoppingBrandRankings? = SortTypeNaverShoppingBrandRankings.POPULAR, periodType: PeriodTypeNaverShoppingBrandRankings? = PeriodTypeNaverShoppingBrandRankings.WEEKLY, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun naverShoppingBrandRankings(categoryId: kotlin.String? = "A", ageType: kotlin.String? = "ALL", sortType: SortTypeNaverShoppingBrandRankings? = SortTypeNaverShoppingBrandRankings.BRAND_POPULAR, periodType: PeriodTypeNaverShoppingBrandRankings? = PeriodTypeNaverShoppingBrandRankings.WEEKLY, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = naverShoppingBrandRankingsWithHttpInfo(categoryId = categoryId, ageType = ageType, sortType = sortType, periodType = periodType, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
@@ -6496,8 +6496,8 @@ class NaverApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
      * enum for parameter tab
      */
      enum class TabNaverShoppingProductSearch(val value: kotlin.String) {
-         @Json(name = "m_view") view("m_view"),
-         @Json(name = "m_shop") shop("m_shop");
+         @Json(name = "m_view") m_view("m_view"),
+         @Json(name = "m_shop") m_shop("m_shop");
 
         /**
          * Override [toString()] to avoid using the enum variable name as the value, and instead use
@@ -6530,7 +6530,7 @@ class NaverApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory =
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun naverShoppingProductSearch(query: kotlin.String, tab: TabNaverShoppingProductSearch? = TabNaverShoppingProductSearch.view, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+    fun naverShoppingProductSearch(query: kotlin.String, tab: TabNaverShoppingProductSearch? = TabNaverShoppingProductSearch.m_view, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
         val localVarResponse = naverShoppingProductSearchWithHttpInfo(query = query, tab = tab, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
