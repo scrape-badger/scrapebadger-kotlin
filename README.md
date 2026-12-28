@@ -425,6 +425,7 @@ All URIs are relative to *https://scrapebadger.com*
 | *LinkedInApi* | [**linkedinGetAPublicPost**](docs/LinkedInApi.md#linkedingetapublicpost) | **GET** /v1/linkedin/posts/{post_slug} | Get a public post |
 | *LinkedInApi* | [**linkedinGetCompany**](docs/LinkedInApi.md#linkedingetcompany) | **GET** /v1/linkedin/companies/{universal_name} | Get company |
 | *LinkedInApi* | [**linkedinGetJobDetail**](docs/LinkedInApi.md#linkedingetjobdetail) | **GET** /v1/linkedin/jobs/{job_id} | Get job detail |
+| *LinkedInApi* | [**linkedinGetPeopleWhoWorkAtACompany**](docs/LinkedInApi.md#linkedingetpeoplewhoworkatacompany) | **GET** /v1/linkedin/companies/{universal_name}/people | Get people who work at a company |
 | *LinkedInApi* | [**linkedinGetPublicProfile**](docs/LinkedInApi.md#linkedingetpublicprofile) | **GET** /v1/linkedin/profiles/{public_id} | Get public profile |
 | *LinkedInApi* | [**linkedinGetSchool**](docs/LinkedInApi.md#linkedingetschool) | **GET** /v1/linkedin/schools/{universal_name} | Get school |
 | *LinkedInApi* | [**linkedinLinkedinScraperHealthCheck**](docs/LinkedInApi.md#linkedinlinkedinscraperhealthcheck) | **GET** /v1/linkedin/health | LinkedIn scraper health check |
