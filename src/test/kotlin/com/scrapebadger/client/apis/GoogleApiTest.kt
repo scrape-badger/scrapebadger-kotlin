@@ -964,6 +964,7 @@ class GoogleApiTest : ShouldSpec() {
             //val start : kotlin.Long = 789 // kotlin.Long | Number of results to skip.
             //val freeShipping : kotlin.Boolean = true // kotlin.Boolean | Only products with free shipping.
             //val onSale : kotlin.Boolean = true // kotlin.Boolean | Only products on sale.
+            //val includeAds : kotlin.Boolean = true // kotlin.Boolean | When the results page has no sponsored products, read them from Google's ad preview for the same search and country. ads_status then says present, absent (Google sent the preview and it had none) or unavailable (a retry may return them). Adds a few seconds when the preview is needed. First page only.
             //val safe : kotlin.String = safe_example // kotlin.String | SafeSearch: `active` or `off`.
             //val nfpr : kotlin.Long = 789 // kotlin.Long | `1` turns off results for a corrected spelling.
             //val tbs : kotlin.String = tbs_example // kotlin.String | Google's own advanced filter string.
@@ -975,7 +976,7 @@ class GoogleApiTest : ShouldSpec() {
             //val asyncWait : kotlin.Long = 789 // kotlin.Long | Seconds (0-120; values outside are clamped) to wait for the result before answering `202`. Implies async. Not sent to the scraper.
             //val callbackUrl : java.net.URI = callbackUrl_example // java.net.URI | Query form of `X-Callback-URL` (URL-encode it). Implies async; on its own the answer is an immediate `202` (wait 0). Not sent to the scraper.
             //val idempotencyKey2 : kotlin.String = idempotencyKey_example // kotlin.String | Query form of `Idempotency-Key`. Not sent to the scraper.
-            //val result : kotlin.Any = apiInstance.googleSearchProducts(q, gl, minPrice, maxPrice, sortBy, hl, domain, lr, page, start, freeShipping, onSale, safe, nfpr, tbs, shoprs, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2)
+            //val result : kotlin.Any = apiInstance.googleSearchProducts(q, gl, minPrice, maxPrice, sortBy, hl, domain, lr, page, start, freeShipping, onSale, includeAds, safe, nfpr, tbs, shoprs, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2)
             //result shouldBe ("TODO")
         }
 

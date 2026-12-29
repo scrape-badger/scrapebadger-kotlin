@@ -6669,6 +6669,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param start Number of results to skip. (optional)
      * @param freeShipping Only products with free shipping. (optional, default to false)
      * @param onSale Only products on sale. (optional, default to false)
+     * @param includeAds When the results page has no sponsored products, read them from Google&#39;s ad preview for the same search and country. ads_status then says present, absent (Google sent the preview and it had none) or unavailable (a retry may return them). Adds a few seconds when the preview is needed. First page only. (optional, default to false)
      * @param safe SafeSearch: &#x60;active&#x60; or &#x60;off&#x60;. (optional, default to "off")
      * @param nfpr &#x60;1&#x60; turns off results for a corrected spelling. (optional, default to 0L)
      * @param tbs Google&#39;s own advanced filter string. (optional)
@@ -6689,8 +6690,8 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
-    fun googleSearchProducts(q: kotlin.String, gl: kotlin.String? = "us", minPrice: kotlin.Long? = null, maxPrice: kotlin.Long? = null, sortBy: kotlin.String? = null, hl: kotlin.String? = "en", domain: kotlin.String? = "google.com", lr: kotlin.String? = null, page: kotlin.Long? = null, start: kotlin.Long? = null, freeShipping: kotlin.Boolean? = false, onSale: kotlin.Boolean? = false, safe: kotlin.String? = "off", nfpr: kotlin.Long? = 0L, tbs: kotlin.String? = null, shoprs: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
-        val localVarResponse = googleSearchProductsWithHttpInfo(q = q, gl = gl, minPrice = minPrice, maxPrice = maxPrice, sortBy = sortBy, hl = hl, domain = domain, lr = lr, page = page, start = start, freeShipping = freeShipping, onSale = onSale, safe = safe, nfpr = nfpr, tbs = tbs, shoprs = shoprs, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
+    fun googleSearchProducts(q: kotlin.String, gl: kotlin.String? = "us", minPrice: kotlin.Long? = null, maxPrice: kotlin.Long? = null, sortBy: kotlin.String? = null, hl: kotlin.String? = "en", domain: kotlin.String? = "google.com", lr: kotlin.String? = null, page: kotlin.Long? = null, start: kotlin.Long? = null, freeShipping: kotlin.Boolean? = false, onSale: kotlin.Boolean? = false, includeAds: kotlin.Boolean? = false, safe: kotlin.String? = "off", nfpr: kotlin.Long? = 0L, tbs: kotlin.String? = null, shoprs: kotlin.String? = null, prefer: kotlin.String? = null, xCallbackURL: java.net.URI? = null, idempotencyKey: kotlin.String? = null, async: kotlin.Boolean? = null, asyncWait: kotlin.Long? = null, callbackUrl: java.net.URI? = null, idempotencyKey2: kotlin.String? = null) : kotlin.Any {
+        val localVarResponse = googleSearchProductsWithHttpInfo(q = q, gl = gl, minPrice = minPrice, maxPrice = maxPrice, sortBy = sortBy, hl = hl, domain = domain, lr = lr, page = page, start = start, freeShipping = freeShipping, onSale = onSale, includeAds = includeAds, safe = safe, nfpr = nfpr, tbs = tbs, shoprs = shoprs, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return when (localVarResponse.responseType) {
             ResponseType.Success -> (localVarResponse as Success<*>).data as kotlin.Any
@@ -6722,6 +6723,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param start Number of results to skip. (optional)
      * @param freeShipping Only products with free shipping. (optional, default to false)
      * @param onSale Only products on sale. (optional, default to false)
+     * @param includeAds When the results page has no sponsored products, read them from Google&#39;s ad preview for the same search and country. ads_status then says present, absent (Google sent the preview and it had none) or unavailable (a retry may return them). Adds a few seconds when the preview is needed. First page only. (optional, default to false)
      * @param safe SafeSearch: &#x60;active&#x60; or &#x60;off&#x60;. (optional, default to "off")
      * @param nfpr &#x60;1&#x60; turns off results for a corrected spelling. (optional, default to 0L)
      * @param tbs Google&#39;s own advanced filter string. (optional)
@@ -6739,8 +6741,8 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      */
     @Suppress("UNCHECKED_CAST")
     @Throws(IllegalStateException::class, IOException::class)
-    fun googleSearchProductsWithHttpInfo(q: kotlin.String, gl: kotlin.String?, minPrice: kotlin.Long?, maxPrice: kotlin.Long?, sortBy: kotlin.String?, hl: kotlin.String?, domain: kotlin.String?, lr: kotlin.String?, page: kotlin.Long?, start: kotlin.Long?, freeShipping: kotlin.Boolean?, onSale: kotlin.Boolean?, safe: kotlin.String?, nfpr: kotlin.Long?, tbs: kotlin.String?, shoprs: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
-        val localVariableConfig = googleSearchProductsRequestConfig(q = q, gl = gl, minPrice = minPrice, maxPrice = maxPrice, sortBy = sortBy, hl = hl, domain = domain, lr = lr, page = page, start = start, freeShipping = freeShipping, onSale = onSale, safe = safe, nfpr = nfpr, tbs = tbs, shoprs = shoprs, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
+    fun googleSearchProductsWithHttpInfo(q: kotlin.String, gl: kotlin.String?, minPrice: kotlin.Long?, maxPrice: kotlin.Long?, sortBy: kotlin.String?, hl: kotlin.String?, domain: kotlin.String?, lr: kotlin.String?, page: kotlin.Long?, start: kotlin.Long?, freeShipping: kotlin.Boolean?, onSale: kotlin.Boolean?, includeAds: kotlin.Boolean?, safe: kotlin.String?, nfpr: kotlin.Long?, tbs: kotlin.String?, shoprs: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : ApiResponse<kotlin.Any?> {
+        val localVariableConfig = googleSearchProductsRequestConfig(q = q, gl = gl, minPrice = minPrice, maxPrice = maxPrice, sortBy = sortBy, hl = hl, domain = domain, lr = lr, page = page, start = start, freeShipping = freeShipping, onSale = onSale, includeAds = includeAds, safe = safe, nfpr = nfpr, tbs = tbs, shoprs = shoprs, prefer = prefer, xCallbackURL = xCallbackURL, idempotencyKey = idempotencyKey, async = async, asyncWait = asyncWait, callbackUrl = callbackUrl, idempotencyKey2 = idempotencyKey2)
 
         return request<Unit, kotlin.Any>(
             localVariableConfig
@@ -6762,6 +6764,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param start Number of results to skip. (optional)
      * @param freeShipping Only products with free shipping. (optional, default to false)
      * @param onSale Only products on sale. (optional, default to false)
+     * @param includeAds When the results page has no sponsored products, read them from Google&#39;s ad preview for the same search and country. ads_status then says present, absent (Google sent the preview and it had none) or unavailable (a retry may return them). Adds a few seconds when the preview is needed. First page only. (optional, default to false)
      * @param safe SafeSearch: &#x60;active&#x60; or &#x60;off&#x60;. (optional, default to "off")
      * @param nfpr &#x60;1&#x60; turns off results for a corrected spelling. (optional, default to 0L)
      * @param tbs Google&#39;s own advanced filter string. (optional)
@@ -6775,7 +6778,7 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
      * @param idempotencyKey2 Query form of &#x60;Idempotency-Key&#x60;. Not sent to the scraper. (optional)
      * @return RequestConfig
      */
-    fun googleSearchProductsRequestConfig(q: kotlin.String, gl: kotlin.String?, minPrice: kotlin.Long?, maxPrice: kotlin.Long?, sortBy: kotlin.String?, hl: kotlin.String?, domain: kotlin.String?, lr: kotlin.String?, page: kotlin.Long?, start: kotlin.Long?, freeShipping: kotlin.Boolean?, onSale: kotlin.Boolean?, safe: kotlin.String?, nfpr: kotlin.Long?, tbs: kotlin.String?, shoprs: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
+    fun googleSearchProductsRequestConfig(q: kotlin.String, gl: kotlin.String?, minPrice: kotlin.Long?, maxPrice: kotlin.Long?, sortBy: kotlin.String?, hl: kotlin.String?, domain: kotlin.String?, lr: kotlin.String?, page: kotlin.Long?, start: kotlin.Long?, freeShipping: kotlin.Boolean?, onSale: kotlin.Boolean?, includeAds: kotlin.Boolean?, safe: kotlin.String?, nfpr: kotlin.Long?, tbs: kotlin.String?, shoprs: kotlin.String?, prefer: kotlin.String?, xCallbackURL: java.net.URI?, idempotencyKey: kotlin.String?, async: kotlin.Boolean?, asyncWait: kotlin.Long?, callbackUrl: java.net.URI?, idempotencyKey2: kotlin.String?) : RequestConfig<Unit> {
         val localVariableBody = null
         val localVariableQuery: MultiValueMap = mutableMapOf<kotlin.String, kotlin.collections.List<kotlin.String>>()
             .apply {
@@ -6812,6 +6815,9 @@ class GoogleApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory 
                 }
                 if (onSale != null) {
                     put("on_sale", listOf(onSale.toString()))
+                }
+                if (includeAds != null) {
+                    put("include_ads", listOf(includeAds.toString()))
                 }
                 if (safe != null) {
                     put("safe", listOf(safe.toString()))

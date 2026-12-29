@@ -3258,7 +3258,7 @@ Configure ApiKeyAuth:
 
 <a id="googleSearchProducts"></a>
 # **googleSearchProducts**
-> kotlin.Any googleSearchProducts(q, gl, minPrice, maxPrice, sortBy, hl, domain, lr, page, start, freeShipping, onSale, safe, nfpr, tbs, shoprs, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2)
+> kotlin.Any googleSearchProducts(q, gl, minPrice, maxPrice, sortBy, hl, domain, lr, page, start, freeShipping, onSale, includeAds, safe, nfpr, tbs, shoprs, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2)
 
 Search products
 
@@ -3281,6 +3281,7 @@ val page : kotlin.Long = 789 // kotlin.Long | Page number, starting at 0.
 val start : kotlin.Long = 789 // kotlin.Long | Number of results to skip.
 val freeShipping : kotlin.Boolean = true // kotlin.Boolean | Only products with free shipping.
 val onSale : kotlin.Boolean = true // kotlin.Boolean | Only products on sale.
+val includeAds : kotlin.Boolean = true // kotlin.Boolean | When the results page has no sponsored products, read them from Google's ad preview for the same search and country. ads_status then says present, absent (Google sent the preview and it had none) or unavailable (a retry may return them). Adds a few seconds when the preview is needed. First page only.
 val safe : kotlin.String = safe_example // kotlin.String | SafeSearch: `active` or `off`.
 val nfpr : kotlin.Long = 789 // kotlin.Long | `1` turns off results for a corrected spelling.
 val tbs : kotlin.String = tbs_example // kotlin.String | Google's own advanced filter string.
@@ -3293,7 +3294,7 @@ val asyncWait : kotlin.Long = 789 // kotlin.Long | Seconds (0-120; values outsid
 val callbackUrl : java.net.URI = callbackUrl_example // java.net.URI | Query form of `X-Callback-URL` (URL-encode it). Implies async; on its own the answer is an immediate `202` (wait 0). Not sent to the scraper.
 val idempotencyKey2 : kotlin.String = idempotencyKey_example // kotlin.String | Query form of `Idempotency-Key`. Not sent to the scraper.
 try {
-    val result : kotlin.Any = apiInstance.googleSearchProducts(q, gl, minPrice, maxPrice, sortBy, hl, domain, lr, page, start, freeShipping, onSale, safe, nfpr, tbs, shoprs, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2)
+    val result : kotlin.Any = apiInstance.googleSearchProducts(q, gl, minPrice, maxPrice, sortBy, hl, domain, lr, page, start, freeShipping, onSale, includeAds, safe, nfpr, tbs, shoprs, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2)
     println(result)
 } catch (e: ClientException) {
     println("4xx response calling GoogleApi#googleSearchProducts")
@@ -3317,6 +3318,7 @@ try {
 | **start** | **kotlin.Long**| Number of results to skip. | [optional] |
 | **freeShipping** | **kotlin.Boolean**| Only products with free shipping. | [optional] [default to false] |
 | **onSale** | **kotlin.Boolean**| Only products on sale. | [optional] [default to false] |
+| **includeAds** | **kotlin.Boolean**| When the results page has no sponsored products, read them from Google&#39;s ad preview for the same search and country. ads_status then says present, absent (Google sent the preview and it had none) or unavailable (a retry may return them). Adds a few seconds when the preview is needed. First page only. | [optional] [default to false] |
 | **safe** | **kotlin.String**| SafeSearch: &#x60;active&#x60; or &#x60;off&#x60;. | [optional] [default to &quot;off&quot;] |
 | **nfpr** | **kotlin.Long**| &#x60;1&#x60; turns off results for a corrected spelling. | [optional] [default to 0L] |
 | **tbs** | **kotlin.String**| Google&#39;s own advanced filter string. | [optional] |
