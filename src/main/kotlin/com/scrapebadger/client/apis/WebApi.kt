@@ -24,6 +24,7 @@ import com.scrapebadger.client.models.ExtractRequest
 import com.scrapebadger.client.models.HTTPValidationError
 import com.scrapebadger.client.models.ScreenshotRequest
 import com.scrapebadger.client.models.WebDetectRequest
+import com.scrapebadger.client.models.WebPreset
 import com.scrapebadger.client.models.WebScrapeRequest
 
 import com.squareup.moshi.Json
@@ -271,6 +272,77 @@ class WebApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory = A
     }
 
     /**
+     * Get a host&#39;s preset
+     * The engine, proxy tier and country we recommend for a host, what a request with them costs, and which settings are enforced there. Free: it fetches nothing.  A host without a preset answers 200 with &#x60;&#x60;mode: none&#x60;&#x60;.
+     * @param host Hostname, e.g. www.example.com.
+     * @return WebPreset
+     * @throws IllegalStateException If the request is not correctly configured
+     * @throws IOException Rethrows the OkHttp execute method exception
+     * @throws UnsupportedOperationException If the API returns an informational or redirection response
+     * @throws ClientException If the API returns a client error response
+     * @throws ServerException If the API returns a server error response
+     */
+    @Suppress("UNCHECKED_CAST")
+    @Throws(IllegalStateException::class, IOException::class, UnsupportedOperationException::class, ClientException::class, ServerException::class)
+    fun webGetAHostSPreset(host: kotlin.String) : WebPreset {
+        val localVarResponse = webGetAHostSPresetWithHttpInfo(host = host)
+
+        return when (localVarResponse.responseType) {
+            ResponseType.Success -> (localVarResponse as Success<*>).data as WebPreset
+            ResponseType.Informational -> throw UnsupportedOperationException("Client does not support Informational responses.")
+            ResponseType.Redirection -> throw UnsupportedOperationException("Client does not support Redirection responses.")
+            ResponseType.ClientError -> {
+                val localVarError = localVarResponse as ClientError<*>
+                throw ClientException("Client error : ${localVarError.statusCode} ${localVarError.message.orEmpty()}", localVarError.statusCode, localVarResponse)
+            }
+            ResponseType.ServerError -> {
+                val localVarError = localVarResponse as ServerError<*>
+                throw ServerException("Server error : ${localVarError.statusCode} ${localVarError.message.orEmpty()} ${localVarError.body}", localVarError.statusCode, localVarResponse)
+            }
+        }
+    }
+
+    /**
+     * Get a host&#39;s preset
+     * The engine, proxy tier and country we recommend for a host, what a request with them costs, and which settings are enforced there. Free: it fetches nothing.  A host without a preset answers 200 with &#x60;&#x60;mode: none&#x60;&#x60;.
+     * @param host Hostname, e.g. www.example.com.
+     * @return ApiResponse<WebPreset?>
+     * @throws IllegalStateException If the request is not correctly configured
+     * @throws IOException Rethrows the OkHttp execute method exception
+     */
+    @Suppress("UNCHECKED_CAST")
+    @Throws(IllegalStateException::class, IOException::class)
+    fun webGetAHostSPresetWithHttpInfo(host: kotlin.String) : ApiResponse<WebPreset?> {
+        val localVariableConfig = webGetAHostSPresetRequestConfig(host = host)
+
+        return request<Unit, WebPreset>(
+            localVariableConfig
+        )
+    }
+
+    /**
+     * To obtain the request config of the operation webGetAHostSPreset
+     *
+     * @param host Hostname, e.g. www.example.com.
+     * @return RequestConfig
+     */
+    fun webGetAHostSPresetRequestConfig(host: kotlin.String) : RequestConfig<Unit> {
+        val localVariableBody = null
+        val localVariableQuery: MultiValueMap = mutableMapOf()
+        val localVariableHeaders: MutableMap<String, String> = mutableMapOf()
+        localVariableHeaders["Accept"] = "application/json"
+
+        return RequestConfig(
+            method = RequestMethod.GET,
+            path = "/v1/web/presets/{host}".replace("{"+"host"+"}", encodeURIComponent(host.toString())),
+            query = localVariableQuery,
+            headers = localVariableHeaders,
+            requiresAuthentication = true,
+            body = localVariableBody
+        )
+    }
+
+    /**
      * Poll an auto-unblock discovery job
      * Return the status + progress narration for an auto-unblock job.  Polled by the playground loader. &#x60;&#x60;job_id&#x60;&#x60; is an unguessable UUID handed out in the &#x60;&#x60;202 unblocking&#x60;&#x60; envelope and acts as a capability token, so any authenticated caller holding it can read the job (this is what lets several users share one discovery run&#39;s loader).
      * @param jobId 
@@ -343,7 +415,7 @@ class WebApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory = A
 
     /**
      * Scrape a URL
-     * Scrape a URL and return its content.  Callers pick their own request parameters (engine, proxy tier, country, JS rendering, …). When a host has a per-origin override, its access settings (engine chain, proxy tier/type/country, warm-up, injected headers) are used instead of the caller&#39;s, and the response&#39;s &#x60;&#x60;X-Proxy-Tier-Effective&#x60;&#x60; header names the tier billed; output settings (&#x60;&#x60;render_js&#x60;&#x60;, &#x60;&#x60;wait_for&#x60;&#x60;, &#x60;&#x60;js_scenario&#x60;&#x60;, &#x60;&#x60;format&#x60;&#x60;, …) stay the caller&#39;s. A blocked target returns 422 &#x60;&#x60;blocking_page_detected&#x60;&#x60; at once, with &#x60;&#x60;block_kind&#x60;&#x60;, &#x60;&#x60;vendor&#x60;&#x60; and, for a CAPTCHA wall, the gating &#x60;&#x60;captcha&#x60;&#x60;. Repeated blocks on a host with no override start a background search for a working configuration, reported as &#x60;&#x60;unblock&#x60;&#x60; / &#x60;&#x60;X-Unblock&#x60;&#x60; (&#x60;&#x60;discovering&#x60;&#x60; | &#x60;&#x60;cooldown&#x60;&#x60; | &#x60;&#x60;none&#x60;&#x60;); once found it applies to later requests automatically.  The same request failing again and again can return 429 with Retry-After. Other URLs and changed request options (including credentials) are not affected, and validation errors do not count.  A plain &#x60;&#x60;google.com/search&#x60;&#x60; URL is answered by the Google Search API: same request shape, same response shape, billed at what it actually cost.
+     * Scrape a URL and return its content.  Some hosts have a preset: the engine, proxy tier and country that work best there. A parameter you set yourself wins over a recommended preset; an enforced preset always applies. &#x60;&#x60;preset&#x60;&#x60; in the request changes this (&#x60;&#x60;auto&#x60;&#x60; | &#x60;&#x60;prefer&#x60;&#x60; | &#x60;&#x60;off&#x60;&#x60;), and &#x60;&#x60;preset&#x60;&#x60; in the response says what was used, which of your parameters were ignored, and what we recommend. With &#x60;&#x60;raw_content&#x60;&#x60; the same is in the &#x60;&#x60;X-Preset-*&#x60;&#x60; headers.  The URL is fetched as you send it. &#x60;&#x60;requested_url&#x60;&#x60;, &#x60;&#x60;initial_status_code&#x60;&#x60; and &#x60;&#x60;redirects&#x60;&#x60; report the redirects that were followed.  A blocked target returns 422 &#x60;&#x60;blocking_page_detected&#x60;&#x60; at once, with &#x60;&#x60;block_kind&#x60;&#x60;, &#x60;&#x60;vendor&#x60;&#x60; and, for a CAPTCHA wall, the gating &#x60;&#x60;captcha&#x60;&#x60;. Repeated blocks on a host with no preset start a background search for a working configuration, reported as &#x60;&#x60;unblock&#x60;&#x60; / &#x60;&#x60;X-Unblock&#x60;&#x60; (&#x60;&#x60;discovering&#x60;&#x60; | &#x60;&#x60;cooldown&#x60;&#x60; | &#x60;&#x60;none&#x60;&#x60;); once found it applies to later requests automatically.  The same request failing again and again can return 429 with Retry-After. Other URLs and changed request options (including credentials) are not affected, and validation errors do not count.  A plain &#x60;&#x60;google.com/search&#x60;&#x60; URL is answered by the Google Search API: same request shape, same response shape, billed at what it actually cost.
      * @param webScrapeRequest 
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
@@ -381,7 +453,7 @@ class WebApi(basePath: kotlin.String = defaultBasePath, client: Call.Factory = A
 
     /**
      * Scrape a URL
-     * Scrape a URL and return its content.  Callers pick their own request parameters (engine, proxy tier, country, JS rendering, …). When a host has a per-origin override, its access settings (engine chain, proxy tier/type/country, warm-up, injected headers) are used instead of the caller&#39;s, and the response&#39;s &#x60;&#x60;X-Proxy-Tier-Effective&#x60;&#x60; header names the tier billed; output settings (&#x60;&#x60;render_js&#x60;&#x60;, &#x60;&#x60;wait_for&#x60;&#x60;, &#x60;&#x60;js_scenario&#x60;&#x60;, &#x60;&#x60;format&#x60;&#x60;, …) stay the caller&#39;s. A blocked target returns 422 &#x60;&#x60;blocking_page_detected&#x60;&#x60; at once, with &#x60;&#x60;block_kind&#x60;&#x60;, &#x60;&#x60;vendor&#x60;&#x60; and, for a CAPTCHA wall, the gating &#x60;&#x60;captcha&#x60;&#x60;. Repeated blocks on a host with no override start a background search for a working configuration, reported as &#x60;&#x60;unblock&#x60;&#x60; / &#x60;&#x60;X-Unblock&#x60;&#x60; (&#x60;&#x60;discovering&#x60;&#x60; | &#x60;&#x60;cooldown&#x60;&#x60; | &#x60;&#x60;none&#x60;&#x60;); once found it applies to later requests automatically.  The same request failing again and again can return 429 with Retry-After. Other URLs and changed request options (including credentials) are not affected, and validation errors do not count.  A plain &#x60;&#x60;google.com/search&#x60;&#x60; URL is answered by the Google Search API: same request shape, same response shape, billed at what it actually cost.
+     * Scrape a URL and return its content.  Some hosts have a preset: the engine, proxy tier and country that work best there. A parameter you set yourself wins over a recommended preset; an enforced preset always applies. &#x60;&#x60;preset&#x60;&#x60; in the request changes this (&#x60;&#x60;auto&#x60;&#x60; | &#x60;&#x60;prefer&#x60;&#x60; | &#x60;&#x60;off&#x60;&#x60;), and &#x60;&#x60;preset&#x60;&#x60; in the response says what was used, which of your parameters were ignored, and what we recommend. With &#x60;&#x60;raw_content&#x60;&#x60; the same is in the &#x60;&#x60;X-Preset-*&#x60;&#x60; headers.  The URL is fetched as you send it. &#x60;&#x60;requested_url&#x60;&#x60;, &#x60;&#x60;initial_status_code&#x60;&#x60; and &#x60;&#x60;redirects&#x60;&#x60; report the redirects that were followed.  A blocked target returns 422 &#x60;&#x60;blocking_page_detected&#x60;&#x60; at once, with &#x60;&#x60;block_kind&#x60;&#x60;, &#x60;&#x60;vendor&#x60;&#x60; and, for a CAPTCHA wall, the gating &#x60;&#x60;captcha&#x60;&#x60;. Repeated blocks on a host with no preset start a background search for a working configuration, reported as &#x60;&#x60;unblock&#x60;&#x60; / &#x60;&#x60;X-Unblock&#x60;&#x60; (&#x60;&#x60;discovering&#x60;&#x60; | &#x60;&#x60;cooldown&#x60;&#x60; | &#x60;&#x60;none&#x60;&#x60;); once found it applies to later requests automatically.  The same request failing again and again can return 429 with Retry-After. Other URLs and changed request options (including credentials) are not affected, and validation errors do not count.  A plain &#x60;&#x60;google.com/search&#x60;&#x60; URL is answered by the Google Search API: same request shape, same response shape, billed at what it actually cost.
      * @param webScrapeRequest 
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)

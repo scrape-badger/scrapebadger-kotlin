@@ -226,6 +226,8 @@ docs/WallapopApi.md
 docs/WalmartApi.md
 docs/WebApi.md
 docs/WebDetectRequest.md
+docs/WebPreset.md
+docs/WebPresetSettings.md
 docs/WebScrapeRequest.md
 docs/WebhookCreate.md
 docs/WebhookDeliveries.md
@@ -504,6 +506,8 @@ src/main/kotlin/com/scrapebadger/client/models/VintedStatus.kt
 src/main/kotlin/com/scrapebadger/client/models/VintedUserProfile.kt
 src/main/kotlin/com/scrapebadger/client/models/VintedUserSummary.kt
 src/main/kotlin/com/scrapebadger/client/models/WebDetectRequest.kt
+src/main/kotlin/com/scrapebadger/client/models/WebPreset.kt
+src/main/kotlin/com/scrapebadger/client/models/WebPresetSettings.kt
 src/main/kotlin/com/scrapebadger/client/models/WebScrapeRequest.kt
 src/main/kotlin/com/scrapebadger/client/models/WebhookCreate.kt
 src/main/kotlin/com/scrapebadger/client/models/WebhookDeliveries.kt
@@ -755,6 +759,8 @@ src/test/kotlin/com/scrapebadger/client/models/VintedStatusTest.kt
 src/test/kotlin/com/scrapebadger/client/models/VintedUserProfileTest.kt
 src/test/kotlin/com/scrapebadger/client/models/VintedUserSummaryTest.kt
 src/test/kotlin/com/scrapebadger/client/models/WebDetectRequestTest.kt
+src/test/kotlin/com/scrapebadger/client/models/WebPresetSettingsTest.kt
+src/test/kotlin/com/scrapebadger/client/models/WebPresetTest.kt
 src/test/kotlin/com/scrapebadger/client/models/WebScrapeRequestTest.kt
 src/test/kotlin/com/scrapebadger/client/models/WebhookCreateTest.kt
 src/test/kotlin/com/scrapebadger/client/models/WebhookDeliveriesTest.kt

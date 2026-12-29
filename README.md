@@ -715,6 +715,7 @@ All URIs are relative to *https://scrapebadger.com*
 | *WalmartApi* | [**walmartWalmartScraperHealthCheckHead**](docs/WalmartApi.md#walmartwalmartscraperhealthcheckhead) | **HEAD** /v1/walmart/health | Walmart scraper health check |
 | *WebApi* | [**webDetectAntiBotAndCaptchaSystems**](docs/WebApi.md#webdetectantibotandcaptchasystems) | **POST** /v1/web/detect | Detect anti-bot and CAPTCHA systems |
 | *WebApi* | [**webExtractStructuredData**](docs/WebApi.md#webextractstructureddata) | **POST** /v1/web/extract | Extract structured data |
+| *WebApi* | [**webGetAHostSPreset**](docs/WebApi.md#webgetahostspreset) | **GET** /v1/web/presets/{host} | Get a host's preset |
 | *WebApi* | [**webPollAnAutoUnblockDiscoveryJob**](docs/WebApi.md#webpollanautounblockdiscoveryjob) | **GET** /v1/web/unblock/{job_id} | Poll an auto-unblock discovery job |
 | *WebApi* | [**webScrapeAUrl**](docs/WebApi.md#webscrapeaurl) | **POST** /v1/web/scrape | Scrape a URL |
 | *WebApi* | [**webTakeAScreenshot**](docs/WebApi.md#webtakeascreenshot) | **POST** /v1/web/screenshot | Take a screenshot |
@@ -964,6 +965,8 @@ All URIs are relative to *https://scrapebadger.com*
  - [com.scrapebadger.client.models.VintedUserProfile](docs/VintedUserProfile.md)
  - [com.scrapebadger.client.models.VintedUserSummary](docs/VintedUserSummary.md)
  - [com.scrapebadger.client.models.WebDetectRequest](docs/WebDetectRequest.md)
+ - [com.scrapebadger.client.models.WebPreset](docs/WebPreset.md)
+ - [com.scrapebadger.client.models.WebPresetSettings](docs/WebPresetSettings.md)
  - [com.scrapebadger.client.models.WebScrapeRequest](docs/WebScrapeRequest.md)
  - [com.scrapebadger.client.models.WebhookCreate](docs/WebhookCreate.md)
  - [com.scrapebadger.client.models.WebhookDeliveries](docs/WebhookDeliveries.md)

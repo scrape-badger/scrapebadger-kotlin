@@ -73,7 +73,7 @@ class WebScrapeRequestTest : ShouldSpec() {
             //modelInstance.format shouldBe ("TODO")
         }
 
-        // to test the property `renderJs` - Force JavaScript rendering. Default: false.
+        // to test the property `renderJs` - Render the page in a browser. Default: false.
         should("test renderJs") {
             // uncomment below to test the property
             //modelInstance.renderJs shouldBe ("TODO")
@@ -121,7 +121,7 @@ class WebScrapeRequestTest : ShouldSpec() {
             //modelInstance.retryOnBlock shouldBe ("TODO")
         }
 
-        // to test the property `country` - ISO 3166-1 alpha-2 country code for the proxy exit; the request goes out from an IP in that country (default US). Any alpha-2 code is accepted, with no allow-list. Targeting is country-level, not city-level. If no exit is available in that country the scrape fails (HTTP 200, success=false, error=fetch_failed) and is not billed; it never falls back to another country. A per-host override that pins a country takes precedence. Measured coverage per proxy tier: https://docs.scrapebadger.com/web-scraping/proxy-countries
+        // to test the property `country` - ISO 3166-1 alpha-2 country code for the proxy exit; the request goes out from an IP in that country (default US). Any alpha-2 code is accepted, with no allow-list. Targeting is country-level, not city-level. If no exit is available in that country the scrape fails (HTTP 200, success=false, error=fetch_failed) and is not billed; it never falls back to another country. A host whose preset enforces a country keeps it; the response's preset.used.country is the country used. Measured coverage per proxy tier: https://docs.scrapebadger.com/web-scraping/proxy-countries
         should("test country") {
             // uncomment below to test the property
             //modelInstance.country shouldBe ("TODO")
@@ -173,6 +173,30 @@ class WebScrapeRequestTest : ShouldSpec() {
         should("test aiPrompt") {
             // uncomment below to test the property
             //modelInstance.aiPrompt shouldBe ("TODO")
+        }
+
+        // to test the property `waitUntil` - Browser rendering only (set render_js: true): the page event to wait for before reading the page. networkidle waits until the page has made no network request for 500 ms, for pages that load their content late; it is the slowest. Default: domcontentloaded.
+        should("test waitUntil") {
+            // uncomment below to test the property
+            //modelInstance.waitUntil shouldBe ("TODO")
+        }
+
+        // to test the property `followRedirects` - false returns the target's first answer (a 301 or 302 with its Location header) instead of following it. It is always an HTTP fetch, so it cannot be combined with render_js or other browser options. Default: true.
+        should("test followRedirects") {
+            // uncomment below to test the property
+            //modelInstance.followRedirects shouldBe ("TODO")
+        }
+
+        // to test the property `blockDetection` - false returns whatever the target answered, including a page that looks blocked or empty, as a normal billed result. Use it for a site whose real pages are mistaken for a block. Default: true.
+        should("test blockDetection") {
+            // uncomment below to test the property
+            //modelInstance.blockDetection shouldBe ("TODO")
+        }
+
+        // to test the property `preset` - How to use the host's preset, the settings we found to work best there (GET /v1/web/presets/{host} shows them). auto: parameters you set to something other than their default win, the preset fills in the rest. prefer: the preset wins over your engine, render_js, proxy_tier, country and headers. off: only your own parameters. On a host whose preset is enforced the enforced settings always apply; the response's preset.ignored lists the parameters that were not used. Default: auto.
+        should("test preset") {
+            // uncomment below to test the property
+            //modelInstance.preset shouldBe ("TODO")
         }
 
     }

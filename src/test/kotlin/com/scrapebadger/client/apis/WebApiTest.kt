@@ -24,6 +24,7 @@ import com.scrapebadger.client.models.ExtractRequest
 import com.scrapebadger.client.models.HTTPValidationError
 import com.scrapebadger.client.models.ScreenshotRequest
 import com.scrapebadger.client.models.WebDetectRequest
+import com.scrapebadger.client.models.WebPreset
 import com.scrapebadger.client.models.WebScrapeRequest
 
 class WebApiTest : ShouldSpec() {
@@ -58,6 +59,14 @@ class WebApiTest : ShouldSpec() {
             //val callbackUrl : java.net.URI = callbackUrl_example // java.net.URI | Query form of `X-Callback-URL` (URL-encode it). Implies async; on its own the answer is an immediate `202` (wait 0). Not sent to the scraper.
             //val idempotencyKey2 : kotlin.String = idempotencyKey_example // kotlin.String | Query form of `Idempotency-Key`. Not sent to the scraper.
             //val result : kotlin.Any = apiInstance.webExtractStructuredData(extractRequest, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2)
+            //result shouldBe ("TODO")
+        }
+
+        // to test webGetAHostSPreset
+        should("test webGetAHostSPreset") {
+            // uncomment below to test webGetAHostSPreset
+            //val host : kotlin.String = host_example // kotlin.String | Hostname, e.g. www.example.com.
+            //val result : WebPreset = apiInstance.webGetAHostSPreset(host)
             //result shouldBe ("TODO")
         }
 

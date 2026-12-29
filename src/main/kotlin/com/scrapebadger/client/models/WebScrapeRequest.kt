@@ -30,7 +30,7 @@ import com.squareup.moshi.JsonClass
  * @param evalJs JavaScript evaluated in the loaded page after navigation and waits; its return value replaces the page HTML in content. Browser engines only. Blocking is judged on the page as the script left it (a challenge page is a 422 blocking_page_detected); with wait_for set it runs only once the selector appeared; one that does not finish in the time the render has left fails with 422 eval_js_timeout. Nothing is charged for any of these. Use it to read what the HTML does not carry, e.g. document.cookie (non-HttpOnly cookies only, and anti-bot cookies are bound to the IP and TLS fingerprint that minted them).
  * @param engine Scraping engine tier to use. Default: auto.
  * @param format Output format for the scraped content. Default: html.
- * @param renderJs Force JavaScript rendering. Default: false.
+ * @param renderJs Render the page in a browser. Default: false.
  * @param waitFor CSS selector or XPath to wait for before extracting.
  * @param waitTimeout Max wait time in ms for wait_for selector. Default: 30000.
  * @param waitAfterLoad Additional ms to wait after page load.
@@ -38,7 +38,7 @@ import com.squareup.moshi.JsonClass
  * @param sessionId Your name for a browsing session: requests with the same session_id share one exit IP, fingerprint, cookies and browser storage. Scoped to your API key; lasts 30 minutes after its last successful request; a blocked IP moves the session to a new one.
  * @param retryCount Max retry attempts on blocking detection. Default: 3.
  * @param retryOnBlock Auto-retry on blocking page detection. Default: true.
- * @param country ISO 3166-1 alpha-2 country code for the proxy exit; the request goes out from an IP in that country (default US). Any alpha-2 code is accepted, with no allow-list. Targeting is country-level, not city-level. If no exit is available in that country the scrape fails (HTTP 200, success=false, error=fetch_failed) and is not billed; it never falls back to another country. A per-host override that pins a country takes precedence. Measured coverage per proxy tier: https://docs.scrapebadger.com/web-scraping/proxy-countries
+ * @param country ISO 3166-1 alpha-2 country code for the proxy exit; the request goes out from an IP in that country (default US). Any alpha-2 code is accepted, with no allow-list. Targeting is country-level, not city-level. If no exit is available in that country the scrape fails (HTTP 200, success=false, error=fetch_failed) and is not billed; it never falls back to another country. A host whose preset enforces a country keeps it; the response's preset.used.country is the country used. Measured coverage per proxy tier: https://docs.scrapebadger.com/web-scraping/proxy-countries
  * @param customHeaders Additional HTTP headers for the target request.
  * @param screenshot Capture a full-page PNG screenshot. Default: false.
  * @param video Record browser session as animated GIF. No extra charge. Default: false.
@@ -47,6 +47,10 @@ import com.squareup.moshi.JsonClass
  * @param maxCost Maximum credits budget for this request.
  * @param aiExtract Run AI extraction on scraped content. Default: false.
  * @param aiPrompt Natural language instruction for AI extraction.
+ * @param waitUntil Browser rendering only (set render_js: true): the page event to wait for before reading the page. networkidle waits until the page has made no network request for 500 ms, for pages that load their content late; it is the slowest. Default: domcontentloaded.
+ * @param followRedirects false returns the target's first answer (a 301 or 302 with its Location header) instead of following it. It is always an HTTP fetch, so it cannot be combined with render_js or other browser options. Default: true.
+ * @param blockDetection false returns whatever the target answered, including a page that looks blocked or empty, as a normal billed result. Use it for a site whose real pages are mistaken for a block. Default: true.
+ * @param preset How to use the host's preset, the settings we found to work best there (GET /v1/web/presets/{host} shows them). auto: parameters you set to something other than their default win, the preset fills in the rest. prefer: the preset wins over your engine, render_js, proxy_tier, country and headers. off: only your own parameters. On a host whose preset is enforced the enforced settings always apply; the response's preset.ignored lists the parameters that were not used. Default: auto.
  */
 
 
@@ -84,7 +88,7 @@ data class WebScrapeRequest (
     @Json(name = "format")
     val format: WebScrapeRequest.Format? = null,
 
-    /* Force JavaScript rendering. Default: false. */
+    /* Render the page in a browser. Default: false. */
     @Json(name = "render_js")
     val renderJs: kotlin.Boolean? = false,
 
@@ -116,7 +120,7 @@ data class WebScrapeRequest (
     @Json(name = "retry_on_block")
     val retryOnBlock: kotlin.Boolean? = true,
 
-    /* ISO 3166-1 alpha-2 country code for the proxy exit; the request goes out from an IP in that country (default US). Any alpha-2 code is accepted, with no allow-list. Targeting is country-level, not city-level. If no exit is available in that country the scrape fails (HTTP 200, success=false, error=fetch_failed) and is not billed; it never falls back to another country. A per-host override that pins a country takes precedence. Measured coverage per proxy tier: https://docs.scrapebadger.com/web-scraping/proxy-countries */
+    /* ISO 3166-1 alpha-2 country code for the proxy exit; the request goes out from an IP in that country (default US). Any alpha-2 code is accepted, with no allow-list. Targeting is country-level, not city-level. If no exit is available in that country the scrape fails (HTTP 200, success=false, error=fetch_failed) and is not billed; it never falls back to another country. A host whose preset enforces a country keeps it; the response's preset.used.country is the country used. Measured coverage per proxy tier: https://docs.scrapebadger.com/web-scraping/proxy-countries */
     @Json(name = "country")
     val country: kotlin.String? = null,
 
@@ -150,7 +154,23 @@ data class WebScrapeRequest (
 
     /* Natural language instruction for AI extraction. */
     @Json(name = "ai_prompt")
-    val aiPrompt: kotlin.String? = null
+    val aiPrompt: kotlin.String? = null,
+
+    /* Browser rendering only (set render_js: true): the page event to wait for before reading the page. networkidle waits until the page has made no network request for 500 ms, for pages that load their content late; it is the slowest. Default: domcontentloaded. */
+    @Json(name = "wait_until")
+    val waitUntil: WebScrapeRequest.WaitUntil? = null,
+
+    /* false returns the target's first answer (a 301 or 302 with its Location header) instead of following it. It is always an HTTP fetch, so it cannot be combined with render_js or other browser options. Default: true. */
+    @Json(name = "follow_redirects")
+    val followRedirects: kotlin.Boolean? = true,
+
+    /* false returns whatever the target answered, including a page that looks blocked or empty, as a normal billed result. Use it for a site whose real pages are mistaken for a block. Default: true. */
+    @Json(name = "block_detection")
+    val blockDetection: kotlin.Boolean? = true,
+
+    /* How to use the host's preset, the settings we found to work best there (GET /v1/web/presets/{host} shows them). auto: parameters you set to something other than their default win, the preset fills in the rest. prefer: the preset wins over your engine, render_js, proxy_tier, country and headers. off: only your own parameters. On a host whose preset is enforced the enforced settings always apply; the response's preset.ignored lists the parameters that were not used. Default: auto. */
+    @Json(name = "preset")
+    val preset: WebScrapeRequest.Preset? = Preset.auto
 
 ) {
 
@@ -200,6 +220,29 @@ data class WebScrapeRequest (
         @Json(name = "html") html("html"),
         @Json(name = "markdown") markdown("markdown"),
         @Json(name = "text") text("text");
+    }
+    /**
+     * Browser rendering only (set render_js: true): the page event to wait for before reading the page. networkidle waits until the page has made no network request for 500 ms, for pages that load their content late; it is the slowest. Default: domcontentloaded.
+     *
+     * Values: commit,domcontentloaded,load,networkidle
+     */
+    @JsonClass(generateAdapter = false)
+    enum class WaitUntil(val value: kotlin.String) {
+        @Json(name = "commit") commit("commit"),
+        @Json(name = "domcontentloaded") domcontentloaded("domcontentloaded"),
+        @Json(name = "load") load("load"),
+        @Json(name = "networkidle") networkidle("networkidle");
+    }
+    /**
+     * How to use the host's preset, the settings we found to work best there (GET /v1/web/presets/{host} shows them). auto: parameters you set to something other than their default win, the preset fills in the rest. prefer: the preset wins over your engine, render_js, proxy_tier, country and headers. off: only your own parameters. On a host whose preset is enforced the enforced settings always apply; the response's preset.ignored lists the parameters that were not used. Default: auto.
+     *
+     * Values: auto,prefer,off
+     */
+    @JsonClass(generateAdapter = false)
+    enum class Preset(val value: kotlin.String) {
+        @Json(name = "auto") auto("auto"),
+        @Json(name = "prefer") prefer("prefer"),
+        @Json(name = "off") off("off");
     }
 
 }
