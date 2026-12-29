@@ -294,6 +294,9 @@ All URIs are relative to *https://scrapebadger.com*
 | *GeminiApi* | [**geminiMeasureABrandSVisibilityInAGeminiAnswerPost**](docs/GeminiApi.md#geminimeasureabrandsvisibilityinageminianswerpost) | **POST** /v1/gemini/brand-visibility | Measure a brand's visibility in a Gemini answer (POST) |
 | *GitHubApi* | [**githubGetProfile**](docs/GitHubApi.md#githubgetprofile) | **GET** /v1/github/profiles/{username} | Get profile |
 | *GitHubApi* | [**githubGetRepository**](docs/GitHubApi.md#githubgetrepository) | **GET** /v1/github/repositories/{owner}/{repo} | Get repository |
+| *GoogleApi* | [**googleFlightBookingOptions**](docs/GoogleApi.md#googleflightbookingoptions) | **GET** /v1/google/flights/booking_options | Flight booking options |
+| *GoogleApi* | [**googleGetAnAd**](docs/GoogleApi.md#googlegetanad) | **GET** /v1/google/ads/creative | Get an ad |
+| *GoogleApi* | [**googleGetAnAdvertiser**](docs/GoogleApi.md#googlegetanadvertiser) | **GET** /v1/google/ads/advertiser | Get an advertiser |
 | *GoogleApi* | [**googleGetAuthorCitationsPerYearChart**](docs/GoogleApi.md#googlegetauthorcitationsperyearchart) | **GET** /v1/google/scholar/author/citation | Get author citations-per-year chart |
 | *GoogleApi* | [**googleGetBusinessPosts**](docs/GoogleApi.md#googlegetbusinessposts) | **GET** /v1/google/maps/posts | Get business posts |
 | *GoogleApi* | [**googleGetCitationFormatsForAScholarPaper**](docs/GoogleApi.md#googlegetcitationformatsforascholarpaper) | **GET** /v1/google/scholar/cite | Get citation formats for a Scholar paper |
@@ -322,17 +325,21 @@ All URIs are relative to *https://scrapebadger.com*
 | *GoogleApi* | [**googlePatentDetails**](docs/GoogleApi.md#googlepatentdetails) | **GET** /v1/google/patents/detail | Patent details |
 | *GoogleApi* | [**googleRelatedTopicsQueries**](docs/GoogleApi.md#googlerelatedtopicsqueries) | **GET** /v1/google/trends/related | Related topics & queries |
 | *GoogleApi* | [**googleResolve**](docs/GoogleApi.md#googleresolve) | **POST** /v1/google/resolve | Resolve |
+| *GoogleApi* | [**googleSearchAds**](docs/GoogleApi.md#googlesearchads) | **GET** /v1/google/ads/search | Search ads |
+| *GoogleApi* | [**googleSearchAdvertisers**](docs/GoogleApi.md#googlesearchadvertisers) | **GET** /v1/google/ads/advertisers | Search advertisers |
 | *GoogleApi* | [**googleSearchGoogleImages**](docs/GoogleApi.md#googlesearchgoogleimages) | **GET** /v1/google/images/search | Search Google Images |
 | *GoogleApi* | [**googleSearchGoogleJobs**](docs/GoogleApi.md#googlesearchgooglejobs) | **GET** /v1/google/jobs/search | Search Google Jobs |
 | *GoogleApi* | [**googleSearchGoogleMapsPlaces**](docs/GoogleApi.md#googlesearchgooglemapsplaces) | **GET** /v1/google/maps/search | Search Google Maps places |
 | *GoogleApi* | [**googleSearchGoogleNews**](docs/GoogleApi.md#googlesearchgooglenews) | **GET** /v1/google/news/search | Search Google News |
 | *GoogleApi* | [**googleSearchGoogleScholar**](docs/GoogleApi.md#googlesearchgooglescholar) | **GET** /v1/google/scholar/search | Search Google Scholar |
+| *GoogleApi* | [**googleSearchGoogleTrends**](docs/GoogleApi.md#googlesearchgoogletrends) | **GET** /v1/google/trends/search | Search Google Trends |
 | *GoogleApi* | [**googleSearchGoogleVideos**](docs/GoogleApi.md#googlesearchgooglevideos) | **GET** /v1/google/videos/search | Search Google Videos |
 | *GoogleApi* | [**googleSearchHotels**](docs/GoogleApi.md#googlesearchhotels) | **GET** /v1/google/hotels/search | Search hotels |
 | *GoogleApi* | [**googleSearchPatents**](docs/GoogleApi.md#googlesearchpatents) | **GET** /v1/google/patents/search | Search patents |
 | *GoogleApi* | [**googleSearchProducts**](docs/GoogleApi.md#googlesearchproducts) | **GET** /v1/google/shopping/search | Search products |
 | *GoogleApi* | [**googleSearchScholarAuthorProfiles**](docs/GoogleApi.md#googlesearchscholarauthorprofiles) | **GET** /v1/google/scholar/profiles | Search Scholar author profiles |
 | *GoogleApi* | [**googleTrendingNews**](docs/GoogleApi.md#googletrendingnews) | **GET** /v1/google/news/trending | Trending news |
+| *GoogleApi* | [**googleTrendingNow**](docs/GoogleApi.md#googletrendingnow) | **GET** /v1/google/trends/trending-now | Trending now |
 | *GoogleApi* | [**googleTrendingSearches**](docs/GoogleApi.md#googletrendingsearches) | **GET** /v1/google/trends/trending | Trending searches |
 | *GoogleApi* | [**googleTrendsTopicAutocomplete**](docs/GoogleApi.md#googletrendstopicautocomplete) | **GET** /v1/google/trends/autocomplete | Trends topic autocomplete |
 | *GooglePlayApi* | [**googlePlayBrowseACategory**](docs/GooglePlayApi.md#googleplaybrowseacategory) | **GET** /v1/google-play/categories/{category_id} | Browse a category |
@@ -607,19 +614,29 @@ All URIs are relative to *https://scrapebadger.com*
 | *TwitterApi* | [**twitterCreateStreamMonitor**](docs/TwitterApi.md#twittercreatestreammonitor) | **POST** /v1/twitter/stream/monitors | Create stream monitor |
 | *TwitterApi* | [**twitterDeleteFilterRule**](docs/TwitterApi.md#twitterdeletefilterrule) | **DELETE** /v1/twitter/stream/filter-rules/{rule_id} | Delete filter rule |
 | *TwitterApi* | [**twitterDeleteStreamMonitor**](docs/TwitterApi.md#twitterdeletestreammonitor) | **DELETE** /v1/twitter/stream/monitors/{monitor_id} | Delete stream monitor |
+| *TwitterApi* | [**twitterGetAboutThisAccount**](docs/TwitterApi.md#twittergetaboutthisaccount) | **GET** /v1/twitter/users/{username}/about | Get about this account |
 | *TwitterApi* | [**twitterGetArticleById**](docs/TwitterApi.md#twittergetarticlebyid) | **GET** /v1/twitter/tweets/article/{article_id} | Get article by ID |
 | *TwitterApi* | [**twitterGetBroadcastDetails**](docs/TwitterApi.md#twittergetbroadcastdetails) | **GET** /v1/twitter/spaces/broadcast/{broadcast_id} | Get broadcast details |
 | *TwitterApi* | [**twitterGetCommunityDetails**](docs/TwitterApi.md#twittergetcommunitydetails) | **GET** /v1/twitter/communities/{community_id} | Get community details |
+| *TwitterApi* | [**twitterGetCommunityMembers**](docs/TwitterApi.md#twittergetcommunitymembers) | **GET** /v1/twitter/communities/{community_id}/members | Get community members |
+| *TwitterApi* | [**twitterGetCommunityModerators**](docs/TwitterApi.md#twittergetcommunitymoderators) | **GET** /v1/twitter/communities/{community_id}/moderators | Get community moderators |
 | *TwitterApi* | [**twitterGetCommunityNotes**](docs/TwitterApi.md#twittergetcommunitynotes) | **GET** /v1/twitter/tweets/tweet/{tweet_id}/community_notes | Get community notes |
 | *TwitterApi* | [**twitterGetCommunityTweets**](docs/TwitterApi.md#twittergetcommunitytweets) | **GET** /v1/twitter/communities/{community_id}/tweets | Get community tweets |
 | *TwitterApi* | [**twitterGetFilterRule**](docs/TwitterApi.md#twittergetfilterrule) | **GET** /v1/twitter/stream/filter-rules/{rule_id} | Get filter rule |
 | *TwitterApi* | [**twitterGetFilterRulePerPollRates**](docs/TwitterApi.md#twittergetfilterruleperpollrates) | **GET** /v1/twitter/stream/filter-rules-pricing | Get filter rule per-poll rates |
+| *TwitterApi* | [**twitterGetFollowerIds**](docs/TwitterApi.md#twittergetfollowerids) | **GET** /v1/twitter/users/{username}/follower_ids | Get follower ids |
+| *TwitterApi* | [**twitterGetFollowingIds**](docs/TwitterApi.md#twittergetfollowingids) | **GET** /v1/twitter/users/{username}/following_ids | Get following ids |
+| *TwitterApi* | [**twitterGetLatestFollowers**](docs/TwitterApi.md#twittergetlatestfollowers) | **GET** /v1/twitter/users/{username}/latest_followers | Get latest followers |
+| *TwitterApi* | [**twitterGetLatestFollowing**](docs/TwitterApi.md#twittergetlatestfollowing) | **GET** /v1/twitter/users/{username}/latest_following | Get latest following |
 | *TwitterApi* | [**twitterGetListDetails**](docs/TwitterApi.md#twittergetlistdetails) | **GET** /v1/twitter/lists/{list_id}/detail | Get list details |
+| *TwitterApi* | [**twitterGetListMembers**](docs/TwitterApi.md#twittergetlistmembers) | **GET** /v1/twitter/lists/{list_id}/members | Get list members |
+| *TwitterApi* | [**twitterGetListSubscribers**](docs/TwitterApi.md#twittergetlistsubscribers) | **GET** /v1/twitter/lists/{list_id}/subscribers | Get list subscribers |
 | *TwitterApi* | [**twitterGetListTweets**](docs/TwitterApi.md#twittergetlisttweets) | **GET** /v1/twitter/lists/{list_id}/tweets | Get list tweets |
 | *TwitterApi* | [**twitterGetPlaceDetails**](docs/TwitterApi.md#twittergetplacedetails) | **GET** /v1/twitter/geo/places/{place_id} | Get place details |
 | *TwitterApi* | [**twitterGetSimilarTweets**](docs/TwitterApi.md#twittergetsimilartweets) | **GET** /v1/twitter/tweets/tweet/{tweet_id}/similar | Get similar tweets |
 | *TwitterApi* | [**twitterGetSpaceDetails**](docs/TwitterApi.md#twittergetspacedetails) | **GET** /v1/twitter/spaces/{space_id} | Get Space details |
 | *TwitterApi* | [**twitterGetStreamMonitor**](docs/TwitterApi.md#twittergetstreammonitor) | **GET** /v1/twitter/stream/monitors/{monitor_id} | Get stream monitor |
+| *TwitterApi* | [**twitterGetTrendLocations**](docs/TwitterApi.md#twittergettrendlocations) | **GET** /v1/twitter/trends/locations | Get trend locations |
 | *TwitterApi* | [**twitterGetTrendingTopics**](docs/TwitterApi.md#twittergettrendingtopics) | **GET** /v1/twitter/trends/ | Get trending topics |
 | *TwitterApi* | [**twitterGetTrendsByLocation**](docs/TwitterApi.md#twittergettrendsbylocation) | **GET** /v1/twitter/trends/place/{woeid} | Get trends by location |
 | *TwitterApi* | [**twitterGetTweetDetails**](docs/TwitterApi.md#twittergettweetdetails) | **GET** /v1/twitter/tweets/tweet/{tweet_id} | Get tweet details |
@@ -634,9 +651,11 @@ All URIs are relative to *https://scrapebadger.com*
 | *TwitterApi* | [**twitterGetUserByUsername**](docs/TwitterApi.md#twittergetuserbyusername) | **GET** /v1/twitter/users/{username}/by_username | Get user by username |
 | *TwitterApi* | [**twitterGetUserFollowers**](docs/TwitterApi.md#twittergetuserfollowers) | **GET** /v1/twitter/users/{username}/followers | Get user followers |
 | *TwitterApi* | [**twitterGetUserFollowing**](docs/TwitterApi.md#twittergetuserfollowing) | **GET** /v1/twitter/users/{username}/followings | Get user following |
+| *TwitterApi* | [**twitterGetUserHighlights**](docs/TwitterApi.md#twittergetuserhighlights) | **GET** /v1/twitter/users/{user_id}/highlights | Get user highlights |
 | *TwitterApi* | [**twitterGetUserMentions**](docs/TwitterApi.md#twittergetusermentions) | **GET** /v1/twitter/users/{username}/mentions | Get user mentions |
 | *TwitterApi* | [**twitterGetUserSubscriptions**](docs/TwitterApi.md#twittergetusersubscriptions) | **GET** /v1/twitter/users/{user_id}/subscriptions | Get user subscriptions |
 | *TwitterApi* | [**twitterGetUserTweets**](docs/TwitterApi.md#twittergetusertweets) | **GET** /v1/twitter/users/{username}/latest_tweets | Get user tweets |
+| *TwitterApi* | [**twitterGetVerifiedFollowers**](docs/TwitterApi.md#twittergetverifiedfollowers) | **GET** /v1/twitter/users/{user_id}/verified_followers | Get verified followers |
 | *TwitterApi* | [**twitterListBillingLogs**](docs/TwitterApi.md#twitterlistbillinglogs) | **GET** /v1/twitter/stream/billing-logs | List billing logs |
 | *TwitterApi* | [**twitterListDeliveryLogsForAFilterRule**](docs/TwitterApi.md#twitterlistdeliverylogsforafilterrule) | **GET** /v1/twitter/stream/filter-rules/{rule_id}/logs | List delivery logs for a filter rule |
 | *TwitterApi* | [**twitterListFilterRules**](docs/TwitterApi.md#twitterlistfilterrules) | **GET** /v1/twitter/stream/filter-rules | List filter rules |
@@ -646,8 +665,10 @@ All URIs are relative to *https://scrapebadger.com*
 | *TwitterApi* | [**twitterRemoveWebhookFromMonitor**](docs/TwitterApi.md#twitterremovewebhookfrommonitor) | **DELETE** /v1/twitter/stream/webhooks/{webhook_id} | Remove webhook from monitor |
 | *TwitterApi* | [**twitterSearchCommunities**](docs/TwitterApi.md#twittersearchcommunities) | **GET** /v1/twitter/communities/search | Search communities |
 | *TwitterApi* | [**twitterSearchListTweets**](docs/TwitterApi.md#twittersearchlisttweets) | **GET** /v1/twitter/lists/{list_id}/search_tweets | Search list tweets |
+| *TwitterApi* | [**twitterSearchLists**](docs/TwitterApi.md#twittersearchlists) | **GET** /v1/twitter/lists/search | Search lists |
 | *TwitterApi* | [**twitterSearchPlaces**](docs/TwitterApi.md#twittersearchplaces) | **GET** /v1/twitter/geo/search | Search places |
 | *TwitterApi* | [**twitterSearchTweetsAcrossCommunities**](docs/TwitterApi.md#twittersearchtweetsacrosscommunities) | **GET** /v1/twitter/communities/search_tweets | Search tweets across communities |
+| *TwitterApi* | [**twitterSearchTweetsInACommunity**](docs/TwitterApi.md#twittersearchtweetsinacommunity) | **GET** /v1/twitter/communities/{community_id}/search_tweets | Search tweets in a community |
 | *TwitterApi* | [**twitterSearchUsers**](docs/TwitterApi.md#twittersearchusers) | **GET** /v1/twitter/users/search_users | Search users |
 | *TwitterApi* | [**twitterTestWebhookDelivery**](docs/TwitterApi.md#twittertestwebhookdelivery) | **POST** /v1/twitter/stream/webhooks/test | Test webhook delivery |
 | *TwitterApi* | [**twitterTwitterScraperHealthCheck**](docs/TwitterApi.md#twittertwitterscraperhealthcheck) | **GET** /v1/twitter/health | Twitter scraper health check |

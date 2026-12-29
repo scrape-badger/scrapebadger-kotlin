@@ -1,5 +1,5 @@
 group 'com.scrapebadger'
-version '0.2.2'
+version '0.3.0'
 
 wrapper {
     gradleVersion = '8.7'
