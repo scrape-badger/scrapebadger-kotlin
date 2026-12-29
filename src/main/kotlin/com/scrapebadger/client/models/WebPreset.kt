@@ -29,6 +29,7 @@ import com.squareup.moshi.JsonClass
  * @param preset The recommended settings, or null when there is no preset.
  * @param successRate Share of recent requests with this preset that returned the page (0 to 1), or null when there were too few.
  * @param requests How many recent requests success_rate is over; 0 when it is null.
+ * @param rendering What a request that renders runs on instead, on a host whose preset is a plain request; null when nothing special is known.
  */
 
 
@@ -56,7 +57,11 @@ data class WebPreset (
 
     /* How many recent requests success_rate is over; 0 when it is null. */
     @Json(name = "requests")
-    val requests: kotlin.Long
+    val requests: kotlin.Long,
+
+    /* What a request that renders runs on instead, on a host whose preset is a plain request; null when nothing special is known. */
+    @Json(name = "rendering")
+    val rendering: WebPresetSettings? = null
 
 ) {
 

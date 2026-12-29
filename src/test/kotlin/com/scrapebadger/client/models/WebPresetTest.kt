@@ -62,5 +62,11 @@ class WebPresetTest : ShouldSpec() {
             //modelInstance.requests shouldBe ("TODO")
         }
 
+        // to test the property `rendering` - What a request that renders runs on instead, on a host whose preset is a plain request; null when nothing special is known.
+        should("test rendering") {
+            // uncomment below to test the property
+            //modelInstance.rendering shouldBe ("TODO")
+        }
+
     }
 }
