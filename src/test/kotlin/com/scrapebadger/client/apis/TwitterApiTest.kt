@@ -194,7 +194,7 @@ class TwitterApiTest : ShouldSpec() {
         should("test twitterGetCommunityMembers") {
             // uncomment below to test twitterGetCommunityMembers
             //val communityId : kotlin.String = communityId_example // kotlin.String | Numeric X community id.
-            //val count : kotlin.Long = 789 // kotlin.Long | Most results to return per page.
+            //val count : kotlin.Long = 789 // kotlin.Long | How many to ask for, 1-100. A page can hold more or fewer.
             //val cursor : kotlin.String = cursor_example // kotlin.String | `next_cursor` of the previous page.
             //val prefer : kotlin.String = respond-async, wait=25 // kotlin.String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
             //val xCallbackURL : java.net.URI = xCallbackURL_example // java.net.URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.
@@ -211,7 +211,7 @@ class TwitterApiTest : ShouldSpec() {
         should("test twitterGetCommunityModerators") {
             // uncomment below to test twitterGetCommunityModerators
             //val communityId : kotlin.String = communityId_example // kotlin.String | Numeric X community id.
-            //val count : kotlin.Long = 789 // kotlin.Long | Most results to return per page.
+            //val count : kotlin.Long = 789 // kotlin.Long | How many to ask for, 1-100. A page can hold more or fewer.
             //val cursor : kotlin.String = cursor_example // kotlin.String | `next_cursor` of the previous page.
             //val prefer : kotlin.String = respond-async, wait=25 // kotlin.String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
             //val xCallbackURL : java.net.URI = xCallbackURL_example // java.net.URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.
@@ -245,7 +245,7 @@ class TwitterApiTest : ShouldSpec() {
             //val communityId : kotlin.String = communityId_example // kotlin.String | 
             //val tweetType : kotlin.String = tweetType_example // kotlin.String | 
             //val cursor : kotlin.String = cursor_example // kotlin.String | 
-            //val count : kotlin.Long = 789 // kotlin.Long | Most items to return, 1-100.
+            //val count : kotlin.Long = 789 // kotlin.Long | How many to ask for, 1-100. A page can hold more or fewer.
             //val prefer : kotlin.String = respond-async, wait=25 // kotlin.String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
             //val xCallbackURL : java.net.URI = xCallbackURL_example // java.net.URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.
             //val idempotencyKey : kotlin.String = idempotencyKey_example // kotlin.String | 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call's current state (`Idempotent-Replayed: true`) without running or billing it again; on a different call it is `409 idempotency_key_reused`. Applies to async calls only; on a synchronous call it is ignored. Wins over `idempotency_key`.
@@ -612,7 +612,7 @@ class TwitterApiTest : ShouldSpec() {
             // uncomment below to test twitterGetUserArticles
             //val userId : kotlin.String = userId_example // kotlin.String | 
             //val cursor : kotlin.String = cursor_example // kotlin.String | 
-            //val count : kotlin.Long = 789 // kotlin.Long | Most items to return, 1-100.
+            //val count : kotlin.Long = 789 // kotlin.Long | How many to ask for, 1-100. A page can hold more or fewer.
             //val prefer : kotlin.String = respond-async, wait=25 // kotlin.String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
             //val xCallbackURL : java.net.URI = xCallbackURL_example // java.net.URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.
             //val idempotencyKey : kotlin.String = idempotencyKey_example // kotlin.String | 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call's current state (`Idempotent-Replayed: true`) without running or billing it again; on a different call it is `409 idempotency_key_reused`. Applies to async calls only; on a synchronous call it is ignored. Wins over `idempotency_key`.
@@ -847,7 +847,7 @@ class TwitterApiTest : ShouldSpec() {
             //val listId : kotlin.String = listId_example // kotlin.String | 
             //val query : kotlin.String = query_example // kotlin.String | 
             //val cursor : kotlin.String = cursor_example // kotlin.String | 
-            //val count : kotlin.Long = 789 // kotlin.Long | Most items to return, 1-100.
+            //val count : kotlin.Long = 789 // kotlin.Long | How many to ask for, 1-100. A page can hold more or fewer.
             //val prefer : kotlin.String = respond-async, wait=25 // kotlin.String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
             //val xCallbackURL : java.net.URI = xCallbackURL_example // java.net.URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.
             //val idempotencyKey : kotlin.String = idempotencyKey_example // kotlin.String | 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call's current state (`Idempotent-Replayed: true`) without running or billing it again; on a different call it is `409 idempotency_key_reused`. Applies to async calls only; on a synchronous call it is ignored. Wins over `idempotency_key`.
@@ -918,7 +918,7 @@ class TwitterApiTest : ShouldSpec() {
             // uncomment below to test twitterSearchTweetsInACommunity
             //val communityId : kotlin.String = communityId_example // kotlin.String | Numeric X community id.
             //val query : kotlin.String = query_example // kotlin.String | Search text.
-            //val count : kotlin.Long = 789 // kotlin.Long | Most results to return per page.
+            //val count : kotlin.Long = 789 // kotlin.Long | How many to ask for, 1-100. A page can hold more or fewer.
             //val cursor : kotlin.String = cursor_example // kotlin.String | `next_cursor` of the previous page.
             //val prefer : kotlin.String = respond-async, wait=25 // kotlin.String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
             //val xCallbackURL : java.net.URI = xCallbackURL_example // java.net.URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.
